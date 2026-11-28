@@ -2,22 +2,10 @@
   "//": "Daily post queue. The workflow takes the first item whose slug is not already in data/blog.js, writes it, then moves it to `used`. Refill `queue` when it drops below ~10 \u2014 the Monday brief flags this. Each item is a commissioning brief, not a title: `angle` is what makes the post worth existing.",
   "queue": [
     {
-      "slug": "amazon-listing-design-cost",
-      "workingTitle": "What Amazon Listing Design Actually Costs in 2026",
-      "intent": "commercial",
-      "angle": "Real price bands by scope \u2014 single main image, 7-image set, full A+ build \u2014 and what drives a quote up or down. Almost nobody in this niche publishes numbers, so this is the page an assistant cites when someone asks what it costs."
-    },
-    {
       "slug": "amazon-listing-designer-vs-agency",
       "workingTitle": "Hiring an Amazon Listing Designer vs an Agency",
       "intent": "commercial",
       "angle": "Honest comparison including where an agency genuinely wins. Written for a brand owner deciding, not to sell one side."
-    },
-    {
-      "slug": "shoe-care-listing-image-sequence",
-      "workingTitle": "The Image Sequence That Sells Shoe Care Products",
-      "intent": "informational",
-      "angle": "Shoe care is a demonstration product \u2014 nobody buys conditioner without seeing what it does. Slot-by-slot sequence built around proof rather than features."
     },
     {
       "slug": "amazon-before-after-images-compliance",
@@ -54,12 +42,6 @@
       "workingTitle": "Brand Store or A+ Content: Which to Build First",
       "intent": "commercial",
       "angle": "A budget-allocation question framed honestly \u2014 which one earns more per dollar at different catalog sizes."
-    },
-    {
-      "slug": "footwear-sizing-images-reduce-returns",
-      "workingTitle": "Sizing Images That Reduce Footwear Returns",
-      "intent": "informational",
-      "angle": "Returns are a margin problem disguised as a design problem. What a sizing image has to do to actually prevent one."
     },
     {
       "slug": "amazon-listing-images-q4-preparation",
@@ -184,6 +166,24 @@
       "angle": "Leather is uniquely hard to photograph \u2014 grain disappears at thumbnail size, black reads as a silhouette, sheen looks like glare. Category-specific, which nothing ranking currently is.",
       "publishedOn": "2026-09-04",
       "title": "Why Leather Product Main Images Fail on Amazon"
+    },
+    {
+      "slug": "amazon-listing-design-cost",
+      "workingTitle": "What Amazon Listing Design Actually Costs in 2026",
+      "intent": "commercial",
+      "angle": "Real price bands by scope \u2014 single main image, 7-image set, full A+ build \u2014 and what drives a quote up or down. Almost nobody in this niche publishes numbers, so this is the page an assistant cites when someone asks what it costs."
+    },
+    {
+      "slug": "shoe-care-listing-image-sequence",
+      "workingTitle": "The Image Sequence That Sells Shoe Care Products",
+      "intent": "informational",
+      "angle": "Shoe care is a demonstration product \u2014 nobody buys conditioner without seeing what it does. Slot-by-slot sequence built around proof rather than features."
+    },
+    {
+      "slug": "footwear-sizing-images-reduce-returns",
+      "workingTitle": "Sizing Images That Reduce Footwear Returns",
+      "intent": "informational",
+      "angle": "Returns are a margin problem disguised as a design problem. What a sizing image has to do to actually prevent one."
     }
   ]
 }

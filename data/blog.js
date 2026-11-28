@@ -1,5 +1,130 @@
 export const blogPosts = [
   {
+    slug: 'amazon-listing-design-shoe-care-brands',
+    title: 'Amazon Listing Design for Shoe Care Brands: The Complete Guide',
+    category: 'Shoe Care Listing Design',
+    date: 'November 29, 2026',
+    publishedAt: '2026-11-29T00:30:00+08:00',
+    updatedAt: '2026-11-29T00:30:00+08:00',
+    image: '/api/cover/amazon-listing-design-shoe-care-brands/',
+    imageAlt: 'Cover card: Amazon Listing Design for Shoe Care Brands, The Complete Guide',
+    service: 'full-listing-design',
+    excerpt: 'How to design Amazon listings for shoe polish, creams, conditioners, cleaners and care kits: the main image, the proof-first image sequence, A+ Content, Brand Stores and the claims to watch.',
+    tags: ['Shoe Care', 'Leather Care', 'Amazon Listing Design'],
+    faqs: [
+      {
+        q: 'Why do shoe care products need a different listing approach from other products?',
+        a: 'Shoe care is a demonstration product. A tin of cream or a bottle of conditioner looks like every other tin or bottle, and what the buyer is really paying for is the result on their leather. The image set has to show that result, explain which materials the product is for, and make kit contents obvious, which most generic listing templates do not do.',
+      },
+      {
+        q: 'Can I use before-and-after images on a shoe care listing?',
+        a: 'Not on the main image, which has to show the product on a pure white background. On secondary images and in A+ Content a before-and-after is usually the most persuasive slot, provided it shows a real result you can stand behind, uses the same item, light and angle on both sides, and does not imply a claim the product cannot support.',
+      },
+      {
+        q: 'Should a shoe care brand with many products use a Brand Store?',
+        a: 'Usually, yes. Shoe care catalogs grow by material and color, and a Brand Store lets you organize them the way buyers think: by leather type, by task (clean, condition, protect, shine) or by color. A good store also gives your advertising a destination that is not a single listing.',
+      },
+      {
+        q: 'What should a shoe care brand send a listing designer?',
+        a: 'The physical product or good photography of it, the approved claims and ingredients, the materials it is and is not suitable for, the full color range, kit contents, any real before-and-after photography, and the competitors you lose sales to. The clearer the material and claim information, the faster the image set can be planned.',
+      },
+    ],
+  },
+  {
+    slug: 'eagle-shoe-care-shoe-cream-listing-case-study',
+    title: 'Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream',
+    category: 'Case Study',
+    date: 'November 28, 2026',
+    publishedAt: '2026-11-28T22:00:00+08:00',
+    updatedAt: '2026-11-28T22:00:00+08:00',
+    image: '/case-studies/eagle-shoe-care-shoe-cream/03-before-after.jpg',
+    imageAlt: 'Before and after, scuff coverage: a pair of black cap-toe boots, the left toe scratched and dull, the right toe smooth and shining',
+    imageCaption: 'From the Eagle Shoe Care listing set, shown with the client’s permission.',
+    service: 'full-listing-design',
+    excerpt: 'A slot-by-slot walkthrough of the Amazon listing set and A+ Content I designed for Eagle Shoe Care’s black shoe cream, and the reasoning behind each image.',
+    tags: ['Case Study', 'Shoe Care', 'Amazon Listing Design'],
+    faqs: [
+      {
+        q: 'Why does the main image show the jar open?',
+        a: 'A closed tin on white looks like every other shoe cream on Amazon. Opening the jar shows the cream itself, and placing the brush and cloth beside it shows the bundle, which is the real reason to choose this listing over a bare tin.',
+      },
+      {
+        q: 'Why were two main images designed?',
+        a: 'The second version stands the lid face-on so the words Shoe Cream and Black read larger at thumbnail size. It is kept as a challenger for an Amazon Manage Your Experiments test against the primary version.',
+      },
+      {
+        q: 'Was the A+ Content just the desktop layout scaled down for phones?',
+        a: 'No. Amazon shows a separate layout on phones, so the mobile version was rebuilt: headlines moved into gold bars, the problem list moved under the boots, and the benefit tiles became a two-by-two grid that still reads at phone width.',
+      },
+      {
+        q: 'Can I see the full image set?',
+        a: 'Yes. Every image, both main image candidates and the desktop and mobile A+ Content are on the Eagle Shoe Care shoe cream page in my portfolio.',
+      },
+    ],
+  },
+  {
+    slug: 'amazon-listing-design-cost',
+    title: 'How Much Does Amazon Listing Design Cost? Real Prices for 2027',
+    category: 'Hiring a Designer',
+    date: 'November 28, 2026',
+    publishedAt: '2026-11-28T20:00:00+08:00',
+    updatedAt: '2026-11-28T20:00:00+08:00',
+    image: '/api/cover/amazon-listing-design-cost/',
+    imageAlt: 'Cover card: How Much Does Amazon Listing Design Cost? Real Prices for 2027',
+    service: 'full-listing-design',
+    excerpt: 'Published prices for Amazon main images, infographics, A+ Content, Brand Story, Brand Stores and full listing sets, plus what pushes a quote up or down and how to compare offers fairly.',
+    tags: ['Hiring a Designer', 'Amazon A+ Content', 'Amazon Listing Design'],
+    faqs: [
+      {
+        q: 'Why do Amazon listing design prices vary so much?',
+        a: 'Because the same words describe very different work. A seven-image set can mean text added to supplied photos, or it can mean a planned sequence with retouching, 3D or AI-built scenes, researched copy and a separate mobile check. Compare what is delivered and who plans it, not the headline price.',
+      },
+      {
+        q: 'Is A+ Content worth paying for if I already have good images?',
+        a: 'For most brand-registered sellers, yes. A+ Content is where a nearly convinced buyer goes to check the last doubt, and it is also where you can explain materials, comparisons and your range. It does not replace the image set; it finishes the job the images start.',
+      },
+      {
+        q: 'Do your prices include product photography?',
+        a: 'Design prices assume you can supply the product or usable photos of it. Where the product photography is weak, retouching, 3D or AI-built scenes can often work from what you have; that is scoped before checkout so there are no surprises.',
+      },
+      {
+        q: 'Do I pay up front?',
+        a: 'Yes. Each listed service is paid in full at checkout. Anything beyond the base scope, such as extra images or variations, is quoted separately after the brief is confirmed.',
+      },
+    ],
+  },
+  {
+    slug: 'footwear-sizing-images-reduce-returns',
+    title: 'Amazon Shoe Size Chart Images That Help Reduce Returns',
+    category: 'Footwear',
+    date: 'November 28, 2026',
+    publishedAt: '2026-11-28T18:00:00+08:00',
+    updatedAt: '2026-11-28T18:00:00+08:00',
+    image: '/api/cover/footwear-sizing-images-reduce-returns/',
+    imageAlt: 'Cover card: Amazon Shoe Size Chart Images That Help Reduce Returns',
+    service: 'product-infographics',
+    excerpt: 'Design footwear size chart and fit images that answer the questions behind most shoe returns: length, width, conversions, shaft height and how the shoe actually fits.',
+    tags: ['Footwear', 'Product Infographics', 'Amazon Listing Design'],
+    faqs: [
+      {
+        q: 'Should my listing say a shoe runs small or large?',
+        a: 'Only if the brand has evidence for it, such as consistent fit feedback or its own wear testing. If it is true, say it plainly and early in the image set. If it is a guess, leave it out; a wrong fit note causes more returns than no note at all.',
+      },
+      {
+        q: 'Do I need US, UK and EU sizes on the same chart?',
+        a: 'If you sell to buyers who think in more than one system, yes, but every conversion must come from the brand’s own approved chart. Generic online conversion tables disagree with each other and with many lasts, and copying one is a common source of wrong-size orders.',
+      },
+      {
+        q: 'Is the size image the same as Amazon’s size chart?',
+        a: 'No. Amazon can show its own size chart for footwear, set up in Seller Central. Your size image is a listing image that explains how to measure and what the numbers mean. The two must agree exactly, so update both together.',
+      },
+      {
+        q: 'What do boots need that shoes do not?',
+        a: 'Boot buyers worry about shaft height and calf fit as much as foot length. Show the shaft height and opening on a real leg or a clean diagram, and only include calf measurements the brand has confirmed for that model.',
+      },
+    ],
+  },
+  {
     slug: 'amazon-multi-category-store-navigation',
     title: 'Amazon Brand Store Navigation for Multiple Product Categories',
     category: 'Amazon Brand Store Design',
