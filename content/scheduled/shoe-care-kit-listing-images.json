@@ -80,30 +80,6 @@
             "note": "Each piece spaced, named and given a one-line job, using the same names as the title and bullets."
           }
         ]
-      },
-      "work": {
-        "label": "FROM MY WORK",
-        "caption": "What’s-in-the-box images from real listings: every piece spaced out and named, so a buyer can count the contents in one glance.",
-        "items": [
-          {
-            "src": "/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-480.webp",
-            "alt": "Eagle Shoe Care what’s in the box image: shoe cream, applicator brush and buffing cloth, each labeled",
-            "href": "/portfolio/eagle-shoe-care-shoe-cream/",
-            "title": "Eagle Shoe Care — shoe cream kit"
-          },
-          {
-            "src": "/case-studies/leather-hero-restoration-kit/10-whats-included-480.webp",
-            "alt": "Leather Hero restoration kit what’s included image: color restorer, foam cleaner, mink oil, cloth, gloves, brush and sponges, each labeled",
-            "href": "/portfolio/leather-hero-restoration-kit/",
-            "title": "Leather Hero — restoration kit"
-          },
-          {
-            "src": "/case-studies/leather-hero-purse/05-accessories-480.webp",
-            "alt": "Leather Hero purse care kit accessories: a grey waffle-weave microfiber cloth and round buffing pad",
-            "href": "/portfolio/leather-hero-purse-care-kit/",
-            "title": "Leather Hero — purse care kit"
-          }
-        ]
       }
     },
     {

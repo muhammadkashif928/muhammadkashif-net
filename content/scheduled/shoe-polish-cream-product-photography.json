@@ -51,36 +51,6 @@
             "note": "Texture and color visible at thumbnail size, label still readable, clearly a different product."
           }
         ]
-      },
-      "work": {
-        "label": "FROM MY WORK",
-        "caption": "Main images from real shoe and leather care listings: containers opened or arranged so the product and everything in the box read at thumbnail size.",
-        "items": [
-          {
-            "src": "/case-studies/eagle-shoe-care-shoe-cream/01-main-480.webp",
-            "alt": "Eagle shoe cream main image: open jar of black cream with the lid leaning against it, brush and cloth, on white",
-            "href": "/portfolio/eagle-shoe-care-shoe-cream/",
-            "title": "Eagle — main image"
-          },
-          {
-            "src": "/case-studies/eagle-shoe-care-shoe-cream/01-main-alt-480.webp",
-            "alt": "Eagle shoe cream alternate main image with the lid standing face-on in front of the jar",
-            "href": "/portfolio/eagle-shoe-care-shoe-cream/",
-            "title": "Eagle — A/B challenger"
-          },
-          {
-            "src": "/case-studies/leather-hero-restoration-kit/01-main-480.webp",
-            "alt": "Leather Hero restoration kit main image: box, foam cleaner, color restorer, mink oil tin, sponges, cloth, brush and gloves on white",
-            "href": "/portfolio/leather-hero-restoration-kit/",
-            "title": "Leather Hero — restoration kit"
-          },
-          {
-            "src": "/case-studies/leather-hero-purse/01-main-480.webp",
-            "alt": "Leather Hero purse care kit main image: cleaner and conditioner bottles, microfiber pad and cloth in front of a tan handbag on white",
-            "href": "/portfolio/leather-hero-purse-care-kit/",
-            "title": "Leather Hero — purse care kit"
-          }
-        ]
       }
     },
     {

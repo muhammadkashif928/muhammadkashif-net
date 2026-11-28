@@ -110,36 +110,6 @@
             "note": "Same boot, same light, same angle. A clear, modest improvement in color, scuffs and shine."
           }
         ]
-      },
-      "work": {
-        "label": "FROM MY WORK",
-        "caption": "Before-and-after images from real leather care listings. In each one the item, light and angle stay the same, so only the leather changes.",
-        "items": [
-          {
-            "src": "/case-studies/eagle-shoe-care-shoe-cream/03-before-after-480.webp",
-            "alt": "Before and after on black cap-toe boots: scratched and dull on the left, smooth and shining on the right",
-            "href": "/portfolio/eagle-shoe-care-shoe-cream/",
-            "title": "Eagle Shoe Care — scuff coverage"
-          },
-          {
-            "src": "/case-studies/leather-hero-restoration-kit/03-sofa-before-after-480.webp",
-            "alt": "Before and after of a black leather sofa, cracked and faded on the left, restored to deep black on the right",
-            "href": "/portfolio/leather-hero-restoration-kit/",
-            "title": "Leather Hero — sofa restoration"
-          },
-          {
-            "src": "/case-studies/leather-hero-purse/04-before-after-480.webp",
-            "alt": "Before and after of an aged leather crossbody bag split down the middle, cracked and faded on the left, deep and supple on the right",
-            "href": "/portfolio/leather-hero-purse-care-kit/",
-            "title": "Leather Hero — purse care"
-          },
-          {
-            "src": "/case-studies/leather-hero-boot-stretcher/05-before-after-480.webp",
-            "alt": "Before and after of the same tooled cowboy boot shaft, the opening visibly wider after stretching",
-            "href": "/portfolio/leather-hero-boot-stretcher/",
-            "title": "Leather Hero — boot stretcher"
-          }
-        ]
       }
     },
     {

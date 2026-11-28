@@ -1,7 +1,6 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
-import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { services, getService, priceLabel, regularLabel } from '@/data/services'
 import { createMetadata } from '@/lib/seo'
@@ -91,16 +90,6 @@ export default function AmazonListingDesignCost() {
             { label: 'BRAND STORY', note: 'Cross-sell carousel that keeps buyers in your brand' },
             { label: 'A+ CONTENT', note: 'Settles the last doubts below the fold' },
             { label: 'BRAND STORE', note: 'Your catalog, organized, and a destination for ads' },
-          ]}
-        />
-        <WorkThumbs
-          label='FROM MY WORK'
-          caption='Pieces of real listings at these prices: a main image, a what’s-in-the-box image, an infographic and a before-and-after.'
-          items={[
-            { src: '/case-studies/eagle-shoe-care-shoe-cream/01-main-480.webp', alt: 'Eagle shoe cream main image: open jar of black cream with the lid leaning against it, brush and cloth, on white', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Main image' },
-            { src: '/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-480.webp', alt: 'Eagle Shoe Care what’s in the box image: shoe cream, applicator brush and buffing cloth, each labeled', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'What’s in the box' },
-            { src: '/case-studies/leather-hero-boot-stretcher/02-calf-shaft-480.webp', alt: 'Leather Hero boot stretcher infographic: the stretcher inside a tooled cowboy boot with arrows showing the shaft widening', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Infographic' },
-            { src: '/case-studies/leather-hero-restoration-kit/03-sofa-before-after-480.webp', alt: 'Before and after of a black leather sofa, cracked and faded on the left, restored to deep black on the right', href: '/portfolio/leather-hero-restoration-kit/', title: 'Before and after' },
           ]}
         />
         <ul>

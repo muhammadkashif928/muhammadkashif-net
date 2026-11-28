@@ -1,7 +1,6 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
-import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -86,15 +85,6 @@ export default function AmazonListingDesignShoeCareBrands() {
             { label: 'WHICH MATERIALS', note: 'What it is for, and what it is not' },
             { label: 'BENEFITS', note: 'Icons that read on a phone' },
             { label: 'OTHER USES', note: 'Bags, jackets, belts, furniture' },
-          ]}
-        />
-        <WorkThumbs
-          label='FROM MY WORK'
-          caption='Proof slots from real shoe and leather care listings. The item, light and angle stay the same, so the only thing that changes is the leather.'
-          items={[
-            { src: '/case-studies/eagle-shoe-care-shoe-cream/03-before-after-480.webp', alt: 'Before and after on black cap-toe boots: scratched and dull on the left, smooth and shining on the right', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care — shoe cream' },
-            { src: '/case-studies/leather-hero-restoration-kit/02-bag-before-after-480.webp', alt: 'Before and after of a black tote bag, scuffed and faded on the left, restored on the right', href: '/portfolio/leather-hero-restoration-kit/', title: 'Leather Hero — restoration kit' },
-            { src: '/case-studies/leather-hero-purse/04-before-after-480.webp', alt: 'Before and after of an aged leather crossbody bag, cracked and faded on the left, deep and supple on the right', href: '/portfolio/leather-hero-purse-care-kit/', title: 'Leather Hero — purse care kit' },
           ]}
         />
         <p>

@@ -6,12 +6,28 @@
   "imageAlt": "Cover card: Amazon Listing Designer vs Agency, An Honest Comparison",
   "service": "full-listing-design",
   "excerpt": "When a freelance Amazon listing designer is the better choice, when an agency genuinely wins, and the questions that tell you which one your brand needs.",
-  "tags": ["Hiring a Designer", "Amazon Listing Design", "Private Label"],
+  "tags": [
+    "Hiring a Designer",
+    "Amazon Listing Design",
+    "Private Label"
+  ],
   "faqs": [
-    { "q": "Is a freelance designer always cheaper than an agency?", "a": "Usually for the same deliverable, because there is less overhead. But the right comparison is cost per useful outcome. An agency that also runs your advertising and keyword research may be better value if you need all of that, and a freelancer may be better value if you only need the creative." },
-    { "q": "What if my freelancer becomes unavailable?", "a": "It is a real risk. Reduce it by owning your layered source files, keeping a simple brand style guide, and agreeing response times up front. With those in place, another designer can pick up the work if needed." },
-    { "q": "Can I use a freelancer for design and an agency for advertising?", "a": "Yes, and many brands do. Make sure the two talk: the ad team should know which images and A+ modules are being tested, and the designer should see which search terms and audiences the ads target." },
-    { "q": "How do I check whether a designer understands my category?", "a": "Ask to see finished listings in your category or a close one, and ask them to explain why each image is in the order it is. Someone who understands the category will talk about buyer questions, not just style." }
+    {
+      "q": "Is a freelance designer always cheaper than an agency?",
+      "a": "Usually for the same deliverable, because there is less overhead. But the right comparison is cost per useful outcome. An agency that also runs your advertising and keyword research may be better value if you need all of that, and a freelancer may be better value if you only need the creative."
+    },
+    {
+      "q": "What if my freelancer becomes unavailable?",
+      "a": "It is a real risk. Reduce it by owning your layered source files, keeping a simple brand style guide, and agreeing response times up front. With those in place, another designer can pick up the work if needed."
+    },
+    {
+      "q": "Can I use a freelancer for design and an agency for advertising?",
+      "a": "Yes, and many brands do. Make sure the two talk: the ad team should know which images and A+ modules are being tested, and the designer should see which search terms and audiences the ads target."
+    },
+    {
+      "q": "How do I check whether a designer understands my category?",
+      "a": "Ask to see finished listings in your category or a close one, and ask them to explain why each image is in the order it is. Someone who understands the category will talk about buyer questions, not just style."
+    }
   ],
   "intro": "I am a freelance Amazon listing designer, so you should read this knowing I have a side. I have still tried to write the comparison I would want if I were a brand owner deciding: where a freelancer is the better choice, where an agency genuinely wins, and how to tell which one fits your brand right now. Both can produce excellent listings. They are built for different situations, and most bad hiring decisions come from choosing the right kind of provider for the wrong situation.",
   "sections": [
@@ -26,8 +42,14 @@
         "label": "TWO DIFFERENT PRODUCTS",
         "caption": "A freelancer and an agency are not two prices for the same thing. One sells focused creative; the other sells a managed bundle of services.",
         "items": [
-          { "label": "FREELANCE DESIGNER", "note": "Focused creative work, planned and made by one person. You manage the rest of the account or use other specialists." },
-          { "label": "FULL-SERVICE AGENCY", "note": "Creative plus advertising, copy, research and account management, coordinated by an account manager." }
+          {
+            "label": "FREELANCE DESIGNER",
+            "note": "Focused creative work, planned and made by one person. You manage the rest of the account or use other specialists."
+          },
+          {
+            "label": "FULL-SERVICE AGENCY",
+            "note": "Creative plus advertising, copy, research and account management, coordinated by an account manager."
+          }
         ]
       }
     },
@@ -38,21 +60,23 @@
         "A specialist freelancer also tends to know a category deeply. Most of my work is shoe care, leather care and footwear, so I already know the questions those buyers ask and the claims that need care. A generalist agency team may be learning your category on your budget."
       ],
       "bullets": [
-        { "lead": "Direct communication", "text": "you brief the person who designs, with no hand-offs" },
-        { "lead": "Category depth", "text": "a specialist knows your buyers’ questions before the brief" },
-        { "lead": "Consistency", "text": "one designer keeps every listing and the Brand Store visually coherent" },
-        { "lead": "Lower overhead", "text": "you pay for the work, not for account layers" }
-      ],
-      "work": {
-        "label": "FROM MY WORK",
-        "caption": "One designer across a brand’s whole catalog keeps the main images, infographics and before-and-afters consistent, from shoe cream to boot stretchers.",
-        "items": [
-          { "src": "/case-studies/eagle-shoe-care-shoe-cream/01-main-480.webp", "alt": "Eagle shoe cream main image: open jar of black cream with the lid leaning against it, brush and cloth, on white", "href": "/portfolio/eagle-shoe-care-shoe-cream/", "title": "Eagle Shoe Care — main image" },
-          { "src": "/case-studies/leather-hero-boot-stretcher/02-calf-shaft-480.webp", "alt": "Leather Hero boot stretcher infographic: the stretcher inside a tooled cowboy boot with arrows showing the shaft widening", "href": "/portfolio/leather-hero-boot-stretcher/", "title": "Leather Hero — infographic" },
-          { "src": "/case-studies/leather-hero-restoration-kit/03-sofa-before-after-480.webp", "alt": "Before and after of a black leather sofa, cracked and faded on the left, restored to deep black on the right", "href": "/portfolio/leather-hero-restoration-kit/", "title": "Leather Hero — before and after" },
-          { "src": "/case-studies/disposable-foot-socks/07-one-size-480.webp", "alt": "Disposable foot socks fit image: two feet in sheer low-cut socks on a white floor with a for both men and women icon", "href": "/portfolio/disposable-foot-socks/", "title": "Foot socks — fit image" }
-        ]
-      }
+        {
+          "lead": "Direct communication",
+          "text": "you brief the person who designs, with no hand-offs"
+        },
+        {
+          "lead": "Category depth",
+          "text": "a specialist knows your buyers’ questions before the brief"
+        },
+        {
+          "lead": "Consistency",
+          "text": "one designer keeps every listing and the Brand Store visually coherent"
+        },
+        {
+          "lead": "Lower overhead",
+          "text": "you pay for the work, not for account layers"
+        }
+      ]
     },
     {
       "h2": "Where an agency genuinely wins",
@@ -61,10 +85,22 @@
         "Agencies also handle volume and continuity better. A team can deliver many listings in parallel, cover holidays and absences, and keep going if one person leaves. If a single person being unavailable for a week would hurt your business, that matters."
       ],
       "bullets": [
-        { "lead": "Breadth", "text": "advertising, copy, research and creative under one roof" },
-        { "lead": "Volume", "text": "many listings delivered in parallel for big launches" },
-        { "lead": "Continuity", "text": "a team covers absences and staff changes" },
-        { "lead": "One accountable contact", "text": "useful when the founder has no time to coordinate specialists" }
+        {
+          "lead": "Breadth",
+          "text": "advertising, copy, research and creative under one roof"
+        },
+        {
+          "lead": "Volume",
+          "text": "many listings delivered in parallel for big launches"
+        },
+        {
+          "lead": "Continuity",
+          "text": "a team covers absences and staff changes"
+        },
+        {
+          "lead": "One accountable contact",
+          "text": "useful when the founder has no time to coordinate specialists"
+        }
       ]
     },
     {
@@ -78,10 +114,23 @@
         "label": "WHAT TO WATCH FOR",
         "caption": "Each option has a predictable weak spot. Most of them can be managed with clear terms before work starts.",
         "items": [
-          { "label": "FREELANCER: AVAILABILITY", "note": "Agree response times and own your files" },
-          { "label": "FREELANCER: SCOPE", "note": "Design only; ads need someone else" },
-          { "label": "AGENCY: HAND-OFFS", "note": "Ask who actually does the design", "emphasis": true },
-          { "label": "AGENCY: LOCK-IN", "note": "Check minimum terms and file ownership" }
+          {
+            "label": "FREELANCER: AVAILABILITY",
+            "note": "Agree response times and own your files"
+          },
+          {
+            "label": "FREELANCER: SCOPE",
+            "note": "Design only; ads need someone else"
+          },
+          {
+            "label": "AGENCY: HAND-OFFS",
+            "note": "Ask who actually does the design",
+            "emphasis": true
+          },
+          {
+            "label": "AGENCY: LOCK-IN",
+            "note": "Check minimum terms and file ownership"
+          }
         ]
       }
     },
@@ -95,10 +144,23 @@
         "label": "A QUICK DECISION PATH",
         "caption": "Start with what is actually broken. If it is the listing creative, hire for creative. If it is the whole account, hire for the whole account.",
         "items": [
-          { "label": "WHAT IS BROKEN?", "note": "Creative, ads, or the whole account" },
-          { "label": "WHO MANAGES?", "note": "Do you have time to coordinate specialists?" },
-          { "label": "HOW MUCH VOLUME?", "note": "A few listings or a large launch" },
-          { "label": "WHO DESIGNS?", "note": "See their work in your category", "emphasis": true }
+          {
+            "label": "WHAT IS BROKEN?",
+            "note": "Creative, ads, or the whole account"
+          },
+          {
+            "label": "WHO MANAGES?",
+            "note": "Do you have time to coordinate specialists?"
+          },
+          {
+            "label": "HOW MUCH VOLUME?",
+            "note": "A few listings or a large launch"
+          },
+          {
+            "label": "WHO DESIGNS?",
+            "note": "See their work in your category",
+            "emphasis": true
+          }
         ]
       }
     },
@@ -110,9 +172,18 @@
     }
   ],
   "related": [
-    { "slug": "amazon-listing-design-cost", "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027" },
-    { "slug": "how-to-hire-amazon-listing-designer", "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House" },
-    { "slug": "amazon-listing-audit-checklist", "title": "Amazon Listing Audit: A Pre-Redesign Checklist for Private Label Sellers" }
+    {
+      "slug": "amazon-listing-design-cost",
+      "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027"
+    },
+    {
+      "slug": "how-to-hire-amazon-listing-designer",
+      "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House"
+    },
+    {
+      "slug": "amazon-listing-audit-checklist",
+      "title": "Amazon Listing Audit: A Pre-Redesign Checklist for Private Label Sellers"
+    }
   ],
   "conclusion": "A freelancer and an agency are not cheaper and dearer versions of the same service. A specialist designer gives you focused, consistent creative from the person you actually talk to. A good agency gives you breadth, volume and one accountable contact for the whole account. Work out what is actually holding your listing back, decide how much coordination you can handle yourself, and hire the kind of help built for that."
 }
