@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -95,6 +96,16 @@ export default function FootwearSizingImagesReduceReturns() {
         <p>
           This is also a place where an honest on-leg photo helps more than a flattering one. A pose that makes the shaft look slimmer than it is will produce exactly the returns you are trying to prevent. If you sell a related product, like a boot stretcher, that is a natural cross-sell; the <a href="/portfolio/leather-hero-boot-stretcher/">Leather Hero boot stretcher set</a> shows that kind of before-and-after for calf and shaft fit.
         </p>
+
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Fit images from real listings: how a boot shaft changes, and a one-size product shown on real feet so the buyer can judge the fit.'
+          items={[
+            { src: '/case-studies/leather-hero-boot-stretcher/02-calf-shaft-480.webp', alt: 'Leather Hero boot stretcher infographic: the stretcher inside a tooled cowboy boot with arrows showing the shaft widening', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — calf and shaft' },
+            { src: '/case-studies/leather-hero-boot-stretcher/05-before-after-480.webp', alt: 'Before and after of the same tooled cowboy boot shaft, the opening visibly wider after stretching', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — before and after' },
+            { src: '/case-studies/disposable-foot-socks/07-one-size-480.webp', alt: 'Disposable foot socks fit image: two feet in sheer low-cut socks on a white floor with a for both men and women icon', href: '/portfolio/disposable-foot-socks/', title: 'Foot socks — one size fits most' },
+          ]}
+        />
 
         <h2>Where the size image goes in the set</h2>
         <p>

@@ -1,0 +1,204 @@
+{
+  "slug": "shoe-care-kit-listing-images",
+  "title": "Shoe Care Kit Listings on Amazon: Show What’s in the Box",
+  "category": "Shoe Care Listing Design",
+  "image": "/api/cover/shoe-care-kit-listing-images",
+  "imageAlt": "Cover card: Shoe Care Kit Listings on Amazon, Show What’s in the Box",
+  "service": "full-listing-design",
+  "excerpt": "How to design Amazon images for shoe and leather care kits so buyers can count the pieces, understand each one and picture the routine they are buying.",
+  "tags": [
+    "Shoe Care",
+    "Leather Care",
+    "Amazon Listing Design"
+  ],
+  "faqs": [
+    {
+      "q": "Should every piece in a kit appear in the main image?",
+      "a": "Yes, if it is included and it can be shown clearly. Amazon allows included items in the main image, and for a kit the visible bundle is usually the strongest reason to click. If there are so many pieces that they become tiny, group them neatly and let the what’s-in-the-box image name each one."
+    },
+    {
+      "q": "How do I make a kit look worth more than buying the pieces separately?",
+      "a": "Show it as a routine rather than a pile. A step sequence that uses every piece in order makes the kit read as a complete solution. Giving tools like brushes and cloths their own image also helps buyers see them as part of the value."
+    },
+    {
+      "q": "Do kits need different A+ Content from single products?",
+      "a": "The structure is similar, but kits benefit from a module that maps each piece to a job and a comparison chart that shows which kit suits which leather or task, especially if the brand sells more than one kit."
+    },
+    {
+      "q": "What if the kit includes a product for a material the buyer does not own?",
+      "a": "Say clearly which piece is for which material. A buyer who only owns smooth leather boots will still buy a kit with a suede brush if they understand it is a bonus, not a requirement."
+    }
+  ],
+  "intro": "A shoe care kit is bought by counting. A buyer looking at two leather care kits on Amazon will compare them piece by piece: does this one have a horsehair brush, does that one include a conditioner, is the cloth microfiber or cotton? If your images make that comparison hard, the buyer picks the kit whose contents they can understand fastest, even if yours is better value. This post covers how I design Amazon listings for shoe and leather care kits, from the main image to the A+ Content, using the same approach as the kit carousels and listings in my portfolio for Eagle Shoe Care and Leather Hero.",
+  "sections": [
+    {
+      "h2": "Why kits are judged differently from single products",
+      "paragraphs": [
+        "A single tin of cream is judged on one question: will it work on my shoes? A kit is judged on three. What exactly is in it, what does each piece do, and is it worth more than buying the pieces I actually need separately?",
+        "Most kit listings answer only the first question, usually with a crowded flat lay where everything is visible and nothing is explained. The buyer can see a brush, a tin, a bottle and a cloth, but not which brush, which product, or why they come together. That leaves the buyer doing the work, and buyers on Amazon rarely do the work."
+      ],
+      "bullets": [
+        {
+          "lead": "Contents",
+          "text": "a clear count and a name for every piece"
+        },
+        {
+          "lead": "Purpose",
+          "text": "what each piece does and which material it is for"
+        },
+        {
+          "lead": "Value",
+          "text": "why the pieces belong together as one routine"
+        }
+      ]
+    },
+    {
+      "h2": "The main image: a tidy bundle, not a pile",
+      "paragraphs": [
+        "The main image has to follow Amazon’s rules: a pure white background, only the items that come in the box, and no added text. Within those rules, arrangement is everything. A kit spread randomly across the frame looks cheap and makes each piece small. A tidy, overlapping arrangement with the hero product at the front looks considered and keeps each piece readable at thumbnail size.",
+        "Put the main product, usually the cleaner, conditioner or cream, in front and largest. Arrange tools around it in a way that suggests the order they are used. If the kit comes in a box or bag that buyers value, show it behind the contents rather than hiding the contents inside it.",
+        "Then check the image at the size it appears in search results on a phone. If you cannot count the pieces at that size, simplify the arrangement."
+      ]
+    },
+    {
+      "h2": "The what’s-in-the-box image does the counting for the buyer",
+      "paragraphs": [
+        "This is the most important image in a kit listing and it should come straight after the main image. Lay out every piece with space around it, and label each one with its real name and a short phrase about what it does. Use the same names as the title and bullets, so the buyer can match them without thinking.",
+        "A dark surface such as wood or slate often works well here, because it separates this image visually from the white main image and makes metal tins, wooden brushes and light cloths stand out. Keep labels short enough to read on a phone. A label that needs zooming is a label nobody reads."
+      ],
+      "figure": {
+        "kind": "compare",
+        "label": "SAME KIT, TWO LAYOUTS",
+        "caption": "Buyers compare kits piece by piece. A labeled layout lets them count and understand the contents in one glance instead of guessing from a pile.",
+        "items": [
+          {
+            "label": "FLAT PILE",
+            "note": "Everything visible, nothing named. The buyer cannot tell the conditioner from the cleaner or the brush type."
+          },
+          {
+            "label": "LABELED LAYOUT",
+            "note": "Each piece spaced, named and given a one-line job, using the same names as the title and bullets."
+          }
+        ]
+      },
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "What’s-in-the-box images from real listings: every piece spaced out and named, so a buyer can count the contents in one glance.",
+        "items": [
+          {
+            "src": "/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-480.webp",
+            "alt": "Eagle Shoe Care what’s in the box image: shoe cream, applicator brush and buffing cloth, each labeled",
+            "href": "/portfolio/eagle-shoe-care-shoe-cream/",
+            "title": "Eagle Shoe Care — shoe cream kit"
+          },
+          {
+            "src": "/case-studies/leather-hero-restoration-kit/10-whats-included-480.webp",
+            "alt": "Leather Hero restoration kit what’s included image: color restorer, foam cleaner, mink oil, cloth, gloves, brush and sponges, each labeled",
+            "href": "/portfolio/leather-hero-restoration-kit/",
+            "title": "Leather Hero — restoration kit"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/05-accessories-480.webp",
+            "alt": "Leather Hero purse care kit accessories: a grey waffle-weave microfiber cloth and round buffing pad",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — purse care kit"
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Turn the pieces into a routine",
+      "paragraphs": [
+        "Once the buyer knows what is in the box, show how the pieces work together. A short step sequence, usually clean, condition, polish or protect, then buff, turns a collection of products into a routine the buyer can picture doing on a Sunday afternoon.",
+        "Each step should show the actual piece in use on real leather, with a short headline. Keep the number of steps honest. If the kit genuinely has four steps, show four; inventing extra steps to look thorough makes the routine feel like a chore. On social carousels the same sequence works well as vertical slides, which is how the Eagle boot care kit carousel in my portfolio is built."
+      ],
+      "figure": {
+        "kind": "sequence",
+        "label": "A TYPICAL LEATHER CARE KIT ROUTINE",
+        "caption": "Each step shows one piece doing one job. The sequence is what makes a kit feel like a complete solution instead of a bag of accessories.",
+        "items": [
+          {
+            "label": "CLEAN",
+            "note": "Saddle soap or cleaner with the applicator"
+          },
+          {
+            "label": "CONDITION",
+            "note": "Oil or conditioner worked into the leather"
+          },
+          {
+            "label": "BRUSH",
+            "note": "Horsehair brush to even the finish",
+            "emphasis": true
+          },
+          {
+            "label": "BUFF",
+            "note": "Cloth for the final shine"
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Give the tools their own moment",
+      "paragraphs": [
+        "Buyers tend to see the liquids and creams as the real product and the tools as free extras. That undervalues the kit. A genuine horsehair brush, a quality applicator or a lint-free microfiber cloth are reasons to choose your kit, so give at least one of them a dedicated image.",
+        "Show the tool close up, with the details that matter: the bristles, the wooden handle, the texture of the cloth. Add a few short benefit labels such as soft, lint free or reusable, but only those the brand can stand behind. If a piece is in the box, the buyer should understand why."
+      ]
+    },
+    {
+      "h2": "Be clear about materials",
+      "paragraphs": [
+        "Kits often mix products for different materials, such as a suede eraser in a general leather kit, or include products that are not suitable for some leathers. Buyers who own expensive boots or bags worry about damage, and that worry stops sales.",
+        "Use one image to show which pieces are for which materials, with real leather, suede and nubuck swatches or photos. Say clearly what the kit is not for if that applies. Honesty here prevents returns and the kind of review that says the product ruined my shoes."
+      ]
+    },
+    {
+      "h2": "A+ Content and comparison charts for kit ranges",
+      "paragraphs": [
+        "If the brand sells more than one kit, a comparison chart in A+ Content is one of the most useful things you can build. Many buyers are not sure whether they need a basic shine kit, a full conditioning kit or a suede kit. A chart that compares contents, materials and tasks keeps them inside your range while they decide.",
+        "Above the chart, use modules that repeat the story in more depth: what the kit does, every piece and its job, the formula, and a believable before-and-after on a real item. Build a separate mobile layout, since that is the version most shoppers see."
+      ],
+      "figure": {
+        "kind": "stack",
+        "label": "A+ MODULES FOR A CARE KIT",
+        "caption": "The comparison chart at the end helps buyers choose the right kit from your range instead of leaving to compare elsewhere.",
+        "items": [
+          {
+            "label": "THE PROMISE",
+            "note": "What the kit restores or protects"
+          },
+          {
+            "label": "EVERY PIECE",
+            "note": "Each item mapped to its job"
+          },
+          {
+            "label": "THE PROOF",
+            "note": "Before-and-after on a real item"
+          },
+          {
+            "label": "THE ROUTINE",
+            "note": "Steps in order"
+          },
+          {
+            "label": "COMPARE KITS",
+            "note": "Contents and materials side by side"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    {
+      "slug": "amazon-listing-design-shoe-care-brands",
+      "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
+    },
+    {
+      "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
+      "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream"
+    },
+    {
+      "slug": "amazon-infographic-design-best-practices",
+      "title": "Amazon Infographic Design: 7 Best Practices for Side Images That Convert"
+    }
+  ],
+  "conclusion": "A kit listing succeeds when the buyer can count the pieces, understand each one and picture using them together, all within a few swipes. Arrange the main image so the bundle reads at thumbnail size, let a labeled what’s-in-the-box image do the counting, show the routine step by step, and give the tools enough attention that they feel like value rather than filler. Do that and your kit stops competing on piece count alone."
+}

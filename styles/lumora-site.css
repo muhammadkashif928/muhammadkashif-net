@@ -132,6 +132,14 @@ html:has(.lx) body.noise::before { display: none; }
 .lx .pf-band + .pf-band { border-top: 1px solid #e6e5e2; }
 .lx .pf-band:nth-child(odd) { background: #f8f7f5; }
 .lx .pf-band .pf-note { margin-top: 0; }
+/* WorkThumbs — small real-work thumbnails inside a post */
+.lx .wt-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .75rem; }
+.lx .wt-item { display: flex; flex-direction: column; gap: .5rem; min-width: 0; }
+.lx .prose .wt-item > * + * { margin-top: 0; }
+.lx .prose .wt-item img { width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; border-radius: .875rem; background: #f1f0ee; }
+.lx .wt-item a { display: block; border-radius: .875rem; transition: opacity .2s; }
+.lx .wt-item a:hover { opacity: .85; }
+.lx .wt-title { font-size: .8125rem; line-height: 1.4; color: rgba(17,17,17,.6); }
 @media (min-width: 640px) {
   .lx .pf-compare { grid-template-columns: 1fr 1fr; }
   .lx .pf-sequence, .lx .prose .pf-sequence { grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); }

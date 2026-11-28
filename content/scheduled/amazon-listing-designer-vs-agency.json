@@ -1,0 +1,118 @@
+{
+  "slug": "amazon-listing-designer-vs-agency",
+  "title": "Amazon Listing Designer vs Agency: An Honest Comparison",
+  "category": "Hiring a Designer",
+  "image": "/api/cover/amazon-listing-designer-vs-agency",
+  "imageAlt": "Cover card: Amazon Listing Designer vs Agency, An Honest Comparison",
+  "service": "full-listing-design",
+  "excerpt": "When a freelance Amazon listing designer is the better choice, when an agency genuinely wins, and the questions that tell you which one your brand needs.",
+  "tags": ["Hiring a Designer", "Amazon Listing Design", "Private Label"],
+  "faqs": [
+    { "q": "Is a freelance designer always cheaper than an agency?", "a": "Usually for the same deliverable, because there is less overhead. But the right comparison is cost per useful outcome. An agency that also runs your advertising and keyword research may be better value if you need all of that, and a freelancer may be better value if you only need the creative." },
+    { "q": "What if my freelancer becomes unavailable?", "a": "It is a real risk. Reduce it by owning your layered source files, keeping a simple brand style guide, and agreeing response times up front. With those in place, another designer can pick up the work if needed." },
+    { "q": "Can I use a freelancer for design and an agency for advertising?", "a": "Yes, and many brands do. Make sure the two talk: the ad team should know which images and A+ modules are being tested, and the designer should see which search terms and audiences the ads target." },
+    { "q": "How do I check whether a designer understands my category?", "a": "Ask to see finished listings in your category or a close one, and ask them to explain why each image is in the order it is. Someone who understands the category will talk about buyer questions, not just style." }
+  ],
+  "intro": "I am a freelance Amazon listing designer, so you should read this knowing I have a side. I have still tried to write the comparison I would want if I were a brand owner deciding: where a freelancer is the better choice, where an agency genuinely wins, and how to tell which one fits your brand right now. Both can produce excellent listings. They are built for different situations, and most bad hiring decisions come from choosing the right kind of provider for the wrong situation.",
+  "sections": [
+    {
+      "h2": "What you are actually buying",
+      "paragraphs": [
+        "A listing designer sells creative work: the main image, the image set, A+ Content, the Brand Story and the Brand Store. A good one also plans that work, deciding what each image should say and in what order, based on your buyers and competitors.",
+        "An Amazon agency usually sells a broader service. Creative is often one part, alongside advertising management, keyword research, listing copy, inventory planning and account health. Some agencies do all of this well; others are strong in one area and outsource or template the rest. The first question is not who is better, but how much of that bundle you actually need."
+      ],
+      "figure": {
+        "kind": "compare",
+        "label": "TWO DIFFERENT PRODUCTS",
+        "caption": "A freelancer and an agency are not two prices for the same thing. One sells focused creative; the other sells a managed bundle of services.",
+        "items": [
+          { "label": "FREELANCE DESIGNER", "note": "Focused creative work, planned and made by one person. You manage the rest of the account or use other specialists." },
+          { "label": "FULL-SERVICE AGENCY", "note": "Creative plus advertising, copy, research and account management, coordinated by an account manager." }
+        ]
+      }
+    },
+    {
+      "h2": "Where a freelance designer wins",
+      "paragraphs": [
+        "The biggest advantage is that the person you talk to is the person doing the work. Nothing is lost between an account manager, a strategist and a junior designer. When you explain that buyers always ask whether a conditioner darkens tan leather, that detail goes straight into the image set.",
+        "A specialist freelancer also tends to know a category deeply. Most of my work is shoe care, leather care and footwear, so I already know the questions those buyers ask and the claims that need care. A generalist agency team may be learning your category on your budget."
+      ],
+      "bullets": [
+        { "lead": "Direct communication", "text": "you brief the person who designs, with no hand-offs" },
+        { "lead": "Category depth", "text": "a specialist knows your buyers’ questions before the brief" },
+        { "lead": "Consistency", "text": "one designer keeps every listing and the Brand Store visually coherent" },
+        { "lead": "Lower overhead", "text": "you pay for the work, not for account layers" }
+      ],
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "One designer across a brand’s whole catalog keeps the main images, infographics and before-and-afters consistent, from shoe cream to boot stretchers.",
+        "items": [
+          { "src": "/case-studies/eagle-shoe-care-shoe-cream/01-main-480.webp", "alt": "Eagle shoe cream main image: open jar of black cream with the lid leaning against it, brush and cloth, on white", "href": "/portfolio/eagle-shoe-care-shoe-cream/", "title": "Eagle Shoe Care — main image" },
+          { "src": "/case-studies/leather-hero-boot-stretcher/02-calf-shaft-480.webp", "alt": "Leather Hero boot stretcher infographic: the stretcher inside a tooled cowboy boot with arrows showing the shaft widening", "href": "/portfolio/leather-hero-boot-stretcher/", "title": "Leather Hero — infographic" },
+          { "src": "/case-studies/leather-hero-restoration-kit/03-sofa-before-after-480.webp", "alt": "Before and after of a black leather sofa, cracked and faded on the left, restored to deep black on the right", "href": "/portfolio/leather-hero-restoration-kit/", "title": "Leather Hero — before and after" },
+          { "src": "/case-studies/disposable-foot-socks/07-one-size-480.webp", "alt": "Disposable foot socks fit image: two feet in sheer low-cut socks on a white floor with a for both men and women icon", "href": "/portfolio/disposable-foot-socks/", "title": "Foot socks — fit image" }
+        ]
+      }
+    },
+    {
+      "h2": "Where an agency genuinely wins",
+      "paragraphs": [
+        "An agency is the better choice when you need many things done at once and do not have the time or team to coordinate them. If you are launching a large catalog, need advertising run daily, and want one point of contact accountable for the whole account, a good agency is built for that.",
+        "Agencies also handle volume and continuity better. A team can deliver many listings in parallel, cover holidays and absences, and keep going if one person leaves. If a single person being unavailable for a week would hurt your business, that matters."
+      ],
+      "bullets": [
+        { "lead": "Breadth", "text": "advertising, copy, research and creative under one roof" },
+        { "lead": "Volume", "text": "many listings delivered in parallel for big launches" },
+        { "lead": "Continuity", "text": "a team covers absences and staff changes" },
+        { "lead": "One accountable contact", "text": "useful when the founder has no time to coordinate specialists" }
+      ]
+    },
+    {
+      "h2": "The risks on each side",
+      "paragraphs": [
+        "With a freelancer, the main risks are availability and scope. One person can get busy or ill, and a freelancer who only does design will not fix an advertising problem. Protect yourself by owning your source files, agreeing timelines in writing and keeping a simple brand guide.",
+        "With an agency, the main risks are dilution and lock-in. The senior people who win your business may not be the people who do the work, and creative can become templated across clients. Retainers and minimum terms can also make it hard to leave. Ask who exactly will design your images and whether you own the files."
+      ],
+      "figure": {
+        "kind": "grid",
+        "label": "WHAT TO WATCH FOR",
+        "caption": "Each option has a predictable weak spot. Most of them can be managed with clear terms before work starts.",
+        "items": [
+          { "label": "FREELANCER: AVAILABILITY", "note": "Agree response times and own your files" },
+          { "label": "FREELANCER: SCOPE", "note": "Design only; ads need someone else" },
+          { "label": "AGENCY: HAND-OFFS", "note": "Ask who actually does the design", "emphasis": true },
+          { "label": "AGENCY: LOCK-IN", "note": "Check minimum terms and file ownership" }
+        ]
+      }
+    },
+    {
+      "h2": "Questions that decide it for your brand",
+      "paragraphs": [
+        "Answer these honestly and the choice usually makes itself. If most of your answers point to needing creative done well by someone who knows your category, a specialist freelancer is likely the better fit. If they point to needing a whole account managed, look at agencies."
+      ],
+      "figure": {
+        "kind": "sequence",
+        "label": "A QUICK DECISION PATH",
+        "caption": "Start with what is actually broken. If it is the listing creative, hire for creative. If it is the whole account, hire for the whole account.",
+        "items": [
+          { "label": "WHAT IS BROKEN?", "note": "Creative, ads, or the whole account" },
+          { "label": "WHO MANAGES?", "note": "Do you have time to coordinate specialists?" },
+          { "label": "HOW MUCH VOLUME?", "note": "A few listings or a large launch" },
+          { "label": "WHO DESIGNS?", "note": "See their work in your category", "emphasis": true }
+        ]
+      }
+    },
+    {
+      "h2": "Comparing quotes fairly",
+      "paragraphs": [
+        "Whichever you choose, compare offers on the same terms: what exactly is delivered, who plans it, how many revisions are included, whether you receive layered source files, and whether the work is checked on a phone before delivery. A cheap offer that leaves the planning to you and an expensive one that hands it to a junior designer can both disappoint. My published prices are in the pricing guide linked below, so you have at least one fully transparent benchmark."
+      ]
+    }
+  ],
+  "related": [
+    { "slug": "amazon-listing-design-cost", "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027" },
+    { "slug": "how-to-hire-amazon-listing-designer", "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House" },
+    { "slug": "amazon-listing-audit-checklist", "title": "Amazon Listing Audit: A Pre-Redesign Checklist for Private Label Sellers" }
+  ],
+  "conclusion": "A freelancer and an agency are not cheaper and dearer versions of the same service. A specialist designer gives you focused, consistent creative from the person you actually talk to. A good agency gives you breadth, volume and one accountable contact for the whole account. Work out what is actually holding your listing back, decide how much coordination you can handle yourself, and hire the kind of help built for that."
+}

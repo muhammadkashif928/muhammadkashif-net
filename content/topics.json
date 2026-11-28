@@ -2,18 +2,6 @@
   "//": "Daily post queue. The workflow takes the first item whose slug is not already in data/blog.js, writes it, then moves it to `used`. Refill `queue` when it drops below ~10 \u2014 the Monday brief flags this. Each item is a commissioning brief, not a title: `angle` is what makes the post worth existing.",
   "queue": [
     {
-      "slug": "amazon-listing-designer-vs-agency",
-      "workingTitle": "Hiring an Amazon Listing Designer vs an Agency",
-      "intent": "commercial",
-      "angle": "Honest comparison including where an agency genuinely wins. Written for a brand owner deciding, not to sell one side."
-    },
-    {
-      "slug": "amazon-before-after-images-compliance",
-      "workingTitle": "Before-and-After Images on Amazon: What Is Allowed",
-      "intent": "informational",
-      "angle": "The most persuasive image type in leather and shoe care, and the one sellers are most afraid of using. What the guidelines actually restrict versus what people assume."
-    },
-    {
       "slug": "amazon-main-image-white-background-rules",
       "workingTitle": "Amazon Main Image Rules Sellers Still Get Wrong",
       "intent": "informational",
@@ -184,6 +172,18 @@
       "workingTitle": "Sizing Images That Reduce Footwear Returns",
       "intent": "informational",
       "angle": "Returns are a margin problem disguised as a design problem. What a sizing image has to do to actually prevent one."
+    },
+    {
+      "slug": "amazon-listing-designer-vs-agency",
+      "workingTitle": "Hiring an Amazon Listing Designer vs an Agency",
+      "intent": "commercial",
+      "angle": "Honest comparison including where an agency genuinely wins. Written for a brand owner deciding, not to sell one side."
+    },
+    {
+      "slug": "amazon-before-after-images-compliance",
+      "workingTitle": "Before-and-After Images on Amazon: What Is Allowed",
+      "intent": "informational",
+      "angle": "The most persuasive image type in leather and shoe care, and the one sellers are most afraid of using. What the guidelines actually restrict versus what people assume."
     }
   ]
 }

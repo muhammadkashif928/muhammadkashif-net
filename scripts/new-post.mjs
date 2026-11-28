@@ -31,6 +31,11 @@
  *       "label": "OPTIONAL EYEBROW",
  *       "caption": "Required. What the reader should take from it.",
  *       "items": [{ "label": "...", "note": "...", "emphasis": false }]
+ *     },
+ *     "work": {                         // optional: 2-4 real portfolio thumbnails
+ *       "label": "FROM MY WORK",
+ *       "caption": "What these examples show.",
+ *       "items": [{ "src": "/case-studies/<project>/<file>", "alt": "...", "href": "/portfolio/<project>/", "title": "Client — piece" }]
  *     }
  *   }],
  *   "conclusion": "Closing paragraph."
@@ -83,6 +88,17 @@ for (const [i, s] of (brief.sections || []).entries()) {
   need(`sections[${i}].figure.caption`, Boolean(f.caption), 'every figure needs a caption')
   need(`sections[${i}].figure.items`, Array.isArray(f.items) && f.items.length >= 2, 'needs at least 2 items')
   if (f.kind === 'compare') need(`sections[${i}].figure.items`, f.items?.length === 2, 'compare takes exactly 2 items')
+}
+for (const [i, s] of (brief.sections || []).entries()) {
+  if (!s.work) continue
+  const items = s.work.items
+  need(`sections[${i}].work.items`, Array.isArray(items) && items.length >= 2 && items.length <= 4, 'needs 2-4 thumbnails')
+  for (const [j, it] of (items || []).entries()) {
+    // Only images already published on a portfolio page — never unpublished client work.
+    const ok = /^\/case-studies\/[a-z0-9-]+\/[^\s/]+\.(jpe?g|png|webp)$/i.test(it.src || '')
+    need(`sections[${i}].work.items[${j}].src`, ok && fs.existsSync(path.join(ROOT, 'public', it.src)), 'must be an existing /case-studies/ image')
+    need(`sections[${i}].work.items[${j}].alt`, it.alt?.length >= 20, 'needs a real description, 20+ characters')
+  }
 }
 need('conclusion', brief.conclusion?.length >= 150, 'conclusion is too short')
 
@@ -156,7 +172,22 @@ function renderFigure(f) {
   return `        <PostFigure\n          ${attrs.join('\n          ')}\n          items={[${items}]}\n        />`
 }
 
+/** Serialise a real-work strip into a <WorkThumbs> call. */
+function renderWork(w) {
+  const items = (w.items || []).slice(0, 4).map((it) => {
+    const parts = [`src: ${jsStr(it.src)}`, `alt: ${jsStr(it.alt)}`]
+    if (it.href) parts.push(`href: ${jsStr(it.href)}`)
+    if (it.title) parts.push(`title: ${jsStr(it.title)}`)
+    return `{ ${parts.join(', ')} }`
+  }).join(', ')
+  const attrs = []
+  if (w.label) attrs.push(`label=${jsStr(w.label)}`)
+  if (w.caption) attrs.push(`caption=${jsStr(w.caption)}`)
+  return `        <WorkThumbs\n          ${attrs.join('\n          ')}\n          items={[${items}]}\n        />`
+}
+
 const usesFigures = (brief.sections || []).some((s) => s.figure)
+const usesWork = (brief.sections || []).some((s) => s.work)
 
 const body = brief.sections.map((s) => {
   const paras = s.paragraphs.map((p) => `        <p>\n          ${jsxText(p)}\n        </p>`).join('\n')
@@ -168,7 +199,8 @@ const body = brief.sections.map((s) => {
       ).join('\n') + '\n        </ul>'
     : ''
   const figure = s.figure ? '\n' + renderFigure(s.figure) : ''
-  return `        <h2>${jsxText(s.h2)}</h2>\n${paras}${bullets}${figure}`
+  const work = s.work ? '\n' + renderWork(s.work) : ''
+  return `        <h2>${jsxText(s.h2)}</h2>\n${paras}${bullets}${figure}${work}`
 }).join('\n\n')
 
 const related = brief.related?.length
@@ -182,7 +214,7 @@ const sources = brief.sources?.length
   : ''
 
 const page = `import BlogLayout from '@/components/BlogLayout'
-import BlogStructuredData from '@/components/BlogStructuredData'${usesFigures ? "\nimport PostFigure from '@/components/PostFigure'" : ''}
+import BlogStructuredData from '@/components/BlogStructuredData'${usesFigures ? "\nimport PostFigure from '@/components/PostFigure'" : ''}${usesWork ? "\nimport WorkThumbs from '@/components/WorkThumbs'" : ''}
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 

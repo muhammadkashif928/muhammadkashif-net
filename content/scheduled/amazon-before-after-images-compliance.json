@@ -1,0 +1,205 @@
+{
+  "slug": "amazon-before-after-images-compliance",
+  "title": "Before-and-After Images on Amazon: What Is Actually Allowed",
+  "category": "Amazon Image Compliance",
+  "image": "/api/cover/amazon-before-after-images-compliance",
+  "imageAlt": "Cover card: Before-and-After Images on Amazon, What Is Actually Allowed",
+  "service": "product-infographics",
+  "excerpt": "Where before-and-after images can go on an Amazon listing, the categories where they are restricted, and how to make one believable for leather and shoe care.",
+  "tags": [
+    "Amazon Image Compliance",
+    "Leather Care",
+    "Product Infographics"
+  ],
+  "faqs": [
+    {
+      "q": "Can a before-and-after image be my Amazon main image?",
+      "a": "No. The main image must show the product itself on a pure white background without added text or graphics. A split before-and-after scene belongs in the secondary images or A+ Content."
+    },
+    {
+      "q": "Are before-and-after images banned in some Amazon categories?",
+      "a": "Some categories, such as weight loss, health and certain personal care products, restrict or closely scrutinize before-and-after imagery and the claims that go with it. Check the current category style guide and restricted product policies for your category before designing one. Leather and shoe care listings commonly use them on secondary images."
+    },
+    {
+      "q": "Can I retouch a before-and-after image?",
+      "a": "You can correct exposure, color balance and dust so the photo is clear, as long as both halves get the same treatment. Retouching the after side to create a result the product did not produce turns proof into a misleading claim."
+    },
+    {
+      "q": "Do I need to add a disclaimer such as results may vary?",
+      "a": "A small, honest condition is often useful, especially if results depend on the leather type or condition. It should not be used to excuse an image that exaggerates; the image itself should be representative."
+    }
+  ],
+  "intro": "In leather and shoe care, the before-and-after is the most persuasive image a listing can have. A scuffed, dull boot next to the same boot clean and shining says more than any bullet point. It is also the image sellers are most nervous about, because they have heard that Amazon does not allow before-and-after images, or that it gets listings suppressed. The truth is more specific than that. There is one place it is never allowed, a few categories where it is restricted, and a set of honesty rules that apply everywhere. This post explains all three, and how I design before-and-after images that are both compliant and believable.",
+  "sections": [
+    {
+      "h2": "The one place it is never allowed: the main image",
+      "paragraphs": [
+        "Amazon’s main image rules are strict and enforced automatically. The main image has to show the product you are selling, on a pure white background, filling most of the frame, with no added text, graphics or inset images. A split before-and-after scene breaks those rules on several counts, so it cannot be the main image.",
+        "That rule is about the first image only. It says nothing about the rest of the image set or A+ Content, which is where the before-and-after belongs anyway. The main image wins the click; the before-and-after closes the case once the buyer is on your page."
+      ]
+    },
+    {
+      "h2": "The categories where it is restricted",
+      "paragraphs": [
+        "Some categories treat before-and-after imagery with extra caution. Weight loss, health products and some personal care products are the usual examples, because a before-and-after there implies a claim about the body. In those categories, images and claims can be restricted or reviewed more closely, and the rules change over time.",
+        "If you sell in one of those categories, read the current category style guide and Amazon’s restricted product policies before designing anything. Leather and shoe care products are not in that group. Brands in this niche routinely use before-and-after images in secondary slots and A+ Content, and my own listings for leather care brands rely on them."
+      ],
+      "figure": {
+        "kind": "grid",
+        "label": "WHERE A BEFORE-AND-AFTER CAN GO",
+        "caption": "The main image is off limits in every category. Secondary images and A+ Content are where proof belongs, subject to your category’s rules.",
+        "items": [
+          {
+            "label": "MAIN IMAGE",
+            "note": "Never. Product on white only"
+          },
+          {
+            "label": "SECONDARY IMAGES",
+            "note": "Usually yes; early in the set",
+            "emphasis": true
+          },
+          {
+            "label": "A+ CONTENT",
+            "note": "Yes, as a proof module"
+          },
+          {
+            "label": "RESTRICTED CATEGORIES",
+            "note": "Check the current policy first"
+          }
+        ]
+      }
+    },
+    {
+      "h2": "The honesty rule that applies everywhere",
+      "paragraphs": [
+        "Even where before-and-after images are allowed, they are still advertising. In the US, advertising must be truthful and not misleading, and claims need support. A before-and-after is a claim in picture form: it says this product produces this result.",
+        "In practice that means three things. The result must be real, produced by the product being sold. It should be representative of what a normal buyer can expect, not the single best result from many attempts. And the image must not be edited to show more change than actually happened."
+      ],
+      "bullets": [
+        {
+          "lead": "Real",
+          "text": "the after state was produced by this product, not a different one or a replacement item"
+        },
+        {
+          "lead": "Representative",
+          "text": "a typical result on typical leather, not a hand-picked miracle"
+        },
+        {
+          "lead": "Unexaggerated",
+          "text": "the same retouching on both halves, and none that adds to the result"
+        }
+      ]
+    },
+    {
+      "h2": "What makes a before-and-after believable",
+      "paragraphs": [
+        "Compliance is the floor. The reason to get the details right is that buyers have seen many fake before-and-afters, and they are good at spotting them. An image that looks too good does not just fail to persuade; it makes the buyer doubt the whole listing.",
+        "The most important rule is sameness. The same item, under the same light, from the same angle, at the same distance. When the only thing that changes is the condition of the leather, the buyer reads it as proof. When the shoe also moves, the light gets warmer and the background changes, the buyer suspects a different shoe."
+      ],
+      "figure": {
+        "kind": "compare",
+        "label": "PROOF OR TRICK?",
+        "caption": "Buyers judge a before-and-after by what else changes. If only the leather changes, it reads as proof.",
+        "items": [
+          {
+            "label": "LOOKS STAGED",
+            "note": "Different angle and light, a suspiciously brand-new after shoe, heavy glow added to the shine."
+          },
+          {
+            "label": "LOOKS REAL",
+            "note": "Same boot, same light, same angle. A clear, modest improvement in color, scuffs and shine."
+          }
+        ]
+      },
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "Before-and-after images from real leather care listings. In each one the item, light and angle stay the same, so only the leather changes.",
+        "items": [
+          {
+            "src": "/case-studies/eagle-shoe-care-shoe-cream/03-before-after-480.webp",
+            "alt": "Before and after on black cap-toe boots: scratched and dull on the left, smooth and shining on the right",
+            "href": "/portfolio/eagle-shoe-care-shoe-cream/",
+            "title": "Eagle Shoe Care — scuff coverage"
+          },
+          {
+            "src": "/case-studies/leather-hero-restoration-kit/03-sofa-before-after-480.webp",
+            "alt": "Before and after of a black leather sofa, cracked and faded on the left, restored to deep black on the right",
+            "href": "/portfolio/leather-hero-restoration-kit/",
+            "title": "Leather Hero — sofa restoration"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/04-before-after-480.webp",
+            "alt": "Before and after of an aged leather crossbody bag split down the middle, cracked and faded on the left, deep and supple on the right",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — purse care"
+          },
+          {
+            "src": "/case-studies/leather-hero-boot-stretcher/05-before-after-480.webp",
+            "alt": "Before and after of the same tooled cowboy boot shaft, the opening visibly wider after stretching",
+            "href": "/portfolio/leather-hero-boot-stretcher/",
+            "title": "Leather Hero — boot stretcher"
+          }
+        ]
+      }
+    },
+    {
+      "h2": "How I plan a before-and-after for leather care",
+      "paragraphs": [
+        "Start with a real item in genuinely worn condition: scuffed toes, dry or faded leather, visible salt marks. Photograph it on a tripod with fixed lighting before anything is applied. Then treat it with the product exactly as the instructions describe, without moving the camera or the light, and photograph it again.",
+        "If the result is strong, a clean side-by-side or a split down the middle of one item works best. If the result is subtle, a close-up of the treated area tells the story better than a wide shot. A short label naming what changed, such as scuff coverage or color restored, helps the buyer read it in a second."
+      ],
+      "figure": {
+        "kind": "sequence",
+        "label": "SHOOTING A BELIEVABLE BEFORE-AND-AFTER",
+        "caption": "The camera and light never move. The only variable is the product being applied, which is exactly what the buyer needs to see.",
+        "items": [
+          {
+            "label": "REAL WORN ITEM",
+            "note": "Genuine scuffs, dryness or fading"
+          },
+          {
+            "label": "LOCK THE SETUP",
+            "note": "Tripod, fixed light, fixed angle"
+          },
+          {
+            "label": "APPLY AS DIRECTED",
+            "note": "Follow the product instructions"
+          },
+          {
+            "label": "SHOOT THE AFTER",
+            "note": "Same frame, same light",
+            "emphasis": true
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Where to place it in the image set",
+      "paragraphs": [
+        "For a demonstration product like shoe cream, conditioner or cleaner, the before-and-after should come early, usually second or third after the what’s-in-the-box image. Many buyers do not swipe far, and the proof is the reason they will buy.",
+        "Repeat it in A+ Content as a dedicated proof module, ideally on a different item, such as a bag or a sofa if the product works on those too. A second, different example tells the buyer the first one was not a one-off."
+      ]
+    },
+    {
+      "h2": "Conditions belong beside the claim",
+      "paragraphs": [
+        "If the result depends on the leather, say so next to the image, not in a footnote. Phrases such as on smooth leather, after two applications or test on a hidden area first are honest and reassuring. Buyers with expensive leather want to know the limits before they buy, and stating them reduces both returns and negative reviews."
+      ]
+    }
+  ],
+  "related": [
+    {
+      "slug": "why-amazon-rejects-product-images",
+      "title": "Why Amazon Rejects Product Images: Common Compliance Mistakes and How to Fix Them"
+    },
+    {
+      "slug": "amazon-listing-design-shoe-care-brands",
+      "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
+    },
+    {
+      "slug": "amazon-image-requirements-2026",
+      "title": "Amazon Image Requirements 2026: The Complete Technical Specs Guide"
+    }
+  ],
+  "conclusion": "Before-and-after images are not banned on Amazon. They are banned from the main image, restricted in a few sensitive categories, and held to the same honesty standard as every other claim. For leather and shoe care they are the most persuasive image you can have, provided the result is real, representative and shot so that only the leather changes. Get that right and the image does the selling the bullet points cannot."
+}
