@@ -5,6 +5,15 @@ export const runtime = 'edge'
 
 const SIZE = { width: 1200, height: 630 }
 
+// The default 1200×630 is the social share size. Pages that show the cover
+// in a differently shaped box ask for that shape (lib/cover.js) so the box's
+// object-fit: cover never crops the title off the sides.
+const SHAPES = {
+  '4x3': { width: 1200, height: 900 },
+  '16x10': { width: 1200, height: 750 },
+  '16x9': { width: 1200, height: 675 },
+}
+
 const PAPER = '#faf8f4'
 const ACCENT = '#40513d'
 const INK = '#252820'
@@ -21,9 +30,13 @@ export async function GET(request, { params }) {
   }
   if (!post) return new Response('Not found', { status: 404 })
 
+  const size = SHAPES[new URL(request.url).searchParams.get('ar')] || SIZE
+
   const display = 'sans-serif'
   const len = post.title.length
-  const titleSize = len > 78 ? 56 : len > 58 ? 66 : len > 40 ? 76 : 84
+  const baseTitle = len > 78 ? 56 : len > 58 ? 66 : len > 40 ? 76 : 84
+  // Taller shapes have room for a larger title.
+  const titleSize = size.height >= 900 ? Math.round(baseTitle * 1.15) : baseTitle
 
   return new ImageResponse(
     (
@@ -88,7 +101,7 @@ export async function GET(request, { params }) {
       </div>
     ),
     {
-      ...SIZE,
+      ...size,
       headers: {
         // Deliberately NOT immutable. The URL is stable but the image is
         // derived from the post title and the cover design, both of which can

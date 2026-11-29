@@ -4,6 +4,7 @@
 // the scroll-reveal classes (those are only wired up once, on page load).
 import { useMemo, useState } from 'react'
 import { Icon } from './Icons'
+import { coverFor } from '@/lib/cover'
 
 export default function BlogExplorer({ items }) {
   const [query, setQuery] = useState('')
@@ -42,7 +43,7 @@ export default function BlogExplorer({ items }) {
         <>
           {showFeature && feature && (
             <a className="bx__feature" href={feature.href}>
-              <div className="bx__feature-img"><img src={feature.image} alt={feature.alt || feature.title} width="1200" height="675" /></div>
+              <div className="bx__feature-img"><img src={coverFor(feature.image, '16x10')} alt={feature.alt || feature.title} width="1200" height="675" /></div>
               <div className="bx__feature-copy">
                 <p className="atile__meta"><span>Latest · {feature.category}</span><span>{feature.date}</span></p>
                 <h2>{feature.title}</h2>
@@ -55,7 +56,7 @@ export default function BlogExplorer({ items }) {
             {cards.map(item => (
               <li key={item.href}>
                 <a className="atile" href={item.href}>
-                  <div className="atile__img"><img src={item.image} alt={item.alt || item.title} width="960" height="640" loading="lazy" /></div>
+                  <div className="atile__img"><img src={coverFor(item.image, '4x3')} alt={item.alt || item.title} width="960" height="640" loading="lazy" /></div>
                   <div className="atile__body">
                     <div className="atile__meta"><span>{item.category}</span><span>{item.date}</span></div>
                     <h3>{item.title}</h3>

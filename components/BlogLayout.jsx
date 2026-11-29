@@ -7,6 +7,7 @@ import LxShell from '@/components/lx/LxShell'
 import HeroWater from '@/components/lx/HeroWater'
 import { Icon, Pill } from '@/components/lx/Icons'
 import { blogPosts } from '@/data/blog'
+import { coverFor } from '@/lib/cover'
 import CommentSection from '@/components/CommentSection'
 import { servicePresentation } from '@/data/service-presentation'
 
@@ -75,7 +76,7 @@ export default function BlogLayout({ children, title, category, date, image, ima
         {image && (
           <div className="shell">
             <figure className="acover rv" data-gate="" style={{ '--ry': '20px', '--rd': '400ms' }}>
-              <img src={image} alt={imageAlt || title} width="1600" height="900" fetchPriority="high" />
+              <img src={coverFor(image, '16x9')} alt={imageAlt || title} width="1600" height="900" fetchPriority="high" />
               {caption && <figcaption>{caption}</figcaption>}
             </figure>
           </div>
@@ -120,7 +121,7 @@ export default function BlogLayout({ children, title, category, date, image, ima
               {relatedPosts.map((post, i) => (
                 <li key={post.slug} className="rv" style={{ '--rd': `${i * 90}ms` }}>
                   <a className="atile" href={`/${post.slug}/`}>
-                    <div className="atile__img"><img src={post.image} alt={post.imageAlt || post.title} width="640" height="400" loading="lazy" /></div>
+                    <div className="atile__img"><img src={coverFor(post.image, '4x3')} alt={post.imageAlt || post.title} width="640" height="400" loading="lazy" /></div>
                     <div className="atile__body">
                       <div className="atile__meta"><span>{post.category}</span><span>{post.date}</span></div>
                       <h3>{post.title}</h3>
