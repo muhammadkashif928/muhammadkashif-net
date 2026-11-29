@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'suede-protector-tiktok-carousel-case-study',
+    title: 'Suede Protector TikTok Carousel: A Leather Hero Case Study',
+    category: 'Case Study',
+    date: 'November 29, 2026',
+    publishedAt: '2026-11-29T12:31:58+08:00',
+    updatedAt: '2026-11-29T12:31:58+08:00',
+    image: '/images/blog/suede-protector-tiktok-carousel-case-study.jpg',
+    imageAlt: 'Leather Hero Suede Protector spray bottle standing between two tan sheepskin boots, the left boot darkened by water stains and the right one with water beading on the suede',
+    imageCaption: 'From the Leather Hero Suede Protector carousel, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed a five-slide TikTok photo carousel for a suede protector spray: a side-by-side hook, two simple steps, a water test and a winter result.',
+    tags: ['TikTok Carousel', 'Shoe Care', 'Suede Protector', 'Case Study'],
+    faqs: [
+      {
+        q: 'What should a TikTok carousel for a suede protector show?',
+        a: 'The thing the spray prevents. A bottle on its own says nothing, because protection is invisible until water hits the material. Show an unprotected and a protected boot side by side, show how to apply it, then show water running off. Keep the same boot and setting throughout so the proof reads as the result of the steps.',
+      },
+      {
+        q: 'How many slides should a how-to carousel for shoe care have?',
+        a: 'As many as the routine needs and no more. A suede protector has two steps, spray and let dry, so this carousel used five slides: a hook, the two steps, a proof slide and a result. A kit with more steps can justify a longer carousel, but every slide should do one job.',
+      },
+      {
+        q: 'What size are TikTok photo carousel slides?',
+        a: 'I designed these as vertical 9:16 slides, which fill a phone screen in the TikTok feed. Keep headlines and product labels away from the very top and bottom edges, where the app places its own buttons and captions.',
+      },
+      {
+        q: 'Can the same images be reused on Amazon or a Shopify store?',
+        a: 'The photography and the story can, but the layout usually needs rebuilding. Amazon secondary images are typically square, and a store product page has its own crop. I plan carousel scenes so the product and the key moment sit near the center, which makes them easier to recrop for other placements.',
+      },
+    ],
+  },
+  {
     slug: 'amazon-listing-design-shoe-care-brands',
     title: 'Amazon Listing Design for Shoe Care Brands: The Complete Guide',
     category: 'Shoe Care Listing Design',

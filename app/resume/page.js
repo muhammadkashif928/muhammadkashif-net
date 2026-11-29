@@ -92,6 +92,7 @@ const projects = [
   { name: 'Eagle Shoe Care — Shoe Cream', type: 'Amazon · Listing set', href: '/portfolio/eagle-shoe-care-shoe-cream/', note: 'Ten-image listing set for a black shoe cream with brush and buffing cloth.' },
   { name: 'Fiamme — Brand Store', type: 'Amazon · Brand Store', href: '/portfolio/fiamme-brand-store/', note: 'Seven-module Amazon Brand Store for a luxury suede and nubuck cleaning kit.' },
   { name: 'Leather Hero — Care Kit Carousel', type: 'Social · Carousel', href: '/portfolio/leather-hero-care-kit-carousel/', note: 'Seven-slide vertical carousel that takes one car seat from dirty to clean.' },
+  { name: 'Leather Hero — Suede Protector Carousel', type: 'TikTok · Carousel', href: '/portfolio/leather-hero-suede-protector-carousel/', note: 'Five-slide TikTok carousel with a water test on sheepskin boots.' },
   { name: 'Eagle Shoe Care — Saddle Soap Kit Carousel', type: 'Social · Carousel', href: '/portfolio/eagle-saddle-soap-kit-carousel/', note: 'Five-slide carousel: brush, scrub and wipe a muddy boot clean.' },
   { name: 'Eagle Shoe Care — Boot Care Kit Carousel', type: 'Social · Carousel', href: '/portfolio/eagle-leather-care-kit-carousel/', note: 'Six-slide carousel for the five-piece kit, from brushing to mink oil.' },
 ]

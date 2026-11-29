@@ -2,8 +2,8 @@
   "slug": "shoe-care-kit-listing-images",
   "title": "Shoe Care Kit Listings on Amazon: Show What’s in the Box",
   "category": "Shoe Care Listing Design",
-  "image": "/api/cover/shoe-care-kit-listing-images",
-  "imageAlt": "Cover card: Shoe Care Kit Listings on Amazon, Show What’s in the Box",
+  "image": "/images/blog/shoe-care-kit-listing-images.jpg",
+  "imageAlt": "The Eagle black shoe cream jar beside a wooden-handled horsehair applicator brush and a folded white buffing cloth, with callouts naming each piece",
   "service": "full-listing-design",
   "excerpt": "How to design Amazon images for shoe and leather care kits so buyers can count the pieces, understand each one and picture the routine they are buying.",
   "tags": [
@@ -176,5 +176,6 @@
       "title": "Amazon Infographic Design: 7 Best Practices for Side Images That Convert"
     }
   ],
-  "conclusion": "A kit listing succeeds when the buyer can count the pieces, understand each one and picture using them together, all within a few swipes. Arrange the main image so the bundle reads at thumbnail size, let a labeled what’s-in-the-box image do the counting, show the routine step by step, and give the tools enough attention that they feel like value rather than filler. Do that and your kit stops competing on piece count alone."
+  "conclusion": "A kit listing succeeds when the buyer can count the pieces, understand each one and picture using them together, all within a few swipes. Arrange the main image so the bundle reads at thumbnail size, let a labeled what’s-in-the-box image do the counting, show the routine step by step, and give the tools enough attention that they feel like value rather than filler. Do that and your kit stops competing on piece count alone.",
+  "imageCaption": "From the Eagle Shoe Care shoe cream listing set, shown with the client's permission."
 }

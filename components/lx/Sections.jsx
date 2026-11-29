@@ -92,6 +92,16 @@ export const PORTFOLIO_ONLY = [
     tags: ['Custom Website', 'Next.js', 'B2B Wholesale'],
   },
   {
+    slug: 'leather-hero-suede-protector-carousel',
+    category: 'carousels',
+    href: '/portfolio/leather-hero-suede-protector-carousel/',
+    img: '/images/lx/work/leather-hero-suede-protector-carousel.webp',
+    meta: 'Shoe Care — TikTok carousel',
+    title: 'Leather Hero — Suede Protector Carousel',
+    desc: 'A suede protector spray told as a five-slide vertical TikTok carousel on one pair of sheepskin boots — the comparison, two steps, a water test and winter wear.',
+    tags: ['5-Slide Carousel', 'TikTok', 'Water Test'],
+  },
+  {
     slug: 'eagle-leather-care-kit-carousel',
     category: 'carousels',
     href: '/portfolio/eagle-leather-care-kit-carousel/',

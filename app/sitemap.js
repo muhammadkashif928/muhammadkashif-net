@@ -3,7 +3,7 @@ import { services } from '@/data/services'
 import { FEATURED, PORTFOLIO_ONLY } from '@/components/lx/Sections'
 
 const baseUrl = 'https://muhammadkashif.net'
-const siteUpdated = '2026-11-29T00:30:00+08:00'
+const siteUpdated = '2026-11-29T12:31:00+08:00'
 
 function route(path, changeFrequency, priority, lastModified = siteUpdated) {
   return {
@@ -32,6 +32,7 @@ export default function sitemap() {
     route('/ai-ad-videos/', 'monthly', 0.9, '2026-11-24'),
     route('/portfolio/ventara-one-website/', 'monthly', 0.9, '2026-11-24'),
     route('/portfolio/designer-trends-inc-website/', 'monthly', 0.9, '2026-11-24'),
+    route('/portfolio/leather-hero-suede-protector-carousel/', 'monthly', 0.9, '2026-11-29'),
     route('/portfolio/eagle-leather-care-kit-carousel/', 'monthly', 0.9, '2026-11-25'),
     route('/portfolio/eagle-saddle-soap-kit-carousel/', 'monthly', 0.9, '2026-11-25'),
     route('/portfolio/leather-hero-care-kit-carousel/', 'monthly', 0.9, '2026-11-23'),

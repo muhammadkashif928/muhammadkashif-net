@@ -39,6 +39,16 @@ export const portfolioProjects = [
     software: ['HTML', 'CSS', 'JavaScript', 'Next.js', 'Tailwind CSS'],
   },
   {
+    slug: 'leather-hero-suede-protector-carousel',
+    path: '/portfolio/leather-hero-suede-protector-carousel/',
+    tag: 'TIKTOK CAROUSEL',
+    title: 'Leather Hero — Suede Protector Carousel',
+    desc: 'A suede protector spray told as a five-slide 9:16 TikTok carousel — one pair of sheepskin boots, from the comparison through a water test to winter wear.',
+    img: '/case-studies/leather-hero-suede-protector-carousel/share.jpg',
+    date: 'Nov 29, 2026',
+    software: ['Claude', 'ChatGPT', 'Gemini', 'Photoshop', 'Lightroom'],
+  },
+  {
     slug: 'eagle-leather-care-kit-carousel',
     path: '/portfolio/eagle-leather-care-kit-carousel/',
     tag: 'LIFESTYLE CAROUSEL',
