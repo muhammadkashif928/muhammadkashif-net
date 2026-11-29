@@ -48,6 +48,26 @@ const prose = source
   .replace(/\{[^{}]*\}/g, ' ')
   .replace(/&[a-z]+;/g, ' ')
 
+// ── 0. Client-approved results ───────────────────────────────────────
+// A client can approve publishing its own figures. Those sentences are listed
+// word for word, per post, in content/approved-results.json, and only those
+// exact sentences are exempt from the numeric and client-result checks below.
+// Anything else numeric in the same post still holds it.
+const approvedFile = 'content/approved-results.json'
+let checked = prose
+if (fs.existsSync(approvedFile)) {
+  const flat = (t) => t.replace(/\s+/g, ' ')
+  checked = flat(prose)
+  for (const sentence of JSON.parse(fs.readFileSync(approvedFile, 'utf8'))[slug] || []) {
+    if (!checked.includes(flat(sentence))) {
+      problems.push(`Approved result sentence not found word for word in the post: "${sentence}"`)
+      continue
+    }
+    checked = checked.split(flat(sentence)).join(' ')
+    notes.push(`approved client result: "${sentence}"`)
+  }
+}
+
 // ── 1. Numeric claims ────────────────────────────────────────────────
 // Every one of these is a promise about the world that a reader may act on,
 // and the model has no way to have verified most of them. Percentages,
@@ -71,16 +91,16 @@ const ALLOWED = [
 ]
 
 for (const { re, what } of CLAIM_PATTERNS) {
-  for (const m of prose.matchAll(re)) {
+  for (const m of checked.matchAll(re)) {
     const hit = m[0].trim()
-    const around = prose.slice(Math.max(0, m.index - 90), m.index + 90).replace(/\s+/g, ' ').trim()
+    const around = checked.slice(Math.max(0, m.index - 90), m.index + 90).replace(/\s+/g, ' ').trim()
     if (ALLOWED.some((a) => a.test(around))) { notes.push(`allowed: "${hit}"`); continue }
     problems.push(`Unverifiable ${what}: "${hit}"\n      …${around}…`)
   }
 }
 
 // ── 2. Client results must never appear outside the case study ───────
-if (/\b(?:traffic|sales|conversion|ctr|clicks?)\b[^.]{0,60}\b(?:up|rose|increased|grew|jumped|improved)\b/i.test(prose)) {
+if (/\b(?:traffic|sales|conversion|ctr|clicks?)\b[^.]{0,60}\b(?:up|rose|increased|grew|jumped|improved)\b/i.test(checked)) {
   problems.push('Reads like a client result. Those belong in the case study, attributed, not in a post.')
 }
 

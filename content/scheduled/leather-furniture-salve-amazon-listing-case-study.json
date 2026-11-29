@@ -7,7 +7,11 @@
   "imageAlt": "Leather Hero Furniture Salve being brushed onto a brown leather sofa cushion, with a magnified inset showing the salve soaking into the leather grain",
   "imageCaption": "From the Leather Hero Furniture Salve listing, shown with the client's permission.",
   "excerpt": "How I rebuilt a four-image leather and wood furniture salve listing into a ten-image Amazon set led by before-and-after proof and real furniture settings.",
-  "tags": ["Leather Care", "Amazon Listing Design", "Before and After Images"],
+  "tags": [
+    "Leather Care",
+    "Amazon Listing Design",
+    "Before and After Images"
+  ],
   "faqs": [
     {
       "q": "What images should a leather furniture conditioner listing have on Amazon?",
@@ -24,6 +28,10 @@
     {
       "q": "Should a furniture care listing use all of its image slots?",
       "a": "In most cases, yes. This listing originally ran four images, two of which repeated the same benefit list. Each empty or repeated slot is a buyer question left unanswered, so the redesign filled ten slots, each with a different job."
+    },
+    {
+      "q": "Did the new images change sales for Leather Hero?",
+      "a": "Leather Hero reported traffic up 75% and sales up 50% in the 90 days after the new set went live. Those are the brand's own figures, and other factors such as price, reviews and advertising also affect a listing over that time."
     }
   ],
   "intro": "Leather Hero sells a Furniture Salve for leather and wood: a 5oz tin packed with an applicator brush and a buffing pad. It is a restoration product, so the only question in a buyer's head is whether it will fix the sofa or table they are looking at right now. The listing I was asked to redesign never answered that question. It ran four images, all of them claims and none of them evidence. This post walks through how I rebuilt it into a ten-image Amazon set, what each slot is for, and what other leather and furniture care brands can borrow from it. The full before and after gallery is on the Leather Hero Furniture Salve portfolio page.",
@@ -38,8 +46,15 @@
         "label": "BEFORE AND AFTER THE REDESIGN",
         "caption": "The old set made claims on a brown gradient. The new set shows the product working on furniture a buyer recognizes.",
         "items": [
-          { "label": "ORIGINAL: FOUR IMAGES", "note": "One white main image, then three claim graphics on the same dark brown gradient. No before-and-after, no furniture, two slots repeating the same benefit list." },
-          { "label": "REDESIGN: TEN IMAGES", "note": "A cleaner main image, a cut-away that shows the salve entering the leather, two before-and-after proofs, real rooms, ingredients and a three-step how-to.", "emphasis": true }
+          {
+            "label": "ORIGINAL: FOUR IMAGES",
+            "note": "One white main image, then three claim graphics on the same dark brown gradient. No before-and-after, no furniture, two slots repeating the same benefit list."
+          },
+          {
+            "label": "REDESIGN: TEN IMAGES",
+            "note": "A cleaner main image, a cut-away that shows the salve entering the leather, two before-and-after proofs, real rooms, ingredients and a three-step how-to.",
+            "emphasis": true
+          }
         ]
       }
     },
@@ -54,9 +69,24 @@
         "label": "THE ORIGINAL LISTING",
         "caption": "Three of the four original images: the same brown gradient, overlapping benefit lists, and no proof that the salve does anything.",
         "items": [
-          { "src": "/case-studies/leather-hero-furniture-salve/02-restores-old-640.webp", "alt": "Original second image with a Restores Leather and Wood Back to Life headline over the salve tin on a dark brown gradient", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — original image 2" },
-          { "src": "/case-studies/leather-hero-furniture-salve/03-kit-old-640.webp", "alt": "Original third image labelling the applicator brush, furniture salve tin and buffing pad on a brown background", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — original kit image" },
-          { "src": "/case-studies/leather-hero-furniture-salve/04-repair-old-640.webp", "alt": "Original fourth image with a Repair Restore Protect headline and a five-point checklist beside the tin and brush", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — original benefits image" }
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/02-restores-old-640.webp",
+            "alt": "Original second image with a Restores Leather and Wood Back to Life headline over the salve tin on a dark brown gradient",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — original image 2"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/03-kit-old-640.webp",
+            "alt": "Original third image labelling the applicator brush, furniture salve tin and buffing pad on a brown background",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — original kit image"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/04-repair-old-640.webp",
+            "alt": "Original fourth image with a Repair Restore Protect headline and a five-point checklist beside the tin and brush",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — original benefits image"
+          }
         ]
       }
     },
@@ -66,9 +96,18 @@
         "Before designing individual slots, I settled three rules for the whole set. Every image after that had to follow them."
       ],
       "bullets": [
-        { "lead": "Show the result, don't claim it.", "text": "Add true before-and-after frames, with the object, light and angle identical on both sides, so the finish is the only variable." },
-        { "lead": "Put the product in the buyer's home.", "text": "Replace the flat gradients with a real dining table, a Chesterfield sofa, a leather handbag and kitchen cabinetry, so each thumbnail looks different and every scene looks like a house." },
-        { "lead": "Make the invisible visible.", "text": "Every leather conditioner says deep conditioning. A magnified cut-away turns that phrase into something the buyer can actually look at." }
+        {
+          "lead": "Show the result, don't claim it.",
+          "text": "Add true before-and-after frames, with the object, light and angle identical on both sides, so the finish is the only variable."
+        },
+        {
+          "lead": "Put the product in the buyer's home.",
+          "text": "Replace the flat gradients with a real dining table, a Chesterfield sofa, a leather handbag and kitchen cabinetry, so each thumbnail looks different and every scene looks like a house."
+        },
+        {
+          "lead": "Make the invisible visible.",
+          "text": "Every leather conditioner says deep conditioning. A magnified cut-away turns that phrase into something the buyer can actually look at."
+        }
       ]
     },
     {
@@ -83,13 +122,35 @@
         "label": "ONE QUESTION PER SLOT",
         "caption": "The secondary images run in the order a furniture owner's doubts arrive, with proof placed early rather than buried at the end.",
         "items": [
-          { "label": "WHAT IT DOES", "note": "3-in-1 formula and six benefits" },
-          { "label": "DOES IT WORK?", "note": "Cut-away of the salve entering the grain", "emphasis": true },
-          { "label": "WHAT'S IN THE BOX", "note": "Salve, brush and buffing pad" },
-          { "label": "PROOF ON WOOD", "note": "Two split before-and-after frames" },
-          { "label": "WHERE ELSE?", "note": "Sofa, table, handbag, cabinetry" },
-          { "label": "IS IT SAFE?", "note": "Oil and wax blend, three exclusions" },
-          { "label": "HOW HARD IS IT?", "note": "Apply, absorb, buff" }
+          {
+            "label": "WHAT IT DOES",
+            "note": "3-in-1 formula and six benefits"
+          },
+          {
+            "label": "DOES IT WORK?",
+            "note": "Cut-away of the salve entering the grain",
+            "emphasis": true
+          },
+          {
+            "label": "WHAT'S IN THE BOX",
+            "note": "Salve, brush and buffing pad"
+          },
+          {
+            "label": "PROOF ON WOOD",
+            "note": "Two split before-and-after frames"
+          },
+          {
+            "label": "WHERE ELSE?",
+            "note": "Sofa, table, handbag, cabinetry"
+          },
+          {
+            "label": "IS IT SAFE?",
+            "note": "Oil and wax blend, three exclusions"
+          },
+          {
+            "label": "HOW HARD IS IT?",
+            "note": "Apply, absorb, buff"
+          }
         ]
       }
     },
@@ -103,9 +164,24 @@
         "label": "FROM THE NEW SET",
         "caption": "The cut-away slot and the two before-and-after proofs: different objects, different damage, the same honest framing.",
         "items": [
-          { "src": "/case-studies/leather-hero-furniture-salve/03-penetration-640.webp", "alt": "Salve brushed onto a brown leather sofa cushion with a magnified cut-away showing it soaking down into the leather grain", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — cut-away slot" },
-          { "src": "/case-studies/leather-hero-furniture-salve/05-wood-table-640.webp", "alt": "Split before and after of a scratched wooden table top restored to a deep, even finish, labelled Restores and Protects Wood Surfaces", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — table top before and after" },
-          { "src": "/case-studies/leather-hero-furniture-salve/06-wood-rail-640.webp", "alt": "Split before and after of a dried-out curved wooden chair rail restored to a rich, glossy grain", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — chair rail before and after" }
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/03-penetration-640.webp",
+            "alt": "Salve brushed onto a brown leather sofa cushion with a magnified cut-away showing it soaking down into the leather grain",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — cut-away slot"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/05-wood-table-640.webp",
+            "alt": "Split before and after of a scratched wooden table top restored to a deep, even finish, labelled Restores and Protects Wood Surfaces",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — table top before and after"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/06-wood-rail-640.webp",
+            "alt": "Split before and after of a dried-out curved wooden chair rail restored to a rich, glossy grain",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — chair rail before and after"
+          }
         ]
       }
     },
@@ -120,9 +196,47 @@
         "label": "SETTINGS AND HOW-TO",
         "caption": "Real furniture instead of a gradient, and a how-to that shows the whole job in three steps.",
         "items": [
-          { "src": "/case-studies/leather-hero-furniture-salve/07-multisurface-640.webp", "alt": "Four-panel multi-surface image showing a leather Chesterfield sofa, a dining table, a leather handbag and wooden cabinets around the salve kit", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — multi-surface use" },
-          { "src": "/case-studies/leather-hero-furniture-salve/08-ingredients-640.webp", "alt": "Open tin of salve beside honeycomb, olive oil and olives with no silicones, no toxins and no sticky residue badges", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — oil and wax blend" },
-          { "src": "/case-studies/leather-hero-furniture-salve/10-howto-640.webp", "alt": "Pro Results in 3 Simple Steps panels: apply with brush, let salve absorb, and buff with pad on wood", "href": "/portfolio/leather-hero-furniture-salve/", "title": "Leather Hero — three-step how-to" }
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/07-multisurface-640.webp",
+            "alt": "Four-panel multi-surface image showing a leather Chesterfield sofa, a dining table, a leather handbag and wooden cabinets around the salve kit",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — multi-surface use"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/08-ingredients-640.webp",
+            "alt": "Open tin of salve beside honeycomb, olive oil and olives with no silicones, no toxins and no sticky residue badges",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — oil and wax blend"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/10-howto-640.webp",
+            "alt": "Pro Results in 3 Simple Steps panels: apply with brush, let salve absorb, and buff with pad on wood",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero — three-step how-to"
+          }
+        ]
+      }
+    },
+    {
+      "h2": "The results",
+      "paragraphs": [
+        "Leather Hero approved sharing its numbers for this project. In the 90 days after the new image set went live, Leather Hero reported traffic to the listing up 75% and sales up 50%.",
+        "Those are the brand's own figures for that window. A listing's performance also depends on price, reviews, stock and advertising, so I read them as a strong sign the new set did its job rather than as something the images did alone. What the images clearly changed is the question a buyer leaves the page with: not whether the salve works, but which piece of furniture to try it on first."
+      ],
+      "figure": {
+        "kind": "grid",
+        "label": "REPORTED BY LEATHER HERO",
+        "caption": "Figures reported by the brand, measured over the 90 days after the new image set went live.",
+        "items": [
+          {
+            "label": "TRAFFIC",
+            "note": "+75% in the 90 days after launch",
+            "emphasis": true
+          },
+          {
+            "label": "SALES",
+            "note": "+50% over the same 90 days"
+          }
         ]
       }
     },
@@ -132,18 +246,42 @@
         "Most of these choices are not specific to Leather Hero. They apply to any conditioner, balm, cleaner or restorer sold on Amazon."
       ],
       "bullets": [
-        { "lead": "If the product changes how something looks, show the change.", "text": "A restoration listing without a before-and-after is asking for trust it has not earned." },
-        { "lead": "Keep the before and after identical apart from the finish.", "text": "Same object, light and angle. Anything else that changes makes the proof less believable." },
-        { "lead": "Vary your backgrounds.", "text": "If every thumbnail uses the same gradient, a buyer swiping through sees one image repeated." },
-        { "lead": "Draw what cannot be photographed.", "text": "A cut-away or cross-section turns a vague claim into something a buyer can inspect." },
-        { "lead": "End on effort.", "text": "A short how-to removes the last reason to put off buying." }
+        {
+          "lead": "If the product changes how something looks, show the change.",
+          "text": "A restoration listing without a before-and-after is asking for trust it has not earned."
+        },
+        {
+          "lead": "Keep the before and after identical apart from the finish.",
+          "text": "Same object, light and angle. Anything else that changes makes the proof less believable."
+        },
+        {
+          "lead": "Vary your backgrounds.",
+          "text": "If every thumbnail uses the same gradient, a buyer swiping through sees one image repeated."
+        },
+        {
+          "lead": "Draw what cannot be photographed.",
+          "text": "A cut-away or cross-section turns a vague claim into something a buyer can inspect."
+        },
+        {
+          "lead": "End on effort.",
+          "text": "A short how-to removes the last reason to put off buying."
+        }
       ]
     }
   ],
   "related": [
-    { "slug": "amazon-listing-design-shoe-care-brands", "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide" },
-    { "slug": "eagle-shoe-care-shoe-cream-listing-case-study", "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream" },
-    { "slug": "amazon-listing-design-cost", "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027" }
+    {
+      "slug": "amazon-listing-design-shoe-care-brands",
+      "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
+    },
+    {
+      "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
+      "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream"
+    },
+    {
+      "slug": "amazon-listing-design-cost",
+      "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027"
+    }
   ],
   "conclusion": "The Leather Hero Furniture Salve listing did not need louder claims. It needed evidence: a cut-away that shows where the salve goes, two honest before-and-after frames, real furniture in real rooms, and a plain answer to every doubt a buyer brings to a leather or wood care product. If you sell a leather conditioner, furniture balm or restoration kit and want a set planned the same way, the full gallery is on the portfolio page, and my pricing guide explains what a full listing set involves."
 }
