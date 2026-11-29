@@ -1,0 +1,138 @@
+{
+  "slug": "footwear-company-website-case-study",
+  "title": "Case Study: A Custom Next.js Website for a Footwear Brand Group",
+  "category": "Case Study",
+  "image": "/images/blog/footwear-company-website-case-study.jpg",
+  "imageAlt": "Designer Trends Inc. homepage hero: Preserving Quality, Defining Trends, over a glass office building with the company logo and a wholesale announcement bar",
+  "imageCaption": "From the Designer Trends Inc. website, shown with the client's permission.",
+  "service": "custom-website",
+  "excerpt": "How I designed and built a custom Next.js company website for the footwear and leather care group behind Eagle, Leather Hero, Fiammé and ToeArmor.",
+  "tags": ["Website Design", "Footwear", "Leather Care", "Next.js"],
+  "faqs": [
+    {
+      "q": "Does a footwear or shoe care brand need its own website if it already sells on Amazon?",
+      "a": "Shoppers can buy on a marketplace, but retailers, distributors and press want to see the company behind the products. A company website gives them one place to learn who you are, see every brand you own and get in touch about wholesale. That is the audience the Designer Trends Inc. site was built for."
+    },
+    {
+      "q": "Why build a company website in Next.js instead of using a template?",
+      "a": "A template decides your layout for you. With a custom Next.js build, every section is designed for your content, pages are fast, and you avoid a heavy plugin stack. For Designer Trends Inc. that meant a Brands page shaped around four specific brands and a contact form built around wholesale inquiries."
+    },
+    {
+      "q": "How do you present several brands on one corporate website?",
+      "a": "Give each brand its own section with its own story, product range and store link, and keep the company frame around them consistent. On this site the Brands page and a homepage spotlight do that for Eagle, Leather Hero, Fiammé and ToeArmor."
+    },
+    {
+      "q": "Can a company website include a blog for search?",
+      "a": "Yes. This site launched with a News and Insights section of 36 shoe care and leather care articles, each tied back to the brands, alongside a full sitemap and clean URLs."
+    }
+  ],
+  "intro": "Most of my work is for shoe care, leather care and footwear brands, usually on Amazon. Designer Trends Inc. asked for something different: a company website for the group that owns Eagle, Leather Hero, Fiammé and ToeArmor. Shoppers meet those brands on marketplaces. Retailers, distributors and journalists need to meet the company behind them, and they were not being served by a product listing. I designed and built the site from scratch in Next.js, with no theme and no page builder. This post walks through what it had to do, how I structured it, and the decisions behind the main pages, so you can judge whether the same approach fits your footwear or leather care business.",
+  "sections": [
+    {
+      "h2": "The project at a glance",
+      "paragraphs": [
+        "Designer Trends Inc. describes itself as a group of premium footwear accessory and leather care brands. The website is a corporate site, not a store. Its job is to explain the company, show its brands, and bring in wholesale and distribution partners.",
+        "The scope was design and development of seven pages plus a journal of 36 articles. It is built in Next.js with Tailwind CSS and hosted on Vercel."
+      ],
+      "bullets": [
+        { "lead": "Client", "text": "Designer Trends Inc., the group behind Eagle, Leather Hero, Fiammé and ToeArmor" },
+        { "lead": "Type", "text": "company website for a footwear and leather care group" },
+        { "lead": "Scope", "text": "design and development, seven pages and 36 articles" },
+        { "lead": "Stack", "text": "Next.js (React), Tailwind CSS, hosted on Vercel" }
+      ]
+    },
+    {
+      "h2": "Who the site is for, and what it has to do",
+      "paragraphs": [
+        "A brand website usually sells to consumers. This one has a different reader. A buyer at a shoe repair chain, a regional distributor or a trade journalist lands on the site wanting to know three things: is this a real company, which brands does it own, and how do I open an account.",
+        "So I set the site three jobs. Explain who the company is. Present each brand with its own character. And turn interested retailers into wholesale and distribution inquiries. Every page decision below comes back to one of those."
+      ],
+      "figure": {
+        "kind": "sequence",
+        "label": "THREE JOBS, IN ORDER",
+        "caption": "A retailer's visit follows a simple path. The site is built so each step leads to the next without a dead end.",
+        "items": [
+          { "label": "WHO IS THIS COMPANY", "note": "Homepage overview, About, history and people" },
+          { "label": "WHAT DO THEY MAKE", "note": "Brands page and the homepage brand spotlight" },
+          { "label": "HOW DO I BUY", "note": "Retailers link, announcement bar and contact form", "emphasis": true }
+        ]
+      }
+    },
+    {
+      "h2": "The homepage: company first, wholesale always one click away",
+      "paragraphs": [
+        "The hero sets the tone in one line, Preserving Quality. Defining Trends., over a dark photograph of a glass office building carrying the company logo. Underneath, a short line positions the group in premium footwear accessories and specialized leather care, with two buttons: Explore Our Brands and Our Story.",
+        "Above everything sits an announcement bar inviting applications from wholesale partners and distributors for Eagle Shoe Care, with an Apply Now link. It stays visible on every page, so a retailer never has to hunt for the way in. The navigation splits around a centered logo, with About, Brands and Contact on one side and Careers, Retailers and News on the other.",
+        "Scrolling down, the homepage moves through a corporate overview, a card grid linking to brands, leadership, history and retailers, a purpose and values block, a strip of brand logos, a Four Brands, One Standard spotlight, the latest articles and a contact form. A visitor who reads only the homepage still gets the whole story."
+      ],
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "The homepage hero on desktop, the full homepage, and the same hero rebuilt for a phone.",
+        "items": [
+          { "src": "/case-studies/designer-trends-inc-website/desktop-home-hero-640.webp", "alt": "Designer Trends Inc. desktop homepage hero with the headline Preserving Quality, Defining Trends over a glass office building", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Homepage" },
+          { "src": "/case-studies/designer-trends-inc-website/desktop-home-full.webp", "alt": "Full Designer Trends Inc. homepage showing the overview, brand cards, values, brand spotlight, news and contact form", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Full homepage" },
+          { "src": "/case-studies/designer-trends-inc-website/mobile-home-top.webp", "alt": "Designer Trends Inc. homepage on a phone with stacked headline, Explore Our Brands and Our Story buttons", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Homepage on a phone" }
+        ]
+      }
+    },
+    {
+      "h2": "One home for four footwear and leather care brands",
+      "paragraphs": [
+        "The hardest design problem on a group website is giving several brands their own personality without the site turning into a patchwork. Eagle sells shoe care supplies, kits, soles and conditioners. Leather Hero covers leather color restoration and repair. Fiammé is the luxury leather care line. ToeArmor makes protective toe guards for work boots. They do not look alike and should not be forced to.",
+        "The Brands page opens with A Portfolio Built on Craft and the four brand logos on a slate blue band, followed by a tab row numbering each brand. Each brand then gets its own section with its story, product range and a link to its store. On the homepage, the Four Brands, One Standard spotlight does the same job in a compact list: pick a brand on the left and its panel opens on the right.",
+        "The company frame stays fixed around them: the same slate blue, the same type, the same navigation. The brands bring their own logos and photography. That split is what keeps the site coherent while still letting a retailer see that Fiammé and ToeArmor are very different products."
+      ],
+      "figure": {
+        "kind": "grid",
+        "label": "THE BRAND PORTFOLIO",
+        "caption": "Four brands, four different buyers. Each gets its own section, story and store link inside one consistent company frame.",
+        "items": [
+          { "label": "EAGLE", "note": "Shoe care supplies, kits, soles and conditioners" },
+          { "label": "LEATHER HERO", "note": "Leather color restoration and repair" },
+          { "label": "FIAMMÉ", "note": "Luxury leather care" },
+          { "label": "TOEARMOR", "note": "Toe guards for work boots" }
+        ]
+      }
+    },
+    {
+      "h2": "Pages that build trust with a retailer",
+      "paragraphs": [
+        "Before a retailer opens an account, they check the company. The About page answers that: Crafting Excellence. Preserving Heritage., a short company story since 2012, a row of key company facts, a history timeline, the people behind the business and a section on responsible business. Careers and Retailers pages round it out.",
+        "None of this is decoration. These are the pages a purchasing manager actually clicks before replying to a sales email, and a missing About page is a quiet reason not to reply."
+      ],
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "The Brands and About pages, both opening on the company's slate blue band.",
+        "items": [
+          { "src": "/case-studies/designer-trends-inc-website/desktop-brands-top.webp", "alt": "Designer Trends Inc. Brands page headed A Portfolio Built on Craft with Eagle, Leather Hero, Fiammé and ToeArmor logos", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Brands page" },
+          { "src": "/case-studies/designer-trends-inc-website/desktop-about-top.webp", "alt": "Designer Trends Inc. About page headed Crafting Excellence, Preserving Heritage with a row of company facts", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — About page" }
+        ]
+      }
+    },
+    {
+      "h2": "Turning interest into the right inquiries",
+      "paragraphs": [
+        "Every call to action on the site leads to the same goal: a wholesale or distribution application. The announcement bar, the Retailers link and the contact form all point there.",
+        "The contact form asks for the inquiry type up front, wholesale, distribution, press or general, so each message arrives already sorted. A built-in spam check keeps the inbox usable. Next to the form, a Partner With Us panel explains what each type of partner can expect."
+      ],
+      "bullets": [
+        { "lead": "Announcement bar", "text": "wholesale and distributor applications on every page" },
+        { "lead": "Retailers page", "text": "a direct path for stores that want to stock the brands" },
+        { "lead": "Sorted form", "text": "inquiry type chosen by the sender, with a spam check" }
+      ]
+    },
+    {
+      "h2": "A shoe care journal, and the technical foundations",
+      "paragraphs": [
+        "The site launched with News and Insights, a journal of 36 shoe care and leather care articles, from fixing scuffed leather shoes to removing water stains from a leather bag. Each article ties back to the brands. For a company in a hands-on category, useful how-to content is the natural thing to publish.",
+        "Under the hood, it is a custom Next.js build on Vercel, with a full sitemap and clean URLs. Cookie consent only loads ads after a visitor accepts. Every section has its own phone, tablet and desktop layout rather than a desktop page squeezed down."
+      ]
+    }
+  ],
+  "related": [
+    { "slug": "amazon-listing-design-shoe-care-brands", "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide" },
+    { "slug": "private-label-brand-identity-packaging", "title": "Private Label Brand Identity: Packaging, Visual Systems, and Trust Signals" },
+    { "slug": "what-is-website", "title": "What is website?" }
+  ],
+  "conclusion": "If you run a footwear, shoe care or leather care business and your brands are better known than your company, a corporate website is how retailers and distributors find the people behind the products. The Designer Trends Inc. site shows the shape I would recommend: a clear company story, a fair stage for every brand, and one obvious route to a wholesale conversation. You can scroll the full pages, desktop and phone, on the Designer Trends Inc. portfolio page, and if you want something similar for your own brands, I design and build these from scratch."
+}

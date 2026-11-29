@@ -1,0 +1,183 @@
+{
+  "slug": "leather-care-brand-website-case-study",
+  "title": "Case Study: A Brand Website for an Amazon Leather Care Seller",
+  "category": "Case Study",
+  "service": "custom-website",
+  "image": "/images/blog/leather-care-brand-website-case-study.jpg",
+  "imageAlt": "Leather Hero homepage with a Premium Leather Care and Restoration Products headline above a suede protector spray bottle and a brown suede sneaker",
+  "imageCaption": "From the Leather Hero website, shown with the client's permission.",
+  "excerpt": "How I designed and built an 89-page website for Leather Hero, an Amazon leather care brand, where every product ends in one tracked Buy at Amazon button.",
+  "tags": [
+    "Website Design",
+    "Leather Care",
+    "Amazon Sellers"
+  ],
+  "faqs": [
+    {
+      "q": "Does an Amazon seller need its own website?",
+      "a": "Not to sell, but it helps the brand. Leather Hero had strong Amazon listings and nowhere of its own to send customers from packaging, social posts or search, and nowhere to explain the full range. The website gives it that home while still sending every purchase to Amazon."
+    },
+    {
+      "q": "How can a brand website send buyers to Amazon and track them?",
+      "a": "Each product's Buy at Amazon button on the Leather Hero site goes straight to the matching Amazon listing through an Amazon Attribution link. That lets the brand see which pages send buyers to Amazon, instead of the website being a dead end in its reporting."
+    },
+    {
+      "q": "Should a leather care brand use Shopify or a custom build?",
+      "a": "It depends on where orders happen. Leather Hero does not check out on its own site, so it did not need a store platform. I built it in Next.js and hosted it on Vercel for speed and full design control. For Eagle Shoe Care, which takes wholesale orders on its site, I used a custom Shopify theme instead."
+    },
+    {
+      "q": "What pages should a leather care brand website have?",
+      "a": "At minimum, product pages with clear how-to-use information, a shop with categories and search, care guides that answer the questions buyers search for, a brand story, and contact and wholesale forms. Leather Hero's site has all of these across 89 pages."
+    }
+  ],
+  "intro": "Leather Hero sells leather care and restoration products on Amazon. The brand already had strong listings, four of which I designed, but no home of its own: nowhere to send customers from the packaging, social posts or search, and nowhere to explain the full range. I designed and built that home. It is an 89-page site, every page designed and coded from scratch with no template or page builder, and every product ends in one clear action: Buy at Amazon, straight to the right listing, through a tracked link. This post covers why it was built that way and what went into it. Screenshots are on the Leather Hero website portfolio page, and the live site is at leatherherorestorer.com.",
+  "sections": [
+    {
+      "h2": "The project at a glance",
+      "paragraphs": [
+        "Client: Leather Hero. Platform: a custom Next.js build with Tailwind CSS, hosted on Vercel. Scope: design and development of 89 pages, including 24 product pages, a shop with seven problem-led categories, a 48-post care journal, and brand story, contact and wholesale pages."
+      ],
+      "figure": {
+        "kind": "grid",
+        "label": "WHAT THE SITE INCLUDES",
+        "caption": "One site that explains the whole range, teaches people how to use it, and sends every purchase to the right Amazon listing.",
+        "items": [
+          {
+            "label": "24 PRODUCT PAGES",
+            "note": "Zoom photos, details, how-to tabs, specs"
+          },
+          {
+            "label": "SHOP AND SEARCH",
+            "note": "Seven problem-led categories"
+          },
+          {
+            "label": "CARE JOURNAL",
+            "note": "48 how-to guides written for search"
+          },
+          {
+            "label": "BUY AT AMAZON",
+            "note": "Tracked link on every product",
+            "emphasis": true
+          },
+          {
+            "label": "SEO FOUNDATIONS",
+            "note": "Structured data, sitemap, clean URLs"
+          },
+          {
+            "label": "FORMS",
+            "note": "Contact, wholesale and newsletter"
+          }
+        ]
+      }
+    },
+    {
+      "h2": "The brief: a home for a brand that sells on Amazon",
+      "paragraphs": [
+        "Amazon is a good place to sell and a poor place to build a brand. A listing page belongs to Amazon's layout, sits next to competitors' ads, and cannot hold a library of care guides or explain how the full range fits together.",
+        "Leather Hero wanted a place it controls: a URL to print on packaging and put in social bios, pages that can rank in Google for leather care questions, and a clear explanation of which product fixes which problem. But it did not want a second checkout. Its orders ship through Amazon, so the site's job was to inform and then hand the buyer to the right listing."
+      ],
+      "figure": {
+        "kind": "compare",
+        "label": "WHO DOES WHAT",
+        "caption": "The website and the Amazon listings have different jobs, and the tracked button connects them.",
+        "items": [
+          {
+            "label": "THE WEBSITE",
+            "note": "Explains the range, answers care questions in guides, ranks in search, and collects contact and wholesale inquiries."
+          },
+          {
+            "label": "AMAZON",
+            "note": "Handles the purchase and delivery through listings the brand already runs.",
+            "emphasis": true
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Why a custom Next.js build instead of a theme",
+      "paragraphs": [
+        "Because nothing is sold on the site itself, a store platform would have added cost and features the brand would never use. A custom build in Next.js gave full control over the design and the code, and hosting on Vercel keeps pages fast and reliably online.",
+        "Every page is designed and coded from scratch. The look is clean and light, with navy type and soft gray backgrounds that let the product photos carry the color, which suits a range of brown bottles, tins and suede."
+      ],
+      "work": {
+        "label": "THE HOMEPAGE",
+        "caption": "The homepage hero on desktop and on a phone. Each section has its own phone layout rather than a squeezed desktop.",
+        "items": [
+          {
+            "src": "/case-studies/leather-hero-website/desktop-home-top.webp",
+            "alt": "Leather Hero desktop homepage with a Premium Leather Care and Restoration Products headline and a product carousel featuring a suede protector spray",
+            "href": "/portfolio/leather-hero-website/",
+            "title": "Leather Hero — desktop homepage"
+          },
+          {
+            "src": "/case-studies/leather-hero-website/mobile-home-top.webp",
+            "alt": "Leather Hero homepage on a phone with the headline stacked above the suede protector and sneaker, and carousel arrows below",
+            "href": "/portfolio/leather-hero-website/",
+            "title": "Leather Hero — homepage on a phone"
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Product pages that end in one action",
+      "paragraphs": [
+        "Each of the 24 product pages has hover-zoom photos, the price, badges, details and how-to-use tabs, specifications and a share button. Everything on the page builds toward a single button: Buy at Amazon. A banner at the top of every page says the same thing, so nobody looks for a cart that does not exist.",
+        "That button goes straight to the product's Amazon listing through an Amazon Attribution link. Without it, a brand website is invisible in Amazon reporting; with it, Leather Hero can see which pages send buyers to Amazon.",
+        "Finding the right product matters as much as the product page. The shop has a full grid, seven problem-led categories such as leather, suede, auto, purse and boot stretchers, and a site search, so a buyer can get from the problem they have to the product that fixes it in a few taps."
+      ]
+    },
+    {
+      "h2": "A care journal written for search",
+      "paragraphs": [
+        "People do not search for a brand name when their suede boots are stained. They search for how to clean suede. The 48-post care journal answers those questions: cleaning leather, using leather filler on cracks, cleaning suede, caring for a purse. Each guide links to the product the job needs, so a reader who arrives from Google has a direct path to the right listing.",
+        "Behind the content, all 89 pages have structured data, clean URLs and a place in a full sitemap, so Google can understand both the products and the guides."
+      ]
+    },
+    {
+      "h2": "Forms, wholesale and the details that are easy to skip",
+      "paragraphs": [
+        "Even a site that sends every order to Amazon needs ways for people to get in touch. The site has contact and wholesale inquiry forms with a built-in spam check, a newsletter sign-up, and cookie consent with settings.",
+        "Every section is laid out separately for phone, tablet and desktop rather than just scaled down. Most visits come from a phone, so the phone version is the one most people see first."
+      ]
+    },
+    {
+      "h2": "What other Amazon brands can take from this",
+      "paragraphs": [
+        "If your products sell on Amazon, a website does not have to be a second store. A few principles from this build apply to most Amazon-first brands."
+      ],
+      "bullets": [
+        {
+          "lead": "Give every product one clear action.",
+          "text": "If Amazon handles the order, make Buy at Amazon the only button that matters."
+        },
+        {
+          "lead": "Track the hand-off.",
+          "text": "An Amazon Attribution link shows which pages send buyers to your listings."
+        },
+        {
+          "lead": "Organize by problem.",
+          "text": "Buyers arrive with a stain, a crack or a stiff boot, not a product name."
+        },
+        {
+          "lead": "Publish the guides your buyers search for.",
+          "text": "Care content is what makes a brand site findable in Google, and each guide can link to the product it needs."
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "slug": "amazon-listing-design-shoe-care-brands",
+      "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
+    },
+    {
+      "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
+      "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream"
+    },
+    {
+      "slug": "how-to-hire-amazon-listing-designer",
+      "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House"
+    }
+  ],
+  "conclusion": "The Leather Hero website gives an Amazon-first brand something its listings cannot: a home it controls, a library of care guides that can be found in search, and a clear map of the whole range. Every page still points to Amazon, through a tracked button, so the website and the listings work together rather than competing. If you sell leather or shoe care on Amazon and want a site built the same way, the full screenshots are on the portfolio page and the live site is at leatherherorestorer.com."
+}
