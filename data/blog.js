@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'shoe-care-kit-listing-images',
+    title: 'Shoe Care Kit Listings on Amazon: Show What’s in the Box',
+    category: 'Shoe Care Listing Design',
+    date: 'November 30, 2026',
+    publishedAt: '2026-11-30T20:14:45+08:00',
+    updatedAt: '2026-11-30T20:14:45+08:00',
+    image: '/images/blog/shoe-care-kit-listing-images.jpg',
+    imageAlt: 'The Eagle black shoe cream jar beside a wooden-handled horsehair applicator brush and a folded white buffing cloth, with callouts naming each piece',
+    imageCaption: 'From the Eagle Shoe Care shoe cream listing set, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How to design Amazon images for shoe and leather care kits so buyers can count the pieces, understand each one and picture the routine they are buying.',
+    tags: ['Shoe Care', 'Leather Care', 'Amazon Listing Design'],
+    faqs: [
+      {
+        q: 'Should every piece in a kit appear in the main image?',
+        a: 'Yes, if it is included and it can be shown clearly. Amazon allows included items in the main image, and for a kit the visible bundle is usually the strongest reason to click. If there are so many pieces that they become tiny, group them neatly and let the what’s-in-the-box image name each one.',
+      },
+      {
+        q: 'How do I make a kit look worth more than buying the pieces separately?',
+        a: 'Show it as a routine rather than a pile. A step sequence that uses every piece in order makes the kit read as a complete solution. Giving tools like brushes and cloths their own image also helps buyers see them as part of the value.',
+      },
+      {
+        q: 'Do kits need different A+ Content from single products?',
+        a: 'The structure is similar, but kits benefit from a module that maps each piece to a job and a comparison chart that shows which kit suits which leather or task, especially if the brand sells more than one kit.',
+      },
+      {
+        q: 'What if the kit includes a product for a material the buyer does not own?',
+        a: 'Say clearly which piece is for which material. A buyer who only owns smooth leather boots will still buy a kit with a suede brush if they understand it is a bonus, not a requirement.',
+      },
+    ],
+  },
+  {
     slug: 'suede-protector-tiktok-carousel-case-study',
     title: 'Suede Protector TikTok Carousel: A Leather Hero Case Study',
     category: 'Case Study',
