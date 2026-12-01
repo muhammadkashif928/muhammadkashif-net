@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'saddle-soap-kit-carousel-case-study',
+    title: 'Saddle Soap Kit Carousel: A How-To Design for Eagle Shoe Care',
+    category: 'Case Study',
+    date: 'December 2, 2026',
+    publishedAt: '2026-12-02T05:55:49+08:00',
+    updatedAt: '2026-12-02T05:55:49+08:00',
+    image: '/images/blog/saddle-soap-kit-carousel-case-study.jpg',
+    imageAlt: 'Two tan moc-toe leather work boots on a wooden workbench, the left one dusty and scuffed and the right one clean with a rich, even color',
+    imageCaption: 'From the Eagle Shoe Care saddle soap kit carousel, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed a five-slide vertical carousel for a three-piece saddle soap kit: one boot, one step per tool, and a before-and-after that opens the story.',
+    tags: ['Social Carousel', 'Shoe Care', 'Saddle Soap', 'Case Study'],
+    faqs: [
+      {
+        q: 'How do you show how to use saddle soap in a social media carousel?',
+        a: 'Give each step its own slide and show it on the same boot. Brush off the dry dirt, work the soap into a lather with a damp brush, then wipe the foam away with a cloth. Keeping one boot and one setting throughout lets the viewer see the leather change from slide to slide.',
+      },
+      {
+        q: 'What should the first slide of a shoe care carousel be?',
+        a: 'Usually the result. A dirty boot beside a clean one tells the viewer what the product does before they read anything. For a kit, I also put every piece of the kit in that first frame so the buyer knows what is included from the start.',
+      },
+      {
+        q: 'Should a three-piece kit get three how-to steps?',
+        a: 'If the routine allows it, yes. In this saddle soap kit, the brush, the soap and the cloth each have one step, so every item in the box is shown doing a job. A piece that never appears in use reads as filler, even when it is genuinely useful.',
+      },
+      {
+        q: 'Can a vertical carousel also work on Amazon?',
+        a: 'The planning carries over, but the layout does not. Amazon secondary images are usually square, so the scenes need to be recomposed. The order of the story, result first and then one step per tool, works the same way in an Amazon image set.',
+      },
+    ],
+  },
+  {
     slug: 'shoe-care-kit-listing-images',
     title: 'Shoe Care Kit Listings on Amazon: Show What’s in the Box',
     category: 'Shoe Care Listing Design',
