@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'amazon-before-after-images-compliance',
+    title: 'Before-and-After Images on Amazon: What Is Actually Allowed',
+    category: 'Amazon Image Compliance',
+    date: 'December 4, 2026',
+    publishedAt: '2026-12-04T03:57:11+08:00',
+    updatedAt: '2026-12-04T03:57:11+08:00',
+    image: '/images/blog/amazon-before-after-images-compliance.jpg',
+    imageAlt: 'A black leather tote bag split down the middle: the left half faded and scuffed, labelled before, the right half deep black and even, labelled after',
+    imageCaption: 'From the Leather Hero restoration kit listing set, shown with the client\'s permission.',
+    service: 'product-infographics',
+    excerpt: 'Where before-and-after images can go on an Amazon listing, the categories where they are restricted, and how to make one believable for leather and shoe care.',
+    tags: ['Amazon Image Compliance', 'Leather Care', 'Product Infographics'],
+    faqs: [
+      {
+        q: 'Can a before-and-after image be my Amazon main image?',
+        a: 'No. The main image must show the product itself on a pure white background without added text or graphics. A split before-and-after scene belongs in the secondary images or A+ Content.',
+      },
+      {
+        q: 'Are before-and-after images banned in some Amazon categories?',
+        a: 'Some categories, such as weight loss, health and certain personal care products, restrict or closely scrutinize before-and-after imagery and the claims that go with it. Check the current category style guide and restricted product policies for your category before designing one. Leather and shoe care listings commonly use them on secondary images.',
+      },
+      {
+        q: 'Can I retouch a before-and-after image?',
+        a: 'You can correct exposure, color balance and dust so the photo is clear, as long as both halves get the same treatment. Retouching the after side to create a result the product did not produce turns proof into a misleading claim.',
+      },
+      {
+        q: 'Do I need to add a disclaimer such as results may vary?',
+        a: 'A small, honest condition is often useful, especially if results depend on the leather type or condition. It should not be used to excuse an image that exaggerates; the image itself should be representative.',
+      },
+    ],
+  },
+  {
     slug: 'saddle-soap-kit-carousel-case-study',
     title: 'Saddle Soap Kit Carousel: A How-To Design for Eagle Shoe Care',
     category: 'Case Study',
