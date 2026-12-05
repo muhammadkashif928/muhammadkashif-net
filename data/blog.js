@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'boot-stretcher-amazon-listing-case-study',
+    title: 'Case Study: Amazon Listing Images for a Heavy-Duty Boot Stretcher',
+    category: 'Case Study',
+    date: 'December 5, 2026',
+    publishedAt: '2026-12-05T10:03:28+08:00',
+    updatedAt: '2026-12-05T10:03:28+08:00',
+    image: '/images/blog/boot-stretcher-amazon-listing-case-study.jpg',
+    imageAlt: 'Two tooled brown cowboy boot shafts side by side: the left one narrow at the top, the right one visibly wider after stretching',
+    imageCaption: 'From the Leather Hero boot stretcher listing, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed a nine-image Amazon listing for Leather Hero\'s calf and shaft boot stretcher: the main image choice, the mechanism, the proof and the fit.',
+    tags: ['Amazon Listing Design', 'Footwear Care', 'Boot Stretcher', 'Case Study'],
+    faqs: [
+      {
+        q: 'Can a boot stretcher main image show a boot next to it?',
+        a: 'Amazon\'s main image should show only what the buyer receives. A boot beside the stretcher gives scale, but it can make a shopper ask whether the boot is included. For Leather Hero I led with the stretcher alone and moved the version with the boot to the second slot, where context is welcome.',
+      },
+      {
+        q: 'What images does a boot stretcher listing need?',
+        a: 'At minimum: a clear main image, a shot of the tool inside a boot, an explanation of how it adjusts, a before and after of the stretched shaft, and a frame showing which boot styles it fits. Leather Hero\'s set added a comfort image and a build-quality image to close.',
+      },
+      {
+        q: 'How do you show that a boot stretcher works in a photo?',
+        a: 'Use the same boot shaft on both sides of a before and after, from the same angle, so the only thing that changes is the width of the opening. Keeping the tooling and stitching visible on both sides also answers the worry that stretching damages the boot.',
+      },
+      {
+        q: 'Do footwear tools need different listing images from leather care products?',
+        a: 'Usually, yes. A cream or cleaner is sold on the result it leaves on leather. A tool is sold on the mechanism and fit, because many shoppers have never held one. The images spend more time on how it goes into the boot and which boots it suits.',
+      },
+    ],
+  },
+  {
     slug: 'amazon-before-after-images-compliance',
     title: 'Before-and-After Images on Amazon: What Is Actually Allowed',
     category: 'Amazon Image Compliance',
