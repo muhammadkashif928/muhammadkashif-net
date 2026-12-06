@@ -128,7 +128,7 @@ export default function AmazonBeforeAfterImagesCompliance() {
         <h2>Related Reading</h2>
         <ul>
           <li><a href="/why-amazon-rejects-product-images/">Why Amazon Rejects Product Images: Common Compliance Mistakes and How to Fix Them</a></li>
-          <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands: The Complete Guide</a></li>
+          <li><a href="/amazon-listing-design-shoe-care-brands/">How I Design Amazon Listings for Shoe Care Brands Like Eagle Shoe Care</a></li>
           <li><a href="/amazon-image-requirements-2026/">Amazon Image Requirements 2026: The Complete Technical Specs Guide</a></li>
         </ul>
 

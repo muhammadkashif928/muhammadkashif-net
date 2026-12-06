@@ -190,7 +190,7 @@ export default function AmazonListingDesignShoeCareBrands() {
         <ul>
           <li><a href="/leather-product-photography-optimization/">Leather Product Photography Optimization</a></li>
           <li><a href="/amazon-infographic-design-best-practices/">Amazon Infographic Design: 7 Best Practices</a></li>
-          <li><a href="/footwear-sizing-images-reduce-returns/">Amazon Shoe Size Chart Images That Help Reduce Returns</a></li>
+          <li><a href="/footwear-sizing-images-reduce-returns/">How I Design Amazon Shoe Size Chart Images That Help Reduce Returns</a></li>
         </ul>
 
         <h2>Frequently Asked Questions</h2>

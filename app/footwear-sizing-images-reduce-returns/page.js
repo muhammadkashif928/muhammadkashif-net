@@ -147,9 +147,9 @@ export default function FootwearSizingImagesReduceReturns() {
 
         <h2>Related Reading</h2>
         <ul>
-          <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands</a></li>
+          <li><a href="/amazon-listing-design-shoe-care-brands/">How I Design Amazon Listings for Shoe Care Brands Like Eagle Shoe Care</a></li>
           <li><a href="/amazon-listing-audit-checklist/">Amazon Listing Audit: A Pre-Redesign Checklist</a></li>
-          <li><a href="/amazon-listing-design-cost/">How Much Does Amazon Listing Design Cost?</a></li>
+          <li><a href="/amazon-listing-design-cost/">How I Price Amazon Listing Design: Real Costs for 2027</a></li>
         </ul>
 
         <h2>Frequently Asked Questions</h2>

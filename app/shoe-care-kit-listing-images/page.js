@@ -143,7 +143,7 @@ export default function ShoeCareKitListingImages() {
 
         <h2>Related Reading</h2>
         <ul>
-          <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands: The Complete Guide</a></li>
+          <li><a href="/amazon-listing-design-shoe-care-brands/">How I Design Amazon Listings for Shoe Care Brands Like Eagle Shoe Care</a></li>
           <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream</a></li>
           <li><a href="/amazon-infographic-design-best-practices/">Amazon Infographic Design: 7 Best Practices for Side Images That Convert</a></li>
         </ul>

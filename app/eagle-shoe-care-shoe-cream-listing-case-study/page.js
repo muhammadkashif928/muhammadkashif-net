@@ -180,8 +180,8 @@ export default function EagleShoeCreamListingCaseStudy() {
 
         <h2>Related Reading</h2>
         <ul>
-          <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands: The Complete Guide</a></li>
-          <li><a href="/leather-product-main-image-mistakes/">Why Leather Product Main Images Fail on Amazon</a></li>
+          <li><a href="/amazon-listing-design-shoe-care-brands/">How I Design Amazon Listings for Shoe Care Brands Like Eagle Shoe Care</a></li>
+          <li><a href="/leather-product-main-image-mistakes/">How I Fix Leather Product Main Images That Fail on Amazon</a></li>
           <li><a href="/amazon-a-plus-content-strategy/">Amazon A+ Content Strategy</a></li>
         </ul>
 
