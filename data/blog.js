@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'shoe-polish-cream-product-photography',
+    title: 'How to Photograph Shoe Polish and Cream Tins for Amazon',
+    category: 'Product Photography',
+    date: 'December 6, 2026',
+    publishedAt: '2026-12-06T17:27:10+08:00',
+    updatedAt: '2026-12-06T17:27:10+08:00',
+    image: '/images/blog/shoe-polish-cream-product-photography.jpg',
+    imageAlt: 'The Eagle Premium Shoe Cream tin and open jar of black cream on a white background, with a horsehair brush and a white buffing cloth',
+    imageCaption: 'From the Eagle Shoe Care shoe cream listing set, shown with the client\'s permission.',
+    service: 'main-image-optimization',
+    excerpt: 'Practical photography and retouching advice for shoe polish, wax and cream tins on Amazon: reflections, lids, texture, true color and thumbnail readability.',
+    tags: ['Product Photography', 'Shoe Care', 'Amazon Main Image'],
+    faqs: [
+      {
+        q: 'Should I photograph the tin open or closed?',
+        a: 'Usually open for the main image, with the lid placed beside or leaning against the tin. The product inside shows texture and color, which a closed lid cannot. Keep a closed shot for secondary images if the lid design is a selling point.',
+      },
+      {
+        q: 'How do I stop a metal tin from reflecting everything in the studio?',
+        a: 'Use large, soft light sources and surround the tin with white or black cards to control what it reflects. Shoot from slightly above, and fix stray reflections in retouching rather than trying to remove every one in camera.',
+      },
+      {
+        q: 'Why does my black polish look gray or flat in photos?',
+        a: 'Black wax has subtle highlights that disappear if the exposure is set for the white background. Light the surface at a low angle to bring out its sheen, and retouch the background to pure white separately so the product can be exposed properly.',
+      },
+      {
+        q: 'Can I use AI or 3D renders instead of photographing the tin?',
+        a: 'For lifestyle scenes, often yes. For the main image, the product must match what the buyer receives exactly, so a real photograph or a very accurate render built from the real product is safest.',
+      },
+    ],
+  },
+  {
     slug: 'boot-stretcher-amazon-listing-case-study',
     title: 'Case Study: Amazon Listing Images for a Heavy-Duty Boot Stretcher',
     category: 'Case Study',
