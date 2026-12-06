@@ -166,6 +166,8 @@ const human = kuching.toLocaleDateString('en-US', {
 // ── Build app/<slug>/page.js ───────────────────────────────────────────
 
 
+// Props are written as {'...'} expressions: a bare JSX attribute string has no
+// backslash escapes, so an apostrophe in a caption would break the build.
 /** Serialise a figure into a <PostFigure> call. Data only — never raw SVG. */
 function renderFigure(f) {
   const items = (f.items || []).slice(0, 6).map((it) => {
@@ -174,9 +176,9 @@ function renderFigure(f) {
     if (it.emphasis) parts.push('emphasis: true')
     return `{ ${parts.join(', ')} }`
   }).join(', ')
-  const attrs = [`kind=${jsStr(f.kind)}`]
-  if (f.label) attrs.push(`label=${jsStr(f.label)}`)
-  attrs.push(`caption=${jsStr(f.caption)}`)
+  const attrs = [`kind={${jsStr(f.kind)}}`]
+  if (f.label) attrs.push(`label={${jsStr(f.label)}}`)
+  attrs.push(`caption={${jsStr(f.caption)}}`)
   return `        <PostFigure\n          ${attrs.join('\n          ')}\n          items={[${items}]}\n        />`
 }
 
@@ -189,8 +191,8 @@ function renderWork(w) {
     return `{ ${parts.join(', ')} }`
   }).join(', ')
   const attrs = []
-  if (w.label) attrs.push(`label=${jsStr(w.label)}`)
-  if (w.caption) attrs.push(`caption=${jsStr(w.caption)}`)
+  if (w.label) attrs.push(`label={${jsStr(w.label)}}`)
+  if (w.caption) attrs.push(`caption={${jsStr(w.caption)}}`)
   return `        <WorkThumbs\n          ${attrs.join('\n          ')}\n          items={[${items}]}\n        />`
 }
 
