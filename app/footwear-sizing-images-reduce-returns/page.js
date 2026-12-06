@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -95,6 +96,15 @@ export default function FootwearSizingImagesReduceReturns() {
         <p>
           This is also a place where an honest on-leg photo helps more than a flattering one. A pose that makes the shaft look slimmer than it is will produce exactly the returns you are trying to prevent. If you sell a related product, like a boot stretcher, that is a natural cross-sell; the <a href="/portfolio/leather-hero-boot-stretcher/">Leather Hero boot stretcher set</a> shows that kind of before-and-after for calf and shaft fit.
         </p>
+
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Fit images from the Leather Hero boot stretcher listing.'
+          items={[
+            { src: '/case-studies/leather-hero-boot-stretcher/02-calf-shaft-640.webp', alt: 'Boot stretcher inside a brown cowboy boot with arrows showing the shaft being widened', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero boot stretcher: Calf and shaft' },
+            { src: '/case-studies/leather-hero-boot-stretcher/05-before-after-640.webp', alt: 'Cowboy boot shaft shown narrow before stretching and wider after stretching', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero boot stretcher: Before and after' },
+          ]}
+        />
 
         <h2>Where the size image goes in the set</h2>
         <p>

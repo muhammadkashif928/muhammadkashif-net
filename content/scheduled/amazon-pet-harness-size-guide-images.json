@@ -14,7 +14,7 @@
   "intro": "A photograph of a dog wearing a harness helps a shopper imagine the product in use. It does not tell them which size to order for their own dog. Breed labels, attractive lifestyle scenes, and a crowded measurement table often leave the central decision unresolved. A useful pet accessory gallery connects the brand's measurement method with the actual size chart and shows how the physical product adjusts.",
   "sections": [
     {
-      "h2": "Use the product\u2019s measurement method as the starting point",
+      "h2": "Use the product’s measurement method as the starting point",
       "paragraphs": [
         "Ask the brand for the approved method used to size this specific harness. Confirm which areas are measured, how those measurements map to the product's sizes, and what the brand advises when a measurement falls between options. Do not borrow a chart from a similar-looking harness. Different patterns and adjustment systems can make similar size names represent different fits.",
         "Turn the supplied method into a clear visual instruction with a recognizable side or front view. A measurement line should indicate the intended location, rather than floating around the dog as a decorative curve. Have the product owner check both the illustration and the wording. The designer is explaining the manufacturer's guidance, not inventing a new fitting rule."
@@ -33,7 +33,7 @@
         "items": [
           {
             "label": "Measure",
-            "note": "Illustrate the brand\u2019s measurement method."
+            "note": "Illustrate the brand’s measurement method."
           },
           {
             "label": "Choose",
@@ -42,6 +42,24 @@
           {
             "label": "Check",
             "note": "Show adjustment points and fit references."
+          }
+        ]
+      },
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "From my footwear listings, where fit also decides the purchase. Each image shows where the product stretches or adjusts.",
+        "items": [
+          {
+            "src": "/case-studies/disposable-foot-socks/02-stretch-640.webp",
+            "alt": "Two hands stretching the cuff of a sheer mesh foot sock wide against a dark background",
+            "href": "/portfolio/disposable-foot-socks/",
+            "title": "Disposable foot socks: Stretch"
+          },
+          {
+            "src": "/case-studies/leather-hero-boot-stretcher/02-calf-shaft-640.webp",
+            "alt": "Boot stretcher inside a brown cowboy boot with arrows showing the shaft being widened",
+            "href": "/portfolio/leather-hero-boot-stretcher/",
+            "title": "Leather Hero boot stretcher: Calf and shaft"
           }
         ]
       }
@@ -71,7 +89,7 @@
   "faqs": [
     {
       "q": "Is a breed name enough to recommend a harness size?",
-      "a": "Use the specific product\u2019s approved measurement chart. A lifestyle photograph or breed example should not replace the measurements required by that chart."
+      "a": "Use the specific product’s approved measurement chart. A lifestyle photograph or breed example should not replace the measurements required by that chart."
     },
     {
       "q": "Can I reuse one size chart across all pet accessories?",

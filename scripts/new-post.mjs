@@ -32,12 +32,16 @@
  *       "caption": "Required. What the reader should take from it.",
  *       "items": [{ "label": "...", "note": "...", "emphasis": false }]
  *     },
- *     "work": {                         // optional: 2-4 real portfolio thumbnails
+ *     "work": {                         // 1-4 real portfolio images, shown large (then run scripts/work-images.mjs)
  *       "label": "FROM MY WORK",
  *       "caption": "What these examples show.",
  *       "items": [{ "src": "/case-studies/<project>/<file>", "alt": "...", "href": "/portfolio/<project>/", "title": "Client — piece" }]
  *     }
  *   }],
+ *   "project": {                        // case studies: links box under the intro
+ *     "brand": "Leather Hero", "name": "Leather Hero Boot Stretcher",
+ *     "href": "/portfolio/<project>/", "site": "https://brand-site/ (optional)"
+ *   },
  *   "conclusion": "Closing paragraph."
  * }
  */
@@ -92,13 +96,17 @@ for (const [i, s] of (brief.sections || []).entries()) {
 for (const [i, s] of (brief.sections || []).entries()) {
   if (!s.work) continue
   const items = s.work.items
-  need(`sections[${i}].work.items`, Array.isArray(items) && items.length >= 2 && items.length <= 4, 'needs 2-4 thumbnails')
+  need(`sections[${i}].work.items`, Array.isArray(items) && items.length >= 1 && items.length <= 4, 'needs 1-4 images')
   for (const [j, it] of (items || []).entries()) {
     // Only images already published on a portfolio page — never unpublished client work.
     const ok = /^\/case-studies\/[a-z0-9-]+\/[^\s/]+\.(jpe?g|png|webp)$/i.test(it.src || '')
     need(`sections[${i}].work.items[${j}].src`, ok && fs.existsSync(path.join(ROOT, 'public', it.src)), 'must be an existing /case-studies/ image')
     need(`sections[${i}].work.items[${j}].alt`, it.alt?.length >= 20, 'needs a real description, 20+ characters')
   }
+}
+if (brief.project) {
+  need('project', Boolean(brief.project.brand && brief.project.name) && /^\/portfolio\/[a-z0-9-]+\/$/.test(brief.project.href || ''), 'needs brand, name and a /portfolio/ href')
+  need('project.site', !brief.project.site || /^https:\/\/[^\s"]+$/.test(brief.project.site), 'must be an HTTPS URL')
 }
 need('conclusion', brief.conclusion?.length >= 150, 'conclusion is too short')
 
@@ -186,6 +194,11 @@ function renderWork(w) {
   return `        <WorkThumbs\n          ${attrs.join('\n          ')}\n          items={[${items}]}\n        />`
 }
 
+/** Links box for a case study: portfolio page, brand website, service. */
+const projectLinks = brief.project
+  ? `\n        <ProjectLinks\n          ${['brand', 'name', 'href', 'site'].filter((k) => brief.project[k]).map((k) => `${k}={${jsStr(brief.project[k])}}`).join('\n          ')}\n          service={post.service}\n        />\n`
+  : ''
+
 const usesFigures = (brief.sections || []).some((s) => s.figure)
 const usesWork = (brief.sections || []).some((s) => s.work)
 
@@ -214,7 +227,7 @@ const sources = brief.sources?.length
   : ''
 
 const page = `import BlogLayout from '@/components/BlogLayout'
-import BlogStructuredData from '@/components/BlogStructuredData'${usesFigures ? "\nimport PostFigure from '@/components/PostFigure'" : ''}${usesWork ? "\nimport WorkThumbs from '@/components/WorkThumbs'" : ''}
+import BlogStructuredData from '@/components/BlogStructuredData'${usesFigures ? "\nimport PostFigure from '@/components/PostFigure'" : ''}${usesWork ? "\nimport WorkThumbs from '@/components/WorkThumbs'" : ''}${brief.project ? "\nimport ProjectLinks from '@/components/ProjectLinks'" : ''}
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -250,7 +263,7 @@ export default function ${pascal}() {
         <p>
           ${jsxText(brief.intro)}
         </p>
-
+${projectLinks}
 ${body}
 
 ${related}

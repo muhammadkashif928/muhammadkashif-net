@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -60,6 +61,11 @@ export default function ShoeCareKitListingImages() {
         <p>
           Then check the image at the size it appears in search results on a phone. If you cannot count the pieces at that size, simplify the arrangement.
         </p>
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Two kit main images I designed: every included piece is visible and nothing hides behind the packaging.'
+          items={[{ src: '/case-studies/eagle-shoe-care-shoe-cream/01-main-640.webp', alt: 'Open jar of black Eagle shoe cream with its gold lid, an applicator brush and a folded buffing cloth on white', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Main image' }, { src: '/case-studies/leather-hero-restoration-kit/01-main-640.webp', alt: 'Leather Hero restoration kit box with cleaner, color restorer, mink oil, sponges, cloth, brush and gloves on white', href: '/portfolio/leather-hero-restoration-kit/', title: 'Leather Hero restoration kit: Main image' }]}
+        />
 
         <h2>The what’s-in-the-box image does the counting for the buyer</h2>
         <p>
@@ -73,6 +79,11 @@ export default function ShoeCareKitListingImages() {
           label='SAME KIT, TWO LAYOUTS'
           caption='Buyers compare kits piece by piece. A labeled layout lets them count and understand the contents in one glance instead of guessing from a pile.'
           items={[{ label: 'FLAT PILE', note: 'Everything visible, nothing named. The buyer cannot tell the conditioner from the cleaner or the brush type.' }, { label: 'LABELED LAYOUT', note: 'Each piece spaced, named and given a one-line job, using the same names as the title and bullets.' }]}
+        />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='What’s-in-the-box images for Eagle Shoe Care and Leather Hero, with every piece named.'
+          items={[{ src: '/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-640.webp', alt: 'Infographic naming the black shoe cream, precision applicator and buffing cloth with arrows on dark wood', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: What’s in the box' }, { src: '/case-studies/leather-hero-restoration-kit/10-whats-included-640.webp', alt: 'Color restorer, foam cleaner, mink oil, cloth, gloves, brush and sponges, each labeled with its size or count', href: '/portfolio/leather-hero-restoration-kit/', title: 'Leather Hero restoration kit: What’s included' }]}
         />
 
         <h2>Turn the pieces into a routine</h2>
@@ -88,6 +99,11 @@ export default function ShoeCareKitListingImages() {
           caption='Each step shows one piece doing one job. The sequence is what makes a kit feel like a complete solution instead of a bag of accessories.'
           items={[{ label: 'CLEAN', note: 'Saddle soap or cleaner with the applicator' }, { label: 'CONDITION', note: 'Oil or conditioner worked into the leather' }, { label: 'BRUSH', note: 'Horsehair brush to even the finish', emphasis: true }, { label: 'BUFF', note: 'Cloth for the final shine' }]}
         />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Three steps from the Eagle saddle soap kit carousel, one action per slide.'
+          items={[{ src: '/case-studies/eagle-saddle-soap-kit-carousel/02-step-brush-720.webp', alt: 'Saddle soap carousel slide showing the brushing step on a leather boot', href: '/portfolio/eagle-saddle-soap-kit-carousel/', title: 'Eagle saddle soap kit: Brush' }, { src: '/case-studies/eagle-saddle-soap-kit-carousel/03-step-scrub-720.webp', alt: 'Saddle soap carousel slide showing the scrubbing step on a leather boot', href: '/portfolio/eagle-saddle-soap-kit-carousel/', title: 'Eagle saddle soap kit: Scrub' }, { src: '/case-studies/eagle-saddle-soap-kit-carousel/04-step-wipe-720.webp', alt: 'Saddle soap carousel slide showing the wiping step on a leather boot', href: '/portfolio/eagle-saddle-soap-kit-carousel/', title: 'Eagle saddle soap kit: Wipe' }]}
+        />
 
         <h2>Give the tools their own moment</h2>
         <p>
@@ -96,6 +112,11 @@ export default function ShoeCareKitListingImages() {
         <p>
           Show the tool close up, with the details that matter: the bristles, the wooden handle, the texture of the cloth. Add a few short benefit labels such as soft, lint free or reusable, but only those the brand can stand behind. If a piece is in the box, the buyer should understand why.
         </p>
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Tools given their own image in the Leather Hero and Eagle listings.'
+          items={[{ src: '/case-studies/leather-hero-restoration-kit/09-tools-640.webp', alt: 'Three applicator pads, a microfiber cloth, a detail brush and a pair of gloves, each labeled', href: '/portfolio/leather-hero-restoration-kit/', title: 'Leather Hero restoration kit: Application tools' }, { src: '/case-studies/eagle-shoe-care-shoe-cream/08-buffing-cloth-640.webp', alt: 'Hands pulling a white cloth across a black dress shoe, with icons for super soft, lint free and reusable', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Buffing cloth' }]}
+        />
 
         <h2>Be clear about materials</h2>
         <p>
@@ -123,7 +144,7 @@ export default function ShoeCareKitListingImages() {
         <h2>Related Reading</h2>
         <ul>
           <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands: The Complete Guide</a></li>
-          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream</a></li>
+          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream</a></li>
           <li><a href="/amazon-infographic-design-best-practices/">Amazon Infographic Design: 7 Best Practices for Side Images That Convert</a></li>
         </ul>
 

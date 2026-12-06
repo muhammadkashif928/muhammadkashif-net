@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -94,6 +95,15 @@ export default function AmazonListingDesignShoeCareBrands() {
           The material slot is the one most listings skip, and it costs them. A suede buyer who cannot tell whether your product is safe for suede will simply buy one that says so. Show the materials it is for with real swatches or photographs, and say clearly what it is not for. That honesty reduces returns and negative reviews, and buyers trust it.
         </p>
 
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Proof first, then benefits: two images from the Eagle Shoe Care shoe cream listing.'
+          items={[
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/03-before-after-640.webp', alt: 'Two black leather boots side by side, the left scuffed and dull, the right polished, under a Before and After headline', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Before and after' },
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/05-benefits-640.webp', alt: 'Infographic listing color restoration, high gloss, scuff coverage and long-lasting care beside a boot being polished', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Benefits' },
+          ]}
+        />
+
         <h2>Color matching for polish and cream</h2>
         <p>
           If you sell a range of shades, color is the biggest worry in the listing. Screens vary, product photos are retouched, and buyers know a wrong shade cannot be undone. A few things help:
@@ -118,6 +128,15 @@ export default function AmazonListingDesignShoeCareBrands() {
           items={[
             { label: 'PILE OF PRODUCTS', note: 'Everything in one shot, nothing named. The buyer has to work out what each piece is for.' },
             { label: 'NAMED ROUTINE', note: 'Each piece labeled, then shown in order: clean, condition, polish, buff.' },
+          ]}
+        />
+
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='What’s-in-the-box images for Eagle Shoe Care and Leather Hero.'
+          items={[
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-640.webp', alt: 'Infographic naming the black shoe cream, precision applicator and buffing cloth with arrows on dark wood', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: What’s in the box' },
+            { src: '/case-studies/leather-hero-restoration-kit/10-whats-included-640.webp', alt: 'Color restorer, foam cleaner, mink oil, cloth, gloves, brush and sponges, each labeled with its size or count', href: '/portfolio/leather-hero-restoration-kit/', title: 'Leather Hero restoration kit: What’s included' },
           ]}
         />
 

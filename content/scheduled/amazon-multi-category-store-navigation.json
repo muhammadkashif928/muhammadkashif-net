@@ -44,6 +44,24 @@
             "note": "Use product detail and comparison pages."
           }
         ]
+      },
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "Two modules from the Amazon Brand Store I designed for Fiamme: a hero with one clear action, then the uses at a glance.",
+        "items": [
+          {
+            "src": "/case-studies/fiamme-brand-store/02-hero-1200.webp",
+            "alt": "Brand Store hero with the Fiamme suede and nubuck kit, four benefit icons and a Shop Now button",
+            "href": "/portfolio/fiamme-brand-store/",
+            "title": "Fiamme Brand Store: Hero"
+          },
+          {
+            "src": "/case-studies/fiamme-brand-store/06-uses-1200.webp",
+            "alt": "Brand Store row of icons for boots, sneakers, jackets, bags, hats and furniture",
+            "href": "/portfolio/fiamme-brand-store/",
+            "title": "Fiamme Brand Store: Uses"
+          }
+        ]
       }
     },
     {
@@ -51,7 +69,25 @@
       "paragraphs": [
         "A category page should help the visitor make the next choice within that family. A kitchen storage page may organize by location or dimensions. A personal care range may need format distinctions. A technology accessories page may need verified compatibility information. Consistent typography and spacing can hold the store together without forcing every category into the same explanation.",
         "Select imagery for the question being answered. A group photograph can introduce a collection, while product tiles help a shopper inspect individual options. Avoid sending every category link back to a broad mixed-product page. If advertising leads directly to a category, that page should orient a visitor who has not seen the homepage, including what the range is and where its products lead."
-      ]
+      ],
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "Two websites I designed and built for brands with several product families.",
+        "items": [
+          {
+            "src": "/case-studies/eagle-shoe-care-website/desktop-home-top.webp",
+            "alt": "Eagle Shoe Care homepage with a category menu above a Premium Care, Built to Last banner",
+            "href": "/portfolio/eagle-shoe-care-website/",
+            "title": "Eagle Shoe Care website"
+          },
+          {
+            "src": "/case-studies/designer-trends-inc-website/desktop-brands-top.webp",
+            "alt": "Designer Trends Inc. brands page introducing its footwear and leather care brands",
+            "href": "/portfolio/designer-trends-inc-website/",
+            "title": "Designer Trends Inc. website: Brands"
+          }
+        ]
+      }
     },
     {
       "h2": "Use a shared visual system without hiding differences",

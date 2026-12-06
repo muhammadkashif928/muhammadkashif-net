@@ -2,6 +2,7 @@ import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
 import WorkThumbs from '@/components/WorkThumbs'
+import ProjectLinks from '@/components/ProjectLinks'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -37,6 +38,14 @@ export default function SuedeProtectorTiktokCarouselCaseStudy() {
         <p>
           Suede protector is a hard product to sell with a picture. What it does is invisible: a treated boot looks the same as an untreated one until it meets water, slush or a spilled drink. When Leather Hero asked me for a TikTok photo carousel for their Suede Protector spray, the job was to make that invisible protection something a viewer could see in a few swipes. This post walks through the five vertical slides I designed, why each one is there, and what other shoe care and leather care brands can borrow from the structure. The full carousel is on the Leather Hero suede protector portfolio page.
         </p>
+
+        <ProjectLinks
+          brand={'Leather Hero'}
+          name={'Leather Hero Suede Protector carousel'}
+          href={'/portfolio/leather-hero-suede-protector-carousel/'}
+          site={'https://www.leatherherorestorer.com/'}
+          service={post.service}
+        />
 
         <h2>The project at a glance</h2>
         <p>
@@ -135,7 +144,7 @@ export default function SuedeProtectorTiktokCarouselCaseStudy() {
         <h2>Related Reading</h2>
         <ul>
           <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands: The Complete Guide</a></li>
-          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream</a></li>
+          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream</a></li>
           <li><a href="/amazon-listing-design-cost/">How Much Does Amazon Listing Design Cost? Real Prices for 2027</a></li>
         </ul>
 

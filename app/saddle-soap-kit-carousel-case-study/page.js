@@ -2,6 +2,7 @@ import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
 import WorkThumbs from '@/components/WorkThumbs'
+import ProjectLinks from '@/components/ProjectLinks'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -37,6 +38,14 @@ export default function SaddleSoapKitCarouselCaseStudy() {
         <p>
           Saddle soap is a product many people have heard of and never used. They know it has something to do with cleaning leather, but a closed tin on a white background does not tell them what it does, how to use it, or why this kit comes with a brush and a cloth as well. When Eagle Shoe Care asked me to design a vertical carousel for their 3-Piece Saddle Soap Kit, the aim was to answer all three questions in five swipes. This post walks through each slide, the decision behind it, and what other leather care brands can reuse from the structure.
         </p>
+
+        <ProjectLinks
+          brand={'Eagle Shoe Care'}
+          name={'Eagle Saddle Soap Kit carousel'}
+          href={'/portfolio/eagle-saddle-soap-kit-carousel/'}
+          site={'https://www.eagleshoecare.com/'}
+          service={post.service}
+        />
 
         <h2>The project at a glance</h2>
         <p>
@@ -121,7 +130,7 @@ export default function SaddleSoapKitCarouselCaseStudy() {
         <h2>Related Reading</h2>
         <ul>
           <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands: The Complete Guide</a></li>
-          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream</a></li>
+          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream</a></li>
           <li><a href="/amazon-listing-design-cost/">How Much Does Amazon Listing Design Cost? Real Prices for 2027</a></li>
         </ul>
 

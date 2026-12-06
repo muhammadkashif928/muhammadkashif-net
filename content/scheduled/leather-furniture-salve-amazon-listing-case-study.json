@@ -1,6 +1,6 @@
 {
   "slug": "leather-furniture-salve-amazon-listing-case-study",
-  "title": "Case Study: Amazon Listing Images for a Leather Furniture Salve",
+  "title": "How I Created the Full Infographic Set for Leather Hero Furniture Salve",
   "category": "Case Study",
   "service": "full-listing-design",
   "image": "/images/blog/leather-furniture-salve-amazon-listing-case-study.jpg",
@@ -152,6 +152,30 @@
             "note": "Apply, absorb, buff"
           }
         ]
+      },
+      "work": {
+        "label": "FROM THE LEATHER HERO SET",
+        "caption": "The new main image, the 3-in-1 formula graphic and the complete kit.",
+        "items": [
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/01-main-640.webp",
+            "alt": "Leather Hero Furniture Salve tin with a wooden applicator brush and mesh buffing pad on white",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero furniture salve: Main image"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/02-formula-640.webp",
+            "alt": "Open salve tin surrounded by benefit icons under a 3-in-1 Formula headline",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero furniture salve: 3-in-1 formula"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/04-kit-640.webp",
+            "alt": "Open salve tin, applicator brush and buffing pad under a Complete 3-Piece Kit headline",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero furniture salve: Three-piece kit"
+          }
+        ]
       }
     },
     {
@@ -213,6 +237,12 @@
             "alt": "Pro Results in 3 Simple Steps panels: apply with brush, let salve absorb, and buff with pad on wood",
             "href": "/portfolio/leather-hero-furniture-salve/",
             "title": "Leather Hero — three-step how-to"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/09-longlasting-640.webp",
+            "alt": "Restored brown Chesterfield leather sofa in a dark paneled room under a Long-Lasting headline",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero furniture salve: Long-lasting"
           }
         ]
       }
@@ -276,12 +306,18 @@
     },
     {
       "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
-      "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream"
+      "title": "How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream"
     },
     {
       "slug": "amazon-listing-design-cost",
       "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027"
     }
   ],
-  "conclusion": "The Leather Hero Furniture Salve listing did not need louder claims. It needed evidence: a cut-away that shows where the salve goes, two honest before-and-after frames, real furniture in real rooms, and a plain answer to every doubt a buyer brings to a leather or wood care product. If you sell a leather conditioner, furniture balm or restoration kit and want a set planned the same way, the full gallery is on the portfolio page, and my pricing guide explains what a full listing set involves."
+  "conclusion": "The Leather Hero Furniture Salve listing did not need louder claims. It needed evidence: a cut-away that shows where the salve goes, two honest before-and-after frames, real furniture in real rooms, and a plain answer to every doubt a buyer brings to a leather or wood care product. If you sell a leather conditioner, furniture balm or restoration kit and want a set planned the same way, the full gallery is on the portfolio page, and my pricing guide explains what a full listing set involves.",
+  "project": {
+    "brand": "Leather Hero",
+    "name": "Leather Hero Furniture Salve listing",
+    "href": "/portfolio/leather-hero-furniture-salve/",
+    "site": "https://www.leatherherorestorer.com/"
+  }
 }

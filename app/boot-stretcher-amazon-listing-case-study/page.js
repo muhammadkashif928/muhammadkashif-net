@@ -2,6 +2,7 @@ import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
 import WorkThumbs from '@/components/WorkThumbs'
+import ProjectLinks from '@/components/ProjectLinks'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -37,6 +38,14 @@ export default function BootStretcherAmazonListingCaseStudy() {
         <p>
           A boot stretcher is a hard product to sell from a thumbnail. It is a steel tool, not a formula, and most shoppers have never held one. When Leather Hero asked me to design the Amazon US listing for its heavy-duty calf and shaft boot stretcher, the job was to explain the mechanism, prove the result and show which boots it fits, all in nine images. This post walks through the set slot by slot, starting with the main image decision.
         </p>
+
+        <ProjectLinks
+          brand={'Leather Hero'}
+          name={'Leather Hero Boot Stretcher listing'}
+          href={'/portfolio/leather-hero-boot-stretcher/'}
+          site={'https://www.leatherherorestorer.com/'}
+          service={post.service}
+        />
 
         <h2>The project at a glance</h2>
         <p>
@@ -116,8 +125,8 @@ export default function BootStretcherAmazonListingCaseStudy() {
         />
         <WorkThumbs
           label='FROM THE LEATHER HERO LISTING'
-          caption='The proof slot, the range of boots and the heavy-duty build image that closes the set.'
-          items={[{ src: '/case-studies/leather-hero-boot-stretcher/05-before-after-640.webp', alt: 'Customizable fit: the same tooled cowboy boot shaft before and after stretching, the opening wider on the right', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — Before and after' }, { src: '/case-studies/leather-hero-boot-stretcher/07-all-boots-640.webp', alt: 'Made for all tall shaft boots: cowboy, western, work and hiking boots in a row on a wood floor', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — All boots' }, { src: '/case-studies/leather-hero-boot-stretcher/08-heavy-duty-640.webp', alt: 'The steel boot stretcher resting on folded leather hides beside a gold Stretch Guaranteed seal', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — Heavy-duty build' }]}
+          caption='The proof slot, the comfort image, the range of boots and the heavy-duty build image that closes the set.'
+          items={[{ src: '/case-studies/leather-hero-boot-stretcher/05-before-after-640.webp', alt: 'Customizable fit: the same tooled cowboy boot shaft before and after stretching, the opening wider on the right', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — Before and after' }, { src: '/case-studies/leather-hero-boot-stretcher/07-all-boots-640.webp', alt: 'Made for all tall shaft boots: cowboy, western, work and hiking boots in a row on a wood floor', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — All boots' }, { src: '/case-studies/leather-hero-boot-stretcher/08-heavy-duty-640.webp', alt: 'The steel boot stretcher resting on folded leather hides beside a gold Stretch Guaranteed seal', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero — Heavy-duty build' }, { src: '/case-studies/leather-hero-boot-stretcher/06-comfort-640.webp', alt: 'Comfort infographic from the Leather Hero boot stretcher listing, showing boots being worn', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero boot stretcher: Comfort' }]}
         />
 
         <h2>What footwear tool brands can take from this</h2>
@@ -136,7 +145,7 @@ export default function BootStretcherAmazonListingCaseStudy() {
         <h2>Related Reading</h2>
         <ul>
           <li><a href="/footwear-sizing-images-reduce-returns/">Amazon Shoe Size Chart Images That Help Reduce Returns</a></li>
-          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream</a></li>
+          <li><a href="/eagle-shoe-care-shoe-cream-listing-case-study/">How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream</a></li>
           <li><a href="/amazon-listing-design-shoe-care-brands/">Amazon Listing Design for Shoe Care Brands: The Complete Guide</a></li>
         </ul>
 

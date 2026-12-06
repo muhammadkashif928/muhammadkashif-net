@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -57,6 +58,11 @@ export default function AmazonSkincareTextureListingImages() {
           label='DESIGN DECISION'
           caption='Photograph the formula as carefully as the bottle'
           items={[{ label: 'Identify', note: 'Show the exact bottle and label.' }, { label: 'Explain', note: 'Photograph the real texture and dispenser.' }, { label: 'Support', note: 'Use approved product facts in the copy.' }]}
+        />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='From my leather care listings. An open tin and product on the pad show the formula itself, the same job a skincare texture shot has to do.'
+          items={[{ src: '/case-studies/leather-hero-furniture-salve/02-formula-640.webp', alt: 'Open salve tin surrounded by benefit icons under a 3-in-1 Formula headline', href: '/portfolio/leather-hero-furniture-salve/', title: 'Leather Hero furniture salve: 3-in-1 formula' }, { src: '/case-studies/leather-hero-purse/03-conditioner-640.webp', alt: 'Hand working white conditioner into a tan leather purse with a round pad, beside the bottle', href: '/portfolio/leather-hero-purse-care-kit/', title: 'Leather Hero purse care kit: Conditioner' }]}
         />
 
         <h2>Build a routine panel from approved instructions</h2>

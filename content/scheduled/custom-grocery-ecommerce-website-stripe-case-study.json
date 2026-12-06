@@ -1,6 +1,6 @@
 {
   "slug": "custom-grocery-ecommerce-website-stripe-case-study",
-  "title": "Case Study: A Custom Grocery Ecommerce Website With Stripe Checkout",
+  "title": "How I Built Ventara ONE, a Grocery Store Website With Stripe Checkout",
   "category": "Case Study",
   "image": "/images/blog/custom-grocery-ecommerce-website-stripe-case-study.jpg",
   "imageAlt": "Ventara Mart homepage hero: Your pantry, stocked and delivered, over spoons of spices, beside deals and gifting tiles and a Stripe secure checkout badge",
@@ -215,5 +215,11 @@
       "title": "Mobile-First Amazon Listing Design: Most Shoppers Never See Your Desktop Layout"
     }
   ],
-  "conclusion": "A custom ecommerce website earns its cost when your catalog or your delivery rules do not fit a theme's assumptions. Ventara Mart has both: departments that have little in common and bulky items with their own fees. Building it from scratch let me put a department bar on every page, the delivery terms beside the price and Stripe checkout one tap from the product. You can scroll the full homepage, department page and product page on the Ventara ONE portfolio page. If you are planning an online store with a catalog like this, I design and build them from scratch."
+  "conclusion": "A custom ecommerce website earns its cost when your catalog or your delivery rules do not fit a theme's assumptions. Ventara Mart has both: departments that have little in common and bulky items with their own fees. Building it from scratch let me put a department bar on every page, the delivery terms beside the price and Stripe checkout one tap from the product. You can scroll the full homepage, department page and product page on the Ventara ONE portfolio page. If you are planning an online store with a catalog like this, I design and build them from scratch.",
+  "project": {
+    "brand": "Ventara ONE",
+    "name": "Ventara ONE website",
+    "href": "/portfolio/ventara-one-website/",
+    "site": "https://www.ventaraone.com/"
+  }
 }

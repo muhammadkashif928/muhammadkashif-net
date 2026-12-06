@@ -1,13 +1,17 @@
 {
   "slug": "shoe-care-shopify-store-case-study",
-  "title": "Case Study: A Custom Shopify Store for a Shoe Care Brand",
+  "title": "How I Built a Custom Shopify Store for Eagle Shoe Care",
   "category": "Case Study",
   "service": "custom-website",
   "image": "/images/blog/shoe-care-shopify-store-case-study.jpg",
   "imageAlt": "Eagle Shoe Care homepage hero: a Leather Care Kit box, a tin of mink oil, a brush and a black leather boot beaded with water on a dark surface",
   "imageCaption": "From the Eagle Shoe Care Shopify store, shown with the client's permission.",
   "excerpt": "How I designed and built a custom Shopify theme for Eagle Shoe Care that sells to shoppers through Amazon and signs up the shops that stock the range.",
-  "tags": ["Shopify Design", "Shoe Care", "B2B Wholesale"],
+  "tags": [
+    "Shopify Design",
+    "Shoe Care",
+    "B2B Wholesale"
+  ],
   "faqs": [
     {
       "q": "Can a Shopify store send shoppers to Amazon instead of checking out?",
@@ -39,8 +43,15 @@
         "label": "TWO CUSTOMERS, ONE STORE",
         "caption": "The store had to serve a single shopper and a shop owner without either one getting in the other's way.",
         "items": [
-          { "label": "RETAIL SHOPPER", "note": "Finds the right product by material and job, sees proof, and buys through a direct link to the Amazon listing." },
-          { "label": "WHOLESALE BUYER", "note": "Sees the trade terms, applies with a resale certificate, then signs in to see account pricing and order by the case.", "emphasis": true }
+          {
+            "label": "RETAIL SHOPPER",
+            "note": "Finds the right product by material and job, sees proof, and buys through a direct link to the Amazon listing."
+          },
+          {
+            "label": "WHOLESALE BUYER",
+            "note": "Sees the trade terms, applies with a resale certificate, then signs in to see account pricing and order by the case.",
+            "emphasis": true
+          }
         ]
       }
     },
@@ -54,8 +65,18 @@
         "label": "THE HOMEPAGE",
         "caption": "The desktop and phone versions of the homepage, each with its own layout rather than one squeezed into the other.",
         "items": [
-          { "src": "/case-studies/eagle-shoe-care-website/desktop-home-top.webp", "alt": "Eagle Shoe Care desktop homepage with a Premium Care. Built to Last. headline beside a leather care kit and a black boot, and Apply for Wholesale and All Products buttons", "href": "/portfolio/eagle-shoe-care-website/", "title": "Eagle Shoe Care — desktop homepage" },
-          { "src": "/case-studies/eagle-shoe-care-website/mobile-home-top.webp", "alt": "Eagle Shoe Care homepage on a phone, with the headline stacked above the kit and boot photo and an Apply for Wholesale button below", "href": "/portfolio/eagle-shoe-care-website/", "title": "Eagle Shoe Care — homepage on a phone" }
+          {
+            "src": "/case-studies/eagle-shoe-care-website/desktop-home-top.webp",
+            "alt": "Eagle Shoe Care desktop homepage with a Premium Care. Built to Last. headline beside a leather care kit and a black boot, and Apply for Wholesale and All Products buttons",
+            "href": "/portfolio/eagle-shoe-care-website/",
+            "title": "Eagle Shoe Care — desktop homepage"
+          },
+          {
+            "src": "/case-studies/eagle-shoe-care-website/mobile-home-top.webp",
+            "alt": "Eagle Shoe Care homepage on a phone, with the headline stacked above the kit and boot photo and an Apply for Wholesale button below",
+            "href": "/portfolio/eagle-shoe-care-website/",
+            "title": "Eagle Shoe Care — homepage on a phone"
+          }
         ]
       }
     },
@@ -65,23 +86,57 @@
         "A shoe care range is confusing from the outside. Someone with salt-stained suede boots and someone with dull leather dress shoes need very different products, and most shoppers do not know the names. So the store gives them several ways in."
       ],
       "bullets": [
-        { "lead": "Product finder.", "text": "Two questions, what are you caring for and what do you need to do, point the shopper to the right product." },
-        { "lead": "Shop by job.", "text": "Collections grouped the way people think, clean, protect and preserve, alongside kits and best sellers." },
-        { "lead": "Before-and-after sliders.", "text": "Drag-to-compare photos show the result on a real shoe before the shopper reads a word." },
-        { "lead": "Care guides and video.", "text": "A blog of how-to guides and a see-it-in-action video section answer the questions buyers search for." }
+        {
+          "lead": "Product finder.",
+          "text": "Two questions, what are you caring for and what do you need to do, point the shopper to the right product."
+        },
+        {
+          "lead": "Shop by job.",
+          "text": "Collections grouped the way people think, clean, protect and preserve, alongside kits and best sellers."
+        },
+        {
+          "lead": "Before-and-after sliders.",
+          "text": "Drag-to-compare photos show the result on a real shoe before the shopper reads a word."
+        },
+        {
+          "lead": "Care guides and video.",
+          "text": "A blog of how-to guides and a see-it-in-action video section answer the questions buyers search for."
+        }
       ],
       "figure": {
         "kind": "stack",
         "label": "THE HOMEPAGE, TOP TO BOTTOM",
         "caption": "Each section answers the next question a visitor has, and the wholesale panel sits in the main flow rather than the footer.",
         "items": [
-          { "label": "HERO", "note": "Premium care, built to last, with wholesale and all-products buttons" },
-          { "label": "BEST SELLERS", "note": "The products most visitors are looking for" },
-          { "label": "CLEAN, PROTECT, PRESERVE", "note": "The range organized by job" },
-          { "label": "BEFORE AND AFTER", "note": "Drag-to-compare proof on real shoes" },
-          { "label": "PRODUCT FINDER", "note": "Two questions to the right product" },
-          { "label": "STOCK EAGLE", "note": "The wholesale panel", "emphasis": true },
-          { "label": "CARE GUIDES", "note": "How-to articles and video" }
+          {
+            "label": "HERO",
+            "note": "Premium care, built to last, with wholesale and all-products buttons"
+          },
+          {
+            "label": "BEST SELLERS",
+            "note": "The products most visitors are looking for"
+          },
+          {
+            "label": "CLEAN, PROTECT, PRESERVE",
+            "note": "The range organized by job"
+          },
+          {
+            "label": "BEFORE AND AFTER",
+            "note": "Drag-to-compare proof on real shoes"
+          },
+          {
+            "label": "PRODUCT FINDER",
+            "note": "Two questions to the right product"
+          },
+          {
+            "label": "STOCK EAGLE",
+            "note": "The wholesale panel",
+            "emphasis": true
+          },
+          {
+            "label": "CARE GUIDES",
+            "note": "How-to articles and video"
+          }
         ]
       }
     },
@@ -103,8 +158,18 @@
         "label": "THE WHOLESALE FLOW",
         "caption": "The application page with the trade terms beside the form, and the homepage hero that leads with the wholesale button.",
         "items": [
-          { "src": "/case-studies/eagle-shoe-care-website/desktop-wholesale-top.webp", "alt": "Eagle Shoe Care Apply for a Wholesale Account page with the application form on the left and a Why Shops Stock Eagle list of trade terms on the right", "href": "/portfolio/eagle-shoe-care-website/", "title": "Eagle Shoe Care — wholesale application" },
-          { "src": "/case-studies/eagle-shoe-care-website/desktop-home-hero-640.webp", "alt": "Eagle Shoe Care homepage hero with a black boot, mink oil tin and leather care kit beside an Apply for Wholesale button", "href": "/portfolio/eagle-shoe-care-website/", "title": "Eagle Shoe Care — homepage hero" }
+          {
+            "src": "/case-studies/eagle-shoe-care-website/desktop-wholesale-top.webp",
+            "alt": "Eagle Shoe Care Apply for a Wholesale Account page with the application form on the left and a Why Shops Stock Eagle list of trade terms on the right",
+            "href": "/portfolio/eagle-shoe-care-website/",
+            "title": "Eagle Shoe Care — wholesale application"
+          },
+          {
+            "src": "/case-studies/eagle-shoe-care-website/desktop-home-hero-640.webp",
+            "alt": "Eagle Shoe Care homepage hero with a black boot, mink oil tin and leather care kit beside an Apply for Wholesale button",
+            "href": "/portfolio/eagle-shoe-care-website/",
+            "title": "Eagle Shoe Care — homepage hero"
+          }
         ]
       }
     },
@@ -121,17 +186,44 @@
         "If you sell through Amazon and to retailers, your website has a different job from a normal online store. A few principles from this build apply widely."
       ],
       "bullets": [
-        { "lead": "Decide where retail transactions happen.", "text": "If Amazon already fulfills your retail orders, link to it and let the site focus on helping people choose." },
-        { "lead": "Make wholesale as visible as retail.", "text": "If you want stockists, put the application in the header and hero, not the footer." },
-        { "lead": "Show terms before the form.", "text": "A buyer who knows the minimum and shipping rules up front sends a better application." },
-        { "lead": "Help people choose by material and job.", "text": "Most shoppers know the problem, not the product name." }
+        {
+          "lead": "Decide where retail transactions happen.",
+          "text": "If Amazon already fulfills your retail orders, link to it and let the site focus on helping people choose."
+        },
+        {
+          "lead": "Make wholesale as visible as retail.",
+          "text": "If you want stockists, put the application in the header and hero, not the footer."
+        },
+        {
+          "lead": "Show terms before the form.",
+          "text": "A buyer who knows the minimum and shipping rules up front sends a better application."
+        },
+        {
+          "lead": "Help people choose by material and job.",
+          "text": "Most shoppers know the problem, not the product name."
+        }
       ]
     }
   ],
   "related": [
-    { "slug": "amazon-listing-design-shoe-care-brands", "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide" },
-    { "slug": "eagle-shoe-care-shoe-cream-listing-case-study", "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream" },
-    { "slug": "how-to-hire-amazon-listing-designer", "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House" }
+    {
+      "slug": "amazon-listing-design-shoe-care-brands",
+      "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
+    },
+    {
+      "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
+      "title": "How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream"
+    },
+    {
+      "slug": "how-to-hire-amazon-listing-designer",
+      "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House"
+    }
   ],
-  "conclusion": "The Eagle Shoe Care store is one Shopify site doing two jobs: helping a shopper find the right care product and sending them to Amazon to buy it, and giving a shop owner everything they need to apply, get approved and order by the case. A custom theme made that possible without compromise on either side. If you run a shoe or leather care brand and need a store that handles retail and wholesale, the full screenshots are on the portfolio page, and you can see the live site at eagleshoecare.com."
+  "conclusion": "The Eagle Shoe Care store is one Shopify site doing two jobs: helping a shopper find the right care product and sending them to Amazon to buy it, and giving a shop owner everything they need to apply, get approved and order by the case. A custom theme made that possible without compromise on either side. If you run a shoe or leather care brand and need a store that handles retail and wholesale, the full screenshots are on the portfolio page, and you can see the live site at eagleshoecare.com.",
+  "project": {
+    "brand": "Eagle Shoe Care",
+    "name": "Eagle Shoe Care website",
+    "href": "/portfolio/eagle-shoe-care-website/",
+    "site": "https://www.eagleshoecare.com/"
+  }
 }

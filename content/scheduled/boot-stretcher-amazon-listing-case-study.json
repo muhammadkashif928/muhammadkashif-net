@@ -1,6 +1,6 @@
 {
   "slug": "boot-stretcher-amazon-listing-case-study",
-  "title": "Case Study: Amazon Listing Images for a Heavy-Duty Boot Stretcher",
+  "title": "How I Created the Full Infographic Set for Leather Hero Boot Stretcher",
   "category": "Case Study",
   "service": "full-listing-design",
   "image": "/images/blog/boot-stretcher-amazon-listing-case-study.jpg",
@@ -180,7 +180,7 @@
       },
       "work": {
         "label": "FROM THE LEATHER HERO LISTING",
-        "caption": "The proof slot, the range of boots and the heavy-duty build image that closes the set.",
+        "caption": "The proof slot, the comfort image, the range of boots and the heavy-duty build image that closes the set.",
         "items": [
           {
             "src": "/case-studies/leather-hero-boot-stretcher/05-before-after-640.webp",
@@ -199,6 +199,12 @@
             "alt": "The steel boot stretcher resting on folded leather hides beside a gold Stretch Guaranteed seal",
             "href": "/portfolio/leather-hero-boot-stretcher/",
             "title": "Leather Hero — Heavy-duty build"
+          },
+          {
+            "src": "/case-studies/leather-hero-boot-stretcher/06-comfort-640.webp",
+            "alt": "Comfort infographic from the Leather Hero boot stretcher listing, showing boots being worn",
+            "href": "/portfolio/leather-hero-boot-stretcher/",
+            "title": "Leather Hero boot stretcher: Comfort"
           }
         ]
       }
@@ -239,12 +245,18 @@
     },
     {
       "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
-      "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream"
+      "title": "How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream"
     },
     {
       "slug": "amazon-listing-design-shoe-care-brands",
       "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
     }
   ],
-  "conclusion": "The Leather Hero boot stretcher set follows a simple order: a literal main image, three images that teach the mechanism, one honest before and after, and three that widen the range and close on build quality. Each slot answers one question a first-time buyer has about a tool they have never held. The full nine-image set, with both main image candidates, is on the Leather Hero boot stretcher portfolio page. If you sell boot, shoe or leather care tools and want a set planned the same way, the listing design service page explains what is included."
+  "conclusion": "The Leather Hero boot stretcher set follows a simple order: a literal main image, three images that teach the mechanism, one honest before and after, and three that widen the range and close on build quality. Each slot answers one question a first-time buyer has about a tool they have never held. The full nine-image set, with both main image candidates, is on the Leather Hero boot stretcher portfolio page. If you sell boot, shoe or leather care tools and want a set planned the same way, the listing design service page explains what is included.",
+  "project": {
+    "brand": "Leather Hero",
+    "name": "Leather Hero Boot Stretcher listing",
+    "href": "/portfolio/leather-hero-boot-stretcher/",
+    "site": "https://www.leatherherorestorer.com/"
+  }
 }

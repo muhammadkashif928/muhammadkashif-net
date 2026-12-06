@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -85,6 +86,11 @@ export default function AmazonBeforeAfterImagesCompliance() {
           caption='Buyers judge a before-and-after by what else changes. If only the leather changes, it reads as proof.'
           items={[{ label: 'LOOKS STAGED', note: 'Different angle and light, a suspiciously brand-new after shoe, heavy glow added to the shine.' }, { label: 'LOOKS REAL', note: 'Same boot, same light, same angle. A clear, modest improvement in color, scuffs and shine.' }]}
         />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Before-and-after images from my Eagle Shoe Care and Leather Hero listings.'
+          items={[{ src: '/case-studies/eagle-shoe-care-shoe-cream/03-before-after-640.webp', alt: 'Two black leather boots side by side, the left scuffed and dull, the right polished, under a Before and After headline', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Before and after' }, { src: '/case-studies/leather-hero-purse/04-before-after-640.webp', alt: 'Brown leather bag split down the middle, worn and faded on the left and restored on the right', href: '/portfolio/leather-hero-purse-care-kit/', title: 'Leather Hero purse care kit: Before and after' }]}
+        />
 
         <h2>How I plan a before-and-after for leather care</h2>
         <p>
@@ -98,6 +104,11 @@ export default function AmazonBeforeAfterImagesCompliance() {
           label='SHOOTING A BELIEVABLE BEFORE-AND-AFTER'
           caption='The camera and light never move. The only variable is the product being applied, which is exactly what the buyer needs to see.'
           items={[{ label: 'REAL WORN ITEM', note: 'Genuine scuffs, dryness or fading' }, { label: 'LOCK THE SETUP', note: 'Tripod, fixed light, fixed angle' }, { label: 'APPLY AS DIRECTED', note: 'Follow the product instructions' }, { label: 'SHOOT THE AFTER', note: 'Same frame, same light', emphasis: true }]}
+        />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='The same approach on a leather sofa and a wooden table, both for Leather Hero.'
+          items={[{ src: '/case-studies/leather-hero-restoration-kit/03-sofa-before-after-640.webp', alt: 'Black leather sofa, cracked and faded on the left, restored to deep black on the right', href: '/portfolio/leather-hero-restoration-kit/', title: 'Leather Hero restoration kit: Sofa before and after' }, { src: '/case-studies/leather-hero-furniture-salve/05-wood-table-640.webp', alt: 'Wooden table top split between a scratched before side and a restored after side', href: '/portfolio/leather-hero-furniture-salve/', title: 'Leather Hero furniture salve: Table before and after' }]}
         />
 
         <h2>Where to place it in the image set</h2>

@@ -1,6 +1,6 @@
 {
   "slug": "saas-website-design-case-study-tiktok-shop-analytics",
-  "title": "Case Study: SaaS Website Design for a TikTok Shop Analytics Tool",
+  "title": "How I Built the Margilla Website for TikTok Shop Analytics",
   "category": "Case Study",
   "image": "/images/blog/saas-website-design-case-study-tiktok-shop-analytics.jpg",
   "imageAlt": "Margilla homepage hero: Know what you actually keep, beside a screenshot of the profit dashboard and an orange starting-price tag",
@@ -182,5 +182,11 @@
       "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House"
     }
   ],
-  "conclusion": "A SaaS website for a data product has one job above the rest: let the visitor see the product before asking for anything. On the Margilla site that means the real dashboard in tabs, every cost named, the price on the hero and a demo for anyone not ready to connect their shop. The same principles apply to most self-serve tools sold to small business owners. You can scroll the full homepage, desktop and phone, on the Margilla portfolio page, and if you are launching a SaaS product and need the website that sells it, I design and build these from scratch."
+  "conclusion": "A SaaS website for a data product has one job above the rest: let the visitor see the product before asking for anything. On the Margilla site that means the real dashboard in tabs, every cost named, the price on the hero and a demo for anyone not ready to connect their shop. The same principles apply to most self-serve tools sold to small business owners. You can scroll the full homepage, desktop and phone, on the Margilla portfolio page, and if you are launching a SaaS product and need the website that sells it, I design and build these from scratch.",
+  "project": {
+    "brand": "Margilla",
+    "name": "Margilla website",
+    "href": "/portfolio/margilla-website/",
+    "site": "https://margilla.com/"
+  }
 }

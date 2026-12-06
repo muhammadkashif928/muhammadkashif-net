@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -74,6 +75,11 @@ export default function AmazonKitchenProductDimensionImages() {
         <p>
           Look for duplication before booking another photograph. A second overhead beauty shot may add less information than a close-up showing how a divider is removed. If assembly needs explanation, a short sequence is often clearer than a dense paragraph beside the finished item. The sequence should show the real parts and their relationship, without implying that tools or accessories are included when they are not.
         </p>
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='These are from a footwear accessory listing, not a kitchen one, but the job is the same: one image answers the size question and another answers how much you get.'
+          items={[{ src: '/case-studies/disposable-foot-socks/07-one-size-640.webp', alt: 'Two feet in sheer low-cut socks under a One Size Designed to Fit Most headline', href: '/portfolio/disposable-foot-socks/', title: 'Disposable foot socks: Sizing' }, { src: '/case-studies/disposable-foot-socks/08-value-640.webp', alt: 'Large pile of sheer beige foot socks with a 144 count badge', href: '/portfolio/disposable-foot-socks/', title: 'Disposable foot socks: Count and value' }]}
+        />
 
         <h2>Approve the gallery against the physical sample</h2>
         <p>

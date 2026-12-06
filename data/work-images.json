@@ -1,0 +1,656 @@
+{
+ "/case-studies/designer-trends-inc-website/desktop-about-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/designer-trends-inc-website/desktop-brands-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/designer-trends-inc-website/desktop-home-full.webp": {
+  "w": 1440,
+  "h": 6940
+ },
+ "/case-studies/designer-trends-inc-website/desktop-home-hero-640.webp": {
+  "w": 640,
+  "h": 400,
+  "large": "/case-studies/designer-trends-inc-website/desktop-home-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/designer-trends-inc-website/mobile-home-top.webp": {
+  "w": 468,
+  "h": 1013
+ },
+ "/case-studies/disposable-foot-socks/01-main-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/01-main-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/01-main-dispense-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/01-main-dispense-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/01-main-worn-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/01-main-worn-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/02-stretch-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/02-stretch-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/03-hygiene-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/03-hygiene-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/04-breathable-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/04-breathable-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/05-versatile-uses-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/05-versatile-uses-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/06-disposable-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/06-disposable-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/07-one-size-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/07-one-size-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/08-value-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/08-value-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/knit-03-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/knit-03-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/knit-09-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/knit-09-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/disposable-foot-socks/knit-10-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/disposable-foot-socks/knit-10-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-leather-care-kit-carousel/01-cover-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-leather-care-kit-carousel/01-cover-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-leather-care-kit-carousel/02-step-brush-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-leather-care-kit-carousel/02-step-brush-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-leather-care-kit-carousel/03-step-lather-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-leather-care-kit-carousel/03-step-lather-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-leather-care-kit-carousel/04-step-wipe-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-leather-care-kit-carousel/04-step-wipe-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-leather-care-kit-carousel/05-step-mink-oil-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-leather-care-kit-carousel/05-step-mink-oil-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-leather-care-kit-carousel/06-result-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-leather-care-kit-carousel/06-result-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-saddle-soap-kit-carousel/01-cover-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-saddle-soap-kit-carousel/01-cover-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-saddle-soap-kit-carousel/02-step-brush-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-saddle-soap-kit-carousel/02-step-brush-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-saddle-soap-kit-carousel/03-step-scrub-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-saddle-soap-kit-carousel/03-step-scrub-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-saddle-soap-kit-carousel/04-step-wipe-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-saddle-soap-kit-carousel/04-step-wipe-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-saddle-soap-kit-carousel/05-result-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-saddle-soap-kit-carousel/05-result-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/01-main-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/01-main-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/01-main-alt-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/01-main-alt-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/03-before-after-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/03-before-after-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/05-benefits-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/05-benefits-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/07-versatile-use-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/07-versatile-use-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/08-buffing-cloth-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/08-buffing-cloth-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/09-lifestyle-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/eagle-shoe-care-shoe-cream/09-lifestyle-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-shoe-cream/aplus-desktop-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/eagle-shoe-care-website/desktop-home-hero-640.webp": {
+  "w": 640,
+  "h": 400,
+  "large": "/case-studies/eagle-shoe-care-website/desktop-home-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/eagle-shoe-care-website/desktop-home-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/eagle-shoe-care-website/desktop-wholesale-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/eagle-shoe-care-website/mobile-home-top.webp": {
+  "w": 468,
+  "h": 1012
+ },
+ "/case-studies/fiamme-brand-store/02-hero-1200.webp": {
+  "w": 1200,
+  "h": 593
+ },
+ "/case-studies/fiamme-brand-store/02-hero-640.webp": {
+  "w": 640,
+  "h": 316,
+  "large": "/case-studies/fiamme-brand-store/02-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/fiamme-brand-store/03-kit-1200.webp": {
+  "w": 1200,
+  "h": 470
+ },
+ "/case-studies/fiamme-brand-store/04-why-1200.webp": {
+  "w": 1200,
+  "h": 596
+ },
+ "/case-studies/fiamme-brand-store/05-steps-1200.webp": {
+  "w": 1200,
+  "h": 446
+ },
+ "/case-studies/fiamme-brand-store/06-uses-1200.webp": {
+  "w": 1200,
+  "h": 255
+ },
+ "/case-studies/fiamme-brand-store/07-compact-1200.webp": {
+  "w": 1200,
+  "h": 576
+ },
+ "/case-studies/leather-hero-boot-stretcher/01-main-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/01-main-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/01-main-alt-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/01-main-alt-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/02-calf-shaft-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/02-calf-shaft-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/03-dual-action-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/03-dual-action-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/04-easy-twist-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/04-easy-twist-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/05-before-after-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/05-before-after-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/06-comfort-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/06-comfort-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/07-all-boots-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/07-all-boots-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-boot-stretcher/08-heavy-duty-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-boot-stretcher/08-heavy-duty-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-care-kit-carousel/01-cover-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-care-kit-carousel/01-cover-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-care-kit-carousel/02-whats-inside-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-care-kit-carousel/02-whats-inside-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-care-kit-carousel/03-step-spray-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-care-kit-carousel/03-step-spray-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-care-kit-carousel/04-step-wipe-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-care-kit-carousel/04-step-wipe-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-care-kit-carousel/05-step-condition-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-care-kit-carousel/05-step-condition-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-care-kit-carousel/06-step-massage-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-care-kit-carousel/06-step-massage-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-care-kit-carousel/07-before-after-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-care-kit-carousel/07-before-after-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/01-main-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/01-main-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/02-formula-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/02-formula-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/02-restores-old-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/02-restores-old-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/03-kit-old-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/03-kit-old-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/03-penetration-640.webp": {
+  "w": 637,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/03-penetration-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/04-kit-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/04-kit-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/04-repair-old-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/04-repair-old-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/05-wood-table-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/05-wood-table-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/06-wood-rail-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/06-wood-rail-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/07-multisurface-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/07-multisurface-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/08-ingredients-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/08-ingredients-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/09-longlasting-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/09-longlasting-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-furniture-salve/10-howto-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-furniture-salve/10-howto-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/01-main-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/01-main-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/01-main-alt-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/01-main-alt-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/02-cleaner-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/02-cleaner-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/03-conditioner-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/03-conditioner-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/04-before-after-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/04-before-after-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/05-accessories-640.webp": {
+  "w": 639,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/05-accessories-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/06-natural-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/06-natural-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-purse/07-versatile-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-purse/07-versatile-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/01-main-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/01-main-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/01-main-alt-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/01-main-alt-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/02-bag-before-after-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/02-bag-before-after-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/03-sofa-before-after-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/03-sofa-before-after-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/04-everyday-wear-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/04-everyday-wear-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/05-clean-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/05-clean-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/06-restore-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/06-restore-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/07-condition-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/07-condition-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/08-furniture-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/08-furniture-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/09-tools-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/09-tools-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-restoration-kit/10-whats-included-640.webp": {
+  "w": 640,
+  "h": 640,
+  "large": "/case-studies/leather-hero-restoration-kit/10-whats-included-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/leather-hero-suede-protector-carousel/01-cover-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-suede-protector-carousel/01-cover-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/leather-hero-suede-protector-carousel/02-step-spray-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-suede-protector-carousel/02-step-spray-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/leather-hero-suede-protector-carousel/03-step-dry-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-suede-protector-carousel/03-step-dry-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/leather-hero-suede-protector-carousel/04-water-test-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-suede-protector-carousel/04-water-test-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/leather-hero-suede-protector-carousel/05-result-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/leather-hero-suede-protector-carousel/05-result-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/leather-hero-website/desktop-home-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/leather-hero-website/mobile-home-top.webp": {
+  "w": 468,
+  "h": 1012
+ },
+ "/case-studies/margilla-website/desktop-home-full.webp": {
+  "w": 1440,
+  "h": 7528
+ },
+ "/case-studies/margilla-website/desktop-home-hero-640.webp": {
+  "w": 640,
+  "h": 400,
+  "large": "/case-studies/margilla-website/desktop-home-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/margilla-website/desktop-home-hero-960.webp": {
+  "w": 960,
+  "h": 600,
+  "large": "/case-studies/margilla-website/desktop-home-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/margilla-website/mobile-home-top.webp": {
+  "w": 468,
+  "h": 1013
+ },
+ "/case-studies/pak-tele-net-website/desktop-home-full.webp": {
+  "w": 1440,
+  "h": 5748
+ },
+ "/case-studies/pak-tele-net-website/desktop-home-hero-640.webp": {
+  "w": 640,
+  "h": 400,
+  "large": "/case-studies/pak-tele-net-website/desktop-home-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/pak-tele-net-website/desktop-home-hero-960.webp": {
+  "w": 960,
+  "h": 600,
+  "large": "/case-studies/pak-tele-net-website/desktop-home-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/pak-tele-net-website/mobile-home-top.webp": {
+  "w": 468,
+  "h": 1013
+ },
+ "/case-studies/ventara-one-website/desktop-category-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/ventara-one-website/desktop-home-full.webp": {
+  "w": 1440,
+  "h": 6078
+ },
+ "/case-studies/ventara-one-website/desktop-home-hero-640.webp": {
+  "w": 640,
+  "h": 400,
+  "large": "/case-studies/ventara-one-website/desktop-home-hero-1280.webp",
+  "lw": 1280
+ },
+ "/case-studies/ventara-one-website/desktop-product-top.webp": {
+  "w": 1200,
+  "h": 750
+ },
+ "/case-studies/ventara-one-website/mobile-home-top.webp": {
+  "w": 468,
+  "h": 1013
+ }
+}

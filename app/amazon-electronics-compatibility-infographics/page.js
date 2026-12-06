@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -58,6 +59,11 @@ export default function AmazonElectronicsCompatibilityInfographics() {
           caption='Separate physical fit, function and setup requirements'
           items={[{ label: 'Physical fit', note: 'Show the connector and port.' }, { label: 'Function', note: 'Explain the supported task.' }, { label: 'Conditions', note: 'State what else the setup needs.' }]}
         />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='From a boot stretcher listing. One image shows what it fits and one shows how it works, the same split an electronics listing needs.'
+          items={[{ src: '/case-studies/leather-hero-boot-stretcher/07-all-boots-640.webp', alt: 'Cowboy, western, work and hiking boots lined up under a Made for All Tall Shaft Boots headline', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero boot stretcher: Boot styles' }, { src: '/case-studies/leather-hero-boot-stretcher/03-dual-action-640.webp', alt: 'Boot stretcher with two magnified callouts explaining the upper and lower stretching modes', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero boot stretcher: Dual action' }]}
+        />
 
         <h2>Make connection diagrams physically believable</h2>
         <p>
@@ -74,6 +80,11 @@ export default function AmazonElectronicsCompatibilityInfographics() {
         <p>
           A flat-lay of the box contents is often easier to understand than a busy scene containing everything at once. Identify each included component by the name used in the listing and manual. Keep the shown quantities and connector types consistent with the exact SKU. If a bundle changes, update the image set as well as the text rather than relying on a small note elsewhere on the page.
         </p>
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Two contents images from my Leather Hero listings: every included piece is shown and named.'
+          items={[{ src: '/case-studies/leather-hero-restoration-kit/10-whats-included-640.webp', alt: 'Color restorer, foam cleaner, mink oil, cloth, gloves, brush and sponges, each labeled with its size or count', href: '/portfolio/leather-hero-restoration-kit/', title: 'Leather Hero restoration kit: What’s included' }, { src: '/case-studies/leather-hero-furniture-salve/04-kit-640.webp', alt: 'Open salve tin, applicator brush and buffing pad under a Complete 3-Piece Kit headline', href: '/portfolio/leather-hero-furniture-salve/', title: 'Leather Hero furniture salve: Three-piece kit' }]}
+        />
 
         <h2>Review compatibility as information, not decoration</h2>
         <p>

@@ -1,5 +1,6 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -90,6 +91,15 @@ export default function LeatherProductMainImageMistakes() {
         <p>
           The question worth asking about your main image is not whether it is good. It is whether it is distinguishable from the three listings that will appear beside it.
         </p>
+
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Main images I designed for Eagle Shoe Care and Leather Hero.'
+          items={[
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/01-main-640.webp', alt: 'Open jar of black Eagle shoe cream with its gold lid, an applicator brush and a folded buffing cloth on white', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Main image' },
+            { src: '/case-studies/leather-hero-purse/01-main-640.webp', alt: 'Leather Hero purse cleaner and conditioner bottles with a pad and cloth in front of a tan leather handbag on white', href: '/portfolio/leather-hero-purse-care-kit/', title: 'Leather Hero purse care kit: Main image' },
+          ]}
+        />
 
         <h2>What to Fix First</h2>
         <p>

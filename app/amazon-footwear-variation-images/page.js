@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -103,6 +104,15 @@ export default function AmazonFootwearVariationImages() {
           label='WHERE FIT BELONGS IN THE SET'
           caption='Fit drives footwear returns, and a size chart is only read by someone already convinced. Answer it visually while the shopper is still deciding.'
           items={[{ label: 'MAIN IMAGE', note: 'Wins the click in search' }, { label: 'ON FOOT', note: 'Sets the fit expectation honestly' }, { label: 'DETAIL', note: 'Material, stitching, finish' }, { label: 'SCALE', note: 'Shaft height, toe box, profile' }]}
+        />
+
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Two fit images from footwear listings I designed: who it fits, and which styles it suits.'
+          items={[
+            { src: '/case-studies/disposable-foot-socks/07-one-size-640.webp', alt: 'Two feet in sheer low-cut socks under a One Size Designed to Fit Most headline', href: '/portfolio/disposable-foot-socks/', title: 'Disposable foot socks: Sizing' },
+            { src: '/case-studies/leather-hero-boot-stretcher/07-all-boots-640.webp', alt: 'Cowboy, western, work and hiking boots lined up under a Made for All Tall Shaft Boots headline', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero boot stretcher: Boot styles' },
+          ]}
         />
 
         <h2>What Amazon&rsquo;s own shoe guidance actually asks for</h2>

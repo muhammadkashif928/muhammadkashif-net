@@ -1,13 +1,18 @@
 {
   "slug": "purse-cleaner-conditioner-amazon-listing-case-study",
-  "title": "Case Study: Amazon Listing Images for a Purse Cleaner and Conditioner",
+  "title": "How I Created the Full Infographic Set for Leather Hero Purse Care Kit",
   "category": "Case Study",
   "service": "full-listing-design",
   "image": "/images/blog/purse-cleaner-conditioner-amazon-listing-case-study.jpg",
   "imageAlt": "A brown leather crossbody bag split down the middle: cracked and faded on the left, deep and supple on the right",
   "imageCaption": "From the Leather Hero purse care kit listing, shown with the client's permission.",
   "excerpt": "How I designed an eight-image Amazon listing for Leather Hero's purse cleaner and conditioner kit, from the main image decision to the before and after.",
-  "tags": ["Amazon Listing Design", "Leather Care", "Handbag Care", "Case Study"],
+  "tags": [
+    "Amazon Listing Design",
+    "Leather Care",
+    "Handbag Care",
+    "Case Study"
+  ],
   "faqs": [
     {
       "q": "Can a purse cleaner main image show a handbag?",
@@ -34,10 +39,22 @@
         "The furniture salve set was built around proving that a restoration product actually restores. The purse kit applied the same proof-first approach to a narrower buyer: someone with a leather handbag they care about and a worry about putting the wrong product on it. Same brand, one consistent visual language across both listings, and a wider range of leather."
       ],
       "bullets": [
-        { "lead": "Client", "text": "Leather Hero" },
-        { "lead": "Product", "text": "Purse Cleaner and Conditioner Kit, four fluid ounces each, with a microfiber cloth and pad" },
-        { "lead": "Marketplace", "text": "Amazon US" },
-        { "lead": "Scope", "text": "an eight-image listing set, including two main image candidates" }
+        {
+          "lead": "Client",
+          "text": "Leather Hero"
+        },
+        {
+          "lead": "Product",
+          "text": "Purse Cleaner and Conditioner Kit, four fluid ounces each, with a microfiber cloth and pad"
+        },
+        {
+          "lead": "Marketplace",
+          "text": "Amazon US"
+        },
+        {
+          "lead": "Scope",
+          "text": "an eight-image listing set, including two main image candidates"
+        }
       ]
     },
     {
@@ -53,16 +70,33 @@
         "label": "TWO MAIN IMAGE CANDIDATES",
         "caption": "Both are on pure white. One names the use at a glance; the other shows the contents at their largest.",
         "items": [
-          { "label": "WITH A HANDBAG", "note": "Says purse care before a word is read; the kit still reads.", "emphasis": true },
-          { "label": "PRODUCT ONLY", "note": "Largest view of what ships; kept as slot two and the test challenger." }
+          {
+            "label": "WITH A HANDBAG",
+            "note": "Says purse care before a word is read; the kit still reads.",
+            "emphasis": true
+          },
+          {
+            "label": "PRODUCT ONLY",
+            "note": "Largest view of what ships; kept as slot two and the test challenger."
+          }
         ]
       },
       "work": {
         "label": "FROM THE LEATHER HERO LISTING",
         "caption": "The chosen main image with a handbag, and the product-only alternate.",
         "items": [
-          { "src": "/case-studies/leather-hero-purse/01-main-640.webp", "alt": "Leather Hero purse cleaner and conditioner bottles, microfiber pad and cloth in front of a tan leather handbag on white", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Main image" },
-          { "src": "/case-studies/leather-hero-purse/01-main-alt-640.webp", "alt": "Leather Hero purse conditioner and cleaner bottles beside a microfiber pad and rolled cloth on a white background", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Alternate main" }
+          {
+            "src": "/case-studies/leather-hero-purse/01-main-640.webp",
+            "alt": "Leather Hero purse cleaner and conditioner bottles, microfiber pad and cloth in front of a tan leather handbag on white",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Main image"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/01-main-alt-640.webp",
+            "alt": "Leather Hero purse conditioner and cleaner bottles beside a microfiber pad and rolled cloth on a white background",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Alternate main"
+          }
         ]
       }
     },
@@ -76,9 +110,24 @@
         "label": "FROM THE LEATHER HERO LISTING",
         "caption": "The two formulas at work, followed by the before and after that proves the result.",
         "items": [
-          { "src": "/case-studies/leather-hero-purse/02-cleaner-640.webp", "alt": "Deep cleaning formula: the purse cleaner sprayed onto a brown leather handbag with foam lifting grime", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Deep cleaning" },
-          { "src": "/case-studies/leather-hero-purse/03-conditioner-640.webp", "alt": "Deep conditioning: the purse conditioner worked into a brown leather bag with a microfiber pad", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Deep conditioning" },
-          { "src": "/case-studies/leather-hero-purse/04-before-after-640.webp", "alt": "An aged leather crossbody bag split down the middle, cracked and faded on the left, deep and supple on the right", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Before and after" }
+          {
+            "src": "/case-studies/leather-hero-purse/02-cleaner-640.webp",
+            "alt": "Deep cleaning formula: the purse cleaner sprayed onto a brown leather handbag with foam lifting grime",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Deep cleaning"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/03-conditioner-640.webp",
+            "alt": "Deep conditioning: the purse conditioner worked into a brown leather bag with a microfiber pad",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Deep conditioning"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/04-before-after-640.webp",
+            "alt": "An aged leather crossbody bag split down the middle, cracked and faded on the left, deep and supple on the right",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Before and after"
+          }
         ]
       }
     },
@@ -101,21 +150,55 @@
         "label": "ONE JOB PER SLOT",
         "caption": "The secondary images in buyer reading order, each answering one question a handbag owner asks.",
         "items": [
-          { "label": "DEEP CLEANING", "note": "Will it lift grime?" },
-          { "label": "DEEP CONDITIONING", "note": "Will it dry the leather out?" },
-          { "label": "BEFORE / AFTER", "note": "Does it actually restore?", "emphasis": true },
-          { "label": "ACCESSORIES", "note": "Do I need to buy applicators?" },
-          { "label": "NATURAL FORMULA", "note": "Is it safe on an expensive bag?" },
-          { "label": "VERSATILE USES", "note": "Will it work on my other bags?" }
+          {
+            "label": "DEEP CLEANING",
+            "note": "Will it lift grime?"
+          },
+          {
+            "label": "DEEP CONDITIONING",
+            "note": "Will it dry the leather out?"
+          },
+          {
+            "label": "BEFORE / AFTER",
+            "note": "Does it actually restore?",
+            "emphasis": true
+          },
+          {
+            "label": "ACCESSORIES",
+            "note": "Do I need to buy applicators?"
+          },
+          {
+            "label": "NATURAL FORMULA",
+            "note": "Is it safe on an expensive bag?"
+          },
+          {
+            "label": "VERSATILE USES",
+            "note": "Will it work on my other bags?"
+          }
         ]
       },
       "work": {
         "label": "FROM THE LEATHER HERO LISTING",
         "caption": "The included accessories, the formula and the range of bags that close the set.",
         "items": [
-          { "src": "/case-studies/leather-hero-purse/05-accessories-640.webp", "alt": "Premium microfiber accessories: a grey waffle-weave cloth and a round buffing pad included in the purse kit", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Accessories" },
-          { "src": "/case-studies/leather-hero-purse/06-natural-640.webp", "alt": "Natural formula: the purse cleaner and conditioner bottles framed by coconut, palm leaves and beeswax", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Natural formula" },
-          { "src": "/case-studies/leather-hero-purse/07-versatile-640.webp", "alt": "Versatility meets luxury care: a spread of leather bags including totes, crossbodies, a red clutch and a patterned satchel", "href": "/portfolio/leather-hero-purse-care-kit/", "title": "Leather Hero — Versatile uses" }
+          {
+            "src": "/case-studies/leather-hero-purse/05-accessories-640.webp",
+            "alt": "Premium microfiber accessories: a grey waffle-weave cloth and a round buffing pad included in the purse kit",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Accessories"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/06-natural-640.webp",
+            "alt": "Natural formula: the purse cleaner and conditioner bottles framed by coconut, palm leaves and beeswax",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Natural formula"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/07-versatile-640.webp",
+            "alt": "Versatility meets luxury care: a spread of leather bags including totes, crossbodies, a red clutch and a patterned satchel",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero — Versatile uses"
+          }
         ]
       }
     },
@@ -125,18 +208,48 @@
         "A purse care kit is sold to someone protecting an item they value. The set has to show the use, prove the result and settle safety worries."
       ],
       "bullets": [
-        { "lead": "Name the use in the main image", "text": "a bag behind the kit says purse care before any text is read" },
-        { "lead": "One image per formula", "text": "cleaner and conditioner each answer a different objection" },
-        { "lead": "Keep the before and after to one item", "text": "a split frame with unchanged hardware is easy to trust" },
-        { "lead": "Show what is included", "text": "cloths and pads in the box deserve their own slot" },
-        { "lead": "Close on range", "text": "many bags means many reasons to buy one kit" }
+        {
+          "lead": "Name the use in the main image",
+          "text": "a bag behind the kit says purse care before any text is read"
+        },
+        {
+          "lead": "One image per formula",
+          "text": "cleaner and conditioner each answer a different objection"
+        },
+        {
+          "lead": "Keep the before and after to one item",
+          "text": "a split frame with unchanged hardware is easy to trust"
+        },
+        {
+          "lead": "Show what is included",
+          "text": "cloths and pads in the box deserve their own slot"
+        },
+        {
+          "lead": "Close on range",
+          "text": "many bags means many reasons to buy one kit"
+        }
       ]
     }
   ],
   "related": [
-    { "slug": "leather-product-main-image-mistakes", "title": "Why Leather Product Main Images Fail on Amazon" },
-    { "slug": "eagle-shoe-care-shoe-cream-listing-case-study", "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream" },
-    { "slug": "how-to-hire-amazon-listing-designer", "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House" }
+    {
+      "slug": "leather-product-main-image-mistakes",
+      "title": "Why Leather Product Main Images Fail on Amazon"
+    },
+    {
+      "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
+      "title": "How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream"
+    },
+    {
+      "slug": "how-to-hire-amazon-listing-designer",
+      "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House"
+    }
   ],
-  "conclusion": "The Leather Hero purse care set rests on two decisions: a main image that says purse care at a glance, and a single split-frame before and after that lets the buyer check the result for themselves. The rest of the set answers one objection per image, from grime and dryness to applicators, ingredients and range. The full eight-image set, with both main image candidates, is on the Leather Hero purse care kit portfolio page. If you sell handbag or leather care products and want a set planned the same way, the listing design service page explains what is included."
+  "conclusion": "The Leather Hero purse care set rests on two decisions: a main image that says purse care at a glance, and a single split-frame before and after that lets the buyer check the result for themselves. The rest of the set answers one objection per image, from grime and dryness to applicators, ingredients and range. The full eight-image set, with both main image candidates, is on the Leather Hero purse care kit portfolio page. If you sell handbag or leather care products and want a set planned the same way, the listing design service page explains what is included.",
+  "project": {
+    "brand": "Leather Hero",
+    "name": "Leather Hero Purse Care Kit listing",
+    "href": "/portfolio/leather-hero-purse-care-kit/",
+    "site": "https://www.leatherherorestorer.com/"
+  }
 }

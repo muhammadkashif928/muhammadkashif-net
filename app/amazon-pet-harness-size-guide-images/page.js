@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -57,6 +58,11 @@ export default function AmazonPetHarnessSizeGuideImages() {
           label='DESIGN DECISION'
           caption='Connect measuring, choosing and checking'
           items={[{ label: 'Measure', note: 'Illustrate the brand’s measurement method.' }, { label: 'Choose', note: 'Match the measurement to the actual size chart.' }, { label: 'Check', note: 'Show adjustment points and fit references.' }]}
+        />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='From my footwear listings, where fit also decides the purchase. Each image shows where the product stretches or adjusts.'
+          items={[{ src: '/case-studies/disposable-foot-socks/02-stretch-640.webp', alt: 'Two hands stretching the cuff of a sheer mesh foot sock wide against a dark background', href: '/portfolio/disposable-foot-socks/', title: 'Disposable foot socks: Stretch' }, { src: '/case-studies/leather-hero-boot-stretcher/02-calf-shaft-640.webp', alt: 'Boot stretcher inside a brown cowboy boot with arrows showing the shaft being widened', href: '/portfolio/leather-hero-boot-stretcher/', title: 'Leather Hero boot stretcher: Calf and shaft' }]}
         />
 
         <h2>Photograph the product without hiding how it works</h2>

@@ -44,6 +44,24 @@
             "note": "Use approved product facts in the copy."
           }
         ]
+      },
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "From my leather care listings. An open tin and product on the pad show the formula itself, the same job a skincare texture shot has to do.",
+        "items": [
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/02-formula-640.webp",
+            "alt": "Open salve tin surrounded by benefit icons under a 3-in-1 Formula headline",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero furniture salve: 3-in-1 formula"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/03-conditioner-640.webp",
+            "alt": "Hand working white conditioner into a tan leather purse with a round pad, beside the bottle",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero purse care kit: Conditioner"
+          }
+        ]
       }
     },
     {
@@ -71,7 +89,7 @@
   "faqs": [
     {
       "q": "Can AI generate the texture image for my actual skincare product?",
-      "a": "Use the real formula when the image is intended to show its physical texture. An AI illustration can explore a visual direction, but it should not substitute for evidence of the product\u2019s appearance."
+      "a": "Use the real formula when the image is intended to show its physical texture. An AI illustration can explore a visual direction, but it should not substitute for evidence of the product’s appearance."
     },
     {
       "q": "Should every ingredient become an infographic callout?",

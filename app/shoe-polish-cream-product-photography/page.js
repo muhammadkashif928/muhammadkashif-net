@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { createMetadata } from '@/lib/seo'
 
@@ -50,6 +51,11 @@ export default function ShoePolishCreamProductPhotography() {
           caption='The open tin answers the question a buyer cannot ask out loud in search results: what kind of product is this, and what color is it really?'
           items={[{ label: 'CLOSED LID', note: 'Looks like every competitor. Texture and color are hidden; the buyer has to read the title.' }, { label: 'OPEN, LID BESIDE', note: 'Texture and color visible at thumbnail size, label still readable, clearly a different product.' }]}
         />
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='An open jar and an open tin from my Eagle Shoe Care and Leather Hero listings. The buyer sees the product, not only the lid.'
+          items={[{ src: '/case-studies/eagle-shoe-care-shoe-cream/01-main-640.webp', alt: 'Open jar of black Eagle shoe cream with its gold lid, an applicator brush and a folded buffing cloth on white', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Main image' }, { src: '/case-studies/leather-hero-furniture-salve/04-kit-640.webp', alt: 'Open salve tin, applicator brush and buffing pad under a Complete 3-Piece Kit headline', href: '/portfolio/leather-hero-furniture-salve/', title: 'Leather Hero furniture salve: Three-piece kit' }]}
+        />
 
         <h2>Control reflections on metal tins</h2>
         <p>
@@ -94,6 +100,11 @@ export default function ShoePolishCreamProductPhotography() {
         <p>
           The product should fill most of the frame. If the tin comes with a brush or cloth, include them, but arrange them so the tin stays the hero. A wide arrangement with lots of white space looks elegant on a monitor and empty in search results.
         </p>
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Two main images with the label turned to the camera so the product name reads at thumbnail size.'
+          items={[{ src: '/case-studies/eagle-shoe-care-shoe-cream/01-main-alt-640.webp', alt: 'Eagle shoe cream jar with the gold lid facing the camera, plus the applicator brush and buffing cloth on white', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Alternate main' }, { src: '/case-studies/leather-hero-furniture-salve/01-main-640.webp', alt: 'Leather Hero Furniture Salve tin with a wooden applicator brush and mesh buffing pad on white', href: '/portfolio/leather-hero-furniture-salve/', title: 'Leather Hero furniture salve: Main image' }]}
+        />
 
         <h2>Retouching: clean, not fake</h2>
         <p>
@@ -113,6 +124,11 @@ export default function ShoePolishCreamProductPhotography() {
         <p>
           Many brands come to me with phone photos or old supplier images. Often they can be rescued with careful retouching, and for lifestyle scenes AI-built or 3D environments can place the real product into a convincing setting without a full shoot. For the main image, though, the result must match the real product exactly, so I always work from a real photograph or an accurate render of it.
         </p>
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Lifestyle and cloth images from the Eagle shoe cream set.'
+          items={[{ src: '/case-studies/eagle-shoe-care-shoe-cream/09-lifestyle-640.webp', alt: 'Hands buffing a black dress shoe on a wooden shoe box with the open cream jar behind it', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Lifestyle' }, { src: '/case-studies/eagle-shoe-care-shoe-cream/08-buffing-cloth-640.webp', alt: 'Hands pulling a white cloth across a black dress shoe, with icons for super soft, lint free and reusable', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Buffing cloth' }]}
+        />
 
 
         <h2>Related Reading</h2>

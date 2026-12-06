@@ -76,7 +76,37 @@
           "lead": "Lower overhead",
           "text": "you pay for the work, not for account layers"
         }
-      ]
+      ],
+      "work": {
+        "label": "FROM MY WORK",
+        "caption": "Images from four listings I designed in shoe care, footwear and leather care.",
+        "items": [
+          {
+            "src": "/case-studies/eagle-shoe-care-shoe-cream/05-benefits-640.webp",
+            "alt": "Infographic listing color restoration, high gloss, scuff coverage and long-lasting care beside a boot being polished",
+            "href": "/portfolio/eagle-shoe-care-shoe-cream/",
+            "title": "Eagle Shoe Care shoe cream: Benefits"
+          },
+          {
+            "src": "/case-studies/leather-hero-boot-stretcher/03-dual-action-640.webp",
+            "alt": "Boot stretcher with two magnified callouts explaining the upper and lower stretching modes",
+            "href": "/portfolio/leather-hero-boot-stretcher/",
+            "title": "Leather Hero boot stretcher: Dual action"
+          },
+          {
+            "src": "/case-studies/leather-hero-purse/07-versatile-640.webp",
+            "alt": "Group of leather purses and handbags in black, tan and red under a Versatility Meets Luxury Care headline",
+            "href": "/portfolio/leather-hero-purse-care-kit/",
+            "title": "Leather Hero purse care kit: Versatility"
+          },
+          {
+            "src": "/case-studies/leather-hero-furniture-salve/07-multisurface-640.webp",
+            "alt": "Leather sofa, dining table, leather handbag and wood cabinets around the salve tin",
+            "href": "/portfolio/leather-hero-furniture-salve/",
+            "title": "Leather Hero furniture salve: Multi-surface use"
+          }
+        ]
+      }
     },
     {
       "h2": "Where an agency genuinely wins",

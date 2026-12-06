@@ -1,13 +1,18 @@
 {
   "slug": "fiamme-amazon-brand-store-suede-kit-case-study",
-  "title": "Case Study: An Amazon Brand Store for a Suede and Nubuck Kit",
+  "title": "How I Created the Amazon Brand Store for Fiamme Suede and Nubuck Kit",
   "category": "Case Study",
   "service": "amazon-brand-store",
   "image": "/images/blog/fiamme-amazon-brand-store-suede-kit-case-study.jpg",
   "imageAlt": "The carded Fiamme Suede & Nubuck Kit, with a nylon brush, brass brush and suede eraser, on a wooden floor beside tan suede sneakers",
   "imageCaption": "From the Fiamme Amazon Brand Store, shown with the client's permission.",
   "excerpt": "How I planned and designed a seven-module Amazon Brand Store for Fiamme's three-piece suede and nubuck kit, module by module, and why the order matters.",
-  "tags": ["Amazon Brand Store", "Suede Care", "Leather Care", "Case Study"],
+  "tags": [
+    "Amazon Brand Store",
+    "Suede Care",
+    "Leather Care",
+    "Case Study"
+  ],
   "faqs": [
     {
       "q": "Does a brand with only one product need an Amazon Brand Store?",
@@ -35,10 +40,22 @@
         "A brand store has a different job from a listing. The listing answers one buyer's questions about one product. The store is where a shopper decides whether the brand itself is worth trusting, usually after tapping the brand name on a listing they were already half sold on. That visitor is warm, but they are checking. The page has to confirm the brand is real and the product is worth its place in the cart."
       ],
       "bullets": [
-        { "lead": "Client", "text": "Fiamme, Luxury Leather Care" },
-        { "lead": "Product", "text": "Suede & Nubuck Kit, a three-piece set with a nylon brush, brass brush and suede eraser" },
-        { "lead": "Marketplace", "text": "Amazon US" },
-        { "lead": "Scope", "text": "an Amazon Brand Store page of seven modules, planned and designed for phone and desktop" }
+        {
+          "lead": "Client",
+          "text": "Fiamme, Luxury Leather Care"
+        },
+        {
+          "lead": "Product",
+          "text": "Suede & Nubuck Kit, a three-piece set with a nylon brush, brass brush and suede eraser"
+        },
+        {
+          "lead": "Marketplace",
+          "text": "Amazon US"
+        },
+        {
+          "lead": "Scope",
+          "text": "an Amazon Brand Store page of seven modules, planned and designed for phone and desktop"
+        }
       ]
     },
     {
@@ -52,11 +69,27 @@
         "label": "THE STORY THE PAGE TELLS",
         "caption": "Brand first, product second, then contents, proof, routine and range, with the pack back on screen at the end.",
         "items": [
-          { "label": "BRAND", "note": "Set the price tier before any product" },
-          { "label": "PRODUCT", "note": "The kit and its promise in one frame", "emphasis": true },
-          { "label": "CONTENTS", "note": "Which tool does what" },
-          { "label": "ROUTINE", "note": "Three steps anyone can follow" },
-          { "label": "RANGE", "note": "Everything suede the buyer owns" }
+          {
+            "label": "BRAND",
+            "note": "Set the price tier before any product"
+          },
+          {
+            "label": "PRODUCT",
+            "note": "The kit and its promise in one frame",
+            "emphasis": true
+          },
+          {
+            "label": "CONTENTS",
+            "note": "Which tool does what"
+          },
+          {
+            "label": "ROUTINE",
+            "note": "Three steps anyone can follow"
+          },
+          {
+            "label": "RANGE",
+            "note": "Everything suede the buyer owns"
+          }
         ]
       }
     },
@@ -70,9 +103,24 @@
         "label": "FROM THE FIAMME STORE",
         "caption": "The hero, the kit contents and the three-step routine, as they appear on the live store page.",
         "items": [
-          { "src": "/case-studies/fiamme-brand-store/02-hero-640.webp", "alt": "Fiamme Suede & Nubuck Kit hero module with the carded three-piece kit on dark wood beside four gold benefit icons and a Shop Now button", "href": "/portfolio/fiamme-brand-store/", "title": "Fiamme — Store hero" },
-          { "src": "/case-studies/fiamme-brand-store/03-kit-1200.webp", "alt": "The complete three-piece kit module showing the nylon brush, brass brush and suede eraser, each with a one-line job", "href": "/portfolio/fiamme-brand-store/", "title": "Fiamme — What's in the kit" },
-          { "src": "/case-studies/fiamme-brand-store/05-steps-1200.webp", "alt": "Three simple steps module with close-ups of erasing marks, lifting dirt with the brass brush and refining suede with the nylon brush", "href": "/portfolio/fiamme-brand-store/", "title": "Fiamme — Three steps" }
+          {
+            "src": "/case-studies/fiamme-brand-store/02-hero-640.webp",
+            "alt": "Fiamme Suede & Nubuck Kit hero module with the carded three-piece kit on dark wood beside four gold benefit icons and a Shop Now button",
+            "href": "/portfolio/fiamme-brand-store/",
+            "title": "Fiamme — Store hero"
+          },
+          {
+            "src": "/case-studies/fiamme-brand-store/03-kit-1200.webp",
+            "alt": "The complete three-piece kit module showing the nylon brush, brass brush and suede eraser, each with a one-line job",
+            "href": "/portfolio/fiamme-brand-store/",
+            "title": "Fiamme — What's in the kit"
+          },
+          {
+            "src": "/case-studies/fiamme-brand-store/05-steps-1200.webp",
+            "alt": "Three simple steps module with close-ups of erasing marks, lifting dirt with the brass brush and refining suede with the nylon brush",
+            "href": "/portfolio/fiamme-brand-store/",
+            "title": "Fiamme — Three steps"
+          }
         ]
       }
     },
@@ -94,8 +142,18 @@
         "label": "FROM THE FIAMME STORE",
         "caption": "The lifestyle reasons module and the closing product shot that brings the pack back on screen.",
         "items": [
-          { "src": "/case-studies/fiamme-brand-store/04-why-1200.webp", "alt": "Why choose Fiamme module with the kit tucked in a canvas weekend bag beside four reasons: premium materials, safe and effective, versatile use, built to last", "href": "/portfolio/fiamme-brand-store/", "title": "Fiamme — Why Fiamme" },
-          { "src": "/case-studies/fiamme-brand-store/07-compact-1200.webp", "alt": "Compact and portable module showing the carded Fiamme kit on a wooden floor beside a pair of tan suede sneakers", "href": "/portfolio/fiamme-brand-store/", "title": "Fiamme — Compact and portable" }
+          {
+            "src": "/case-studies/fiamme-brand-store/04-why-1200.webp",
+            "alt": "Why choose Fiamme module with the kit tucked in a canvas weekend bag beside four reasons: premium materials, safe and effective, versatile use, built to last",
+            "href": "/portfolio/fiamme-brand-store/",
+            "title": "Fiamme — Why Fiamme"
+          },
+          {
+            "src": "/case-studies/fiamme-brand-store/07-compact-1200.webp",
+            "alt": "Compact and portable module showing the carded Fiamme kit on a wooden floor beside a pair of tan suede sneakers",
+            "href": "/portfolio/fiamme-brand-store/",
+            "title": "Fiamme — Compact and portable"
+          }
         ]
       }
     },
@@ -110,8 +168,15 @@
         "label": "LISTING VS BRAND STORE",
         "caption": "The listing and the store use the same product, but they answer different questions for the shopper.",
         "items": [
-          { "label": "LISTING", "note": "Answers one product's questions: what it is, how it works, what is in the box." },
-          { "label": "BRAND STORE", "note": "Answers whether the brand is worth trusting, and shows the whole routine and range.", "emphasis": true }
+          {
+            "label": "LISTING",
+            "note": "Answers one product's questions: what it is, how it works, what is in the box."
+          },
+          {
+            "label": "BRAND STORE",
+            "note": "Answers whether the brand is worth trusting, and shows the whole routine and range.",
+            "emphasis": true
+          }
         ]
       }
     },
@@ -121,18 +186,47 @@
         "You do not need a large catalog to justify a planned store page. You need a clear order of questions and one module for each."
       ],
       "bullets": [
-        { "lead": "Set the tier first", "text": "the banner decides whether a small product reads as premium or cheap" },
-        { "lead": "Name every tool", "text": "a kit sells better when each piece has a visible job" },
-        { "lead": "Show the routine", "text": "suede buyers worry about damage, and steps answer that worry" },
-        { "lead": "Widen the use case", "text": "icons for every suede item turn one purchase into many uses" },
-        { "lead": "End on the product", "text": "the last module should put the pack back in front of the shopper" }
+        {
+          "lead": "Set the tier first",
+          "text": "the banner decides whether a small product reads as premium or cheap"
+        },
+        {
+          "lead": "Name every tool",
+          "text": "a kit sells better when each piece has a visible job"
+        },
+        {
+          "lead": "Show the routine",
+          "text": "suede buyers worry about damage, and steps answer that worry"
+        },
+        {
+          "lead": "Widen the use case",
+          "text": "icons for every suede item turn one purchase into many uses"
+        },
+        {
+          "lead": "End on the product",
+          "text": "the last module should put the pack back in front of the shopper"
+        }
       ]
     }
   ],
   "related": [
-    { "slug": "amazon-storefront-design-guide", "title": "Amazon Storefront Design: How to Build a Brand Store That Converts" },
-    { "slug": "amazon-multi-category-store-navigation", "title": "Amazon Brand Store Navigation for Multiple Product Categories" },
-    { "slug": "amazon-listing-design-shoe-care-brands", "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide" }
+    {
+      "slug": "amazon-storefront-design-guide",
+      "title": "Amazon Storefront Design: How to Build a Brand Store That Converts"
+    },
+    {
+      "slug": "amazon-multi-category-store-navigation",
+      "title": "Amazon Brand Store Navigation for Multiple Product Categories"
+    },
+    {
+      "slug": "amazon-listing-design-shoe-care-brands",
+      "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
+    }
   ],
-  "conclusion": "The Fiamme store works as a single argument told in seven steps: who the brand is, what the product is, what is in the box, why it is trustworthy, how to use it, what else it is for, and the pack one more time. Each module does one job and reads on a phone. If you sell suede, nubuck or leather care and want a Brand Store planned the same way, the full page is on the Fiamme portfolio page, and the Brand Store service page lists what a store costs."
+  "conclusion": "The Fiamme store works as a single argument told in seven steps: who the brand is, what the product is, what is in the box, why it is trustworthy, how to use it, what else it is for, and the pack one more time. Each module does one job and reads on a phone. If you sell suede, nubuck or leather care and want a Brand Store planned the same way, the full page is on the Fiamme portfolio page, and the Brand Store service page lists what a store costs.",
+  "project": {
+    "brand": "Fiamme",
+    "name": "Fiamme Amazon Brand Store",
+    "href": "/portfolio/fiamme-brand-store/"
+  }
 }

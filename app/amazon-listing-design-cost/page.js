@@ -1,6 +1,7 @@
 import BlogLayout from '@/components/BlogLayout'
 import BlogStructuredData from '@/components/BlogStructuredData'
 import PostFigure from '@/components/PostFigure'
+import WorkThumbs from '@/components/WorkThumbs'
 import { getBlogPost } from '@/data/blog'
 import { services, getService, priceLabel, regularLabel } from '@/data/services'
 import { createMetadata } from '@/lib/seo'
@@ -148,6 +149,17 @@ export default function AmazonListingDesignCost() {
         <p>
           Most of my clients sell shoe care, leather care and footwear on Amazon US. If you want to see what a full listing looks like at these prices, the <a href="/eagle-shoe-care-shoe-cream-listing-case-study/">Eagle shoe cream case study</a> walks through a complete set, and my <a href="/amazon-listing-design-shoe-care-brands/">shoe care listing guide</a> explains the approach behind it. Everything else is in the <a href="/my-portfolio/">portfolio</a>.
         </p>
+
+        <WorkThumbs
+          label='FROM MY WORK'
+          caption='Four images from the Eagle Shoe Care shoe cream listing.'
+          items={[
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/01-main-640.webp', alt: 'Open jar of black Eagle shoe cream with its gold lid, an applicator brush and a folded buffing cloth on white', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Main image' },
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/02-whats-in-the-box-640.webp', alt: 'Infographic naming the black shoe cream, precision applicator and buffing cloth with arrows on dark wood', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: What’s in the box' },
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/05-benefits-640.webp', alt: 'Infographic listing color restoration, high gloss, scuff coverage and long-lasting care beside a boot being polished', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Benefits' },
+            { src: '/case-studies/eagle-shoe-care-shoe-cream/09-lifestyle-640.webp', alt: 'Hands buffing a black dress shoe on a wooden shoe box with the open cream jar behind it', href: '/portfolio/eagle-shoe-care-shoe-cream/', title: 'Eagle Shoe Care shoe cream: Lifestyle' },
+          ]}
+        />
 
         <h2>Related Reading</h2>
         <ul>

@@ -1,6 +1,6 @@
 {
   "slug": "leather-cleaner-conditioner-carousel-case-study",
-  "title": "Leather Cleaner and Conditioner Carousel: A Leather Hero Case Study",
+  "title": "How I Created the Leather Hero Cleaner and Conditioner Carousel",
   "category": "Case Study",
   "service": "full-listing-design",
   "image": "/images/blog/leather-cleaner-conditioner-carousel-case-study.jpg",
@@ -174,6 +174,18 @@
             "emphasis": true
           }
         ]
+      },
+      "work": {
+        "label": "FROM THE LEATHER HERO SET",
+        "caption": "The closing slide: one seat, before and after.",
+        "items": [
+          {
+            "src": "/case-studies/leather-hero-care-kit-carousel/07-before-after-720.webp",
+            "alt": "Final carousel slide showing one leather car seat split between a dirty side and a cleaned side",
+            "href": "/portfolio/leather-hero-care-kit-carousel/",
+            "title": "Leather Hero care kit carousel: Before and after"
+          }
+        ]
       }
     },
     {
@@ -197,5 +209,11 @@
       "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027"
     }
   ],
-  "conclusion": "The Leather Hero care kit carousel turns two bottles into a routine: the promise, what is in the box, four numbered steps on one car seat, and a split-seat before-and-after to finish. Every slide has one job, and the order of the slides teaches the order of use. If you sell a leather cleaner, conditioner or care kit and want a carousel or Amazon image set planned the same way, the full set is on the portfolio page, and you can start a project from there."
+  "conclusion": "The Leather Hero care kit carousel turns two bottles into a routine: the promise, what is in the box, four numbered steps on one car seat, and a split-seat before-and-after to finish. Every slide has one job, and the order of the slides teaches the order of use. If you sell a leather cleaner, conditioner or care kit and want a carousel or Amazon image set planned the same way, the full set is on the portfolio page, and you can start a project from there.",
+  "project": {
+    "brand": "Leather Hero",
+    "name": "Leather Hero Care Kit carousel",
+    "href": "/portfolio/leather-hero-care-kit-carousel/",
+    "site": "https://www.leatherherorestorer.com/"
+  }
 }

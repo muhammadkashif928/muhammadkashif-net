@@ -1,6 +1,6 @@
 {
   "slug": "internet-provider-website-design-case-study",
-  "title": "Case Study: A Bilingual Website for a Local Internet Provider",
+  "title": "How I Built a Bilingual Website for Pak Tele Net Internet",
   "category": "Case Study",
   "image": "/images/blog/internet-provider-website-design-case-study.jpg",
   "imageAlt": "Pak Tele Net homepage hero: Fast. Reliable. Unlimited. in English with an Urdu line below, over glowing orange fiber-optic strands",
@@ -204,5 +204,10 @@
       "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House"
     }
   ],
-  "conclusion": "A good local service website is built around how customers already behave, not around a template's idea of a company site. For Pak Tele Net that meant phone first, two languages where the decision happens, a map instead of a list of towns, and WhatsApp instead of a contact form. If you run an internet provider, a home service company or any local business whose customers decide on a phone, the same structure applies. You can scroll the full homepage, desktop and phone, on the Pak Tele Net portfolio page, and if you want a website built the same way for your business, I design and build them from scratch."
+  "conclusion": "A good local service website is built around how customers already behave, not around a template's idea of a company site. For Pak Tele Net that meant phone first, two languages where the decision happens, a map instead of a list of towns, and WhatsApp instead of a contact form. If you run an internet provider, a home service company or any local business whose customers decide on a phone, the same structure applies. You can scroll the full homepage, desktop and phone, on the Pak Tele Net portfolio page, and if you want a website built the same way for your business, I design and build them from scratch.",
+  "project": {
+    "brand": "Pak Tele Net Internet",
+    "name": "Pak Tele Net website",
+    "href": "/portfolio/pak-tele-net-website/"
+  }
 }

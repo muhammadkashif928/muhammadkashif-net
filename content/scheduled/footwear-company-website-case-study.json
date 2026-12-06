@@ -1,13 +1,18 @@
 {
   "slug": "footwear-company-website-case-study",
-  "title": "Case Study: A Custom Next.js Website for a Footwear Brand Group",
+  "title": "How I Built the Designer Trends Inc. Website for a Footwear Group",
   "category": "Case Study",
   "image": "/images/blog/footwear-company-website-case-study.jpg",
   "imageAlt": "Designer Trends Inc. homepage hero: Preserving Quality, Defining Trends, over a glass office building with the company logo and a wholesale announcement bar",
   "imageCaption": "From the Designer Trends Inc. website, shown with the client's permission.",
   "service": "custom-website",
   "excerpt": "How I designed and built a custom Next.js company website for the footwear and leather care group behind Eagle, Leather Hero, Fiammé and ToeArmor.",
-  "tags": ["Website Design", "Footwear", "Leather Care", "Next.js"],
+  "tags": [
+    "Website Design",
+    "Footwear",
+    "Leather Care",
+    "Next.js"
+  ],
   "faqs": [
     {
       "q": "Does a footwear or shoe care brand need its own website if it already sells on Amazon?",
@@ -35,10 +40,22 @@
         "The scope was design and development of seven pages plus a journal of 36 articles. It is built in Next.js with Tailwind CSS and hosted on Vercel."
       ],
       "bullets": [
-        { "lead": "Client", "text": "Designer Trends Inc., the group behind Eagle, Leather Hero, Fiammé and ToeArmor" },
-        { "lead": "Type", "text": "company website for a footwear and leather care group" },
-        { "lead": "Scope", "text": "design and development, seven pages and 36 articles" },
-        { "lead": "Stack", "text": "Next.js (React), Tailwind CSS, hosted on Vercel" }
+        {
+          "lead": "Client",
+          "text": "Designer Trends Inc., the group behind Eagle, Leather Hero, Fiammé and ToeArmor"
+        },
+        {
+          "lead": "Type",
+          "text": "company website for a footwear and leather care group"
+        },
+        {
+          "lead": "Scope",
+          "text": "design and development, seven pages and 36 articles"
+        },
+        {
+          "lead": "Stack",
+          "text": "Next.js (React), Tailwind CSS, hosted on Vercel"
+        }
       ]
     },
     {
@@ -52,9 +69,19 @@
         "label": "THREE JOBS, IN ORDER",
         "caption": "A retailer's visit follows a simple path. The site is built so each step leads to the next without a dead end.",
         "items": [
-          { "label": "WHO IS THIS COMPANY", "note": "Homepage overview, About, history and people" },
-          { "label": "WHAT DO THEY MAKE", "note": "Brands page and the homepage brand spotlight" },
-          { "label": "HOW DO I BUY", "note": "Retailers link, announcement bar and contact form", "emphasis": true }
+          {
+            "label": "WHO IS THIS COMPANY",
+            "note": "Homepage overview, About, history and people"
+          },
+          {
+            "label": "WHAT DO THEY MAKE",
+            "note": "Brands page and the homepage brand spotlight"
+          },
+          {
+            "label": "HOW DO I BUY",
+            "note": "Retailers link, announcement bar and contact form",
+            "emphasis": true
+          }
         ]
       }
     },
@@ -69,9 +96,24 @@
         "label": "FROM MY WORK",
         "caption": "The homepage hero on desktop, the full homepage, and the same hero rebuilt for a phone.",
         "items": [
-          { "src": "/case-studies/designer-trends-inc-website/desktop-home-hero-640.webp", "alt": "Designer Trends Inc. desktop homepage hero with the headline Preserving Quality, Defining Trends over a glass office building", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Homepage" },
-          { "src": "/case-studies/designer-trends-inc-website/desktop-home-full.webp", "alt": "Full Designer Trends Inc. homepage showing the overview, brand cards, values, brand spotlight, news and contact form", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Full homepage" },
-          { "src": "/case-studies/designer-trends-inc-website/mobile-home-top.webp", "alt": "Designer Trends Inc. homepage on a phone with stacked headline, Explore Our Brands and Our Story buttons", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Homepage on a phone" }
+          {
+            "src": "/case-studies/designer-trends-inc-website/desktop-home-hero-640.webp",
+            "alt": "Designer Trends Inc. desktop homepage hero with the headline Preserving Quality, Defining Trends over a glass office building",
+            "href": "/portfolio/designer-trends-inc-website/",
+            "title": "Designer Trends Inc. — Homepage"
+          },
+          {
+            "src": "/case-studies/designer-trends-inc-website/desktop-home-full.webp",
+            "alt": "Full Designer Trends Inc. homepage showing the overview, brand cards, values, brand spotlight, news and contact form",
+            "href": "/portfolio/designer-trends-inc-website/",
+            "title": "Designer Trends Inc. — Full homepage"
+          },
+          {
+            "src": "/case-studies/designer-trends-inc-website/mobile-home-top.webp",
+            "alt": "Designer Trends Inc. homepage on a phone with stacked headline, Explore Our Brands and Our Story buttons",
+            "href": "/portfolio/designer-trends-inc-website/",
+            "title": "Designer Trends Inc. — Homepage on a phone"
+          }
         ]
       }
     },
@@ -87,10 +129,22 @@
         "label": "THE BRAND PORTFOLIO",
         "caption": "Four brands, four different buyers. Each gets its own section, story and store link inside one consistent company frame.",
         "items": [
-          { "label": "EAGLE", "note": "Shoe care supplies, kits, soles and conditioners" },
-          { "label": "LEATHER HERO", "note": "Leather color restoration and repair" },
-          { "label": "FIAMMÉ", "note": "Luxury leather care" },
-          { "label": "TOEARMOR", "note": "Toe guards for work boots" }
+          {
+            "label": "EAGLE",
+            "note": "Shoe care supplies, kits, soles and conditioners"
+          },
+          {
+            "label": "LEATHER HERO",
+            "note": "Leather color restoration and repair"
+          },
+          {
+            "label": "FIAMMÉ",
+            "note": "Luxury leather care"
+          },
+          {
+            "label": "TOEARMOR",
+            "note": "Toe guards for work boots"
+          }
         ]
       }
     },
@@ -104,8 +158,18 @@
         "label": "FROM MY WORK",
         "caption": "The Brands and About pages, both opening on the company's slate blue band.",
         "items": [
-          { "src": "/case-studies/designer-trends-inc-website/desktop-brands-top.webp", "alt": "Designer Trends Inc. Brands page headed A Portfolio Built on Craft with Eagle, Leather Hero, Fiammé and ToeArmor logos", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — Brands page" },
-          { "src": "/case-studies/designer-trends-inc-website/desktop-about-top.webp", "alt": "Designer Trends Inc. About page headed Crafting Excellence, Preserving Heritage with a row of company facts", "href": "/portfolio/designer-trends-inc-website/", "title": "Designer Trends Inc. — About page" }
+          {
+            "src": "/case-studies/designer-trends-inc-website/desktop-brands-top.webp",
+            "alt": "Designer Trends Inc. Brands page headed A Portfolio Built on Craft with Eagle, Leather Hero, Fiammé and ToeArmor logos",
+            "href": "/portfolio/designer-trends-inc-website/",
+            "title": "Designer Trends Inc. — Brands page"
+          },
+          {
+            "src": "/case-studies/designer-trends-inc-website/desktop-about-top.webp",
+            "alt": "Designer Trends Inc. About page headed Crafting Excellence, Preserving Heritage with a row of company facts",
+            "href": "/portfolio/designer-trends-inc-website/",
+            "title": "Designer Trends Inc. — About page"
+          }
         ]
       }
     },
@@ -116,9 +180,18 @@
         "The contact form asks for the inquiry type up front, wholesale, distribution, press or general, so each message arrives already sorted. A built-in spam check keeps the inbox usable. Next to the form, a Partner With Us panel explains what each type of partner can expect."
       ],
       "bullets": [
-        { "lead": "Announcement bar", "text": "wholesale and distributor applications on every page" },
-        { "lead": "Retailers page", "text": "a direct path for stores that want to stock the brands" },
-        { "lead": "Sorted form", "text": "inquiry type chosen by the sender, with a spam check" }
+        {
+          "lead": "Announcement bar",
+          "text": "wholesale and distributor applications on every page"
+        },
+        {
+          "lead": "Retailers page",
+          "text": "a direct path for stores that want to stock the brands"
+        },
+        {
+          "lead": "Sorted form",
+          "text": "inquiry type chosen by the sender, with a spam check"
+        }
       ]
     },
     {
@@ -130,9 +203,24 @@
     }
   ],
   "related": [
-    { "slug": "amazon-listing-design-shoe-care-brands", "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide" },
-    { "slug": "private-label-brand-identity-packaging", "title": "Private Label Brand Identity: Packaging, Visual Systems, and Trust Signals" },
-    { "slug": "what-is-website", "title": "What is website?" }
+    {
+      "slug": "amazon-listing-design-shoe-care-brands",
+      "title": "Amazon Listing Design for Shoe Care Brands: The Complete Guide"
+    },
+    {
+      "slug": "private-label-brand-identity-packaging",
+      "title": "Private Label Brand Identity: Packaging, Visual Systems, and Trust Signals"
+    },
+    {
+      "slug": "what-is-website",
+      "title": "What is website?"
+    }
   ],
-  "conclusion": "If you run a footwear, shoe care or leather care business and your brands are better known than your company, a corporate website is how retailers and distributors find the people behind the products. The Designer Trends Inc. site shows the shape I would recommend: a clear company story, a fair stage for every brand, and one obvious route to a wholesale conversation. You can scroll the full pages, desktop and phone, on the Designer Trends Inc. portfolio page, and if you want something similar for your own brands, I design and build these from scratch."
+  "conclusion": "If you run a footwear, shoe care or leather care business and your brands are better known than your company, a corporate website is how retailers and distributors find the people behind the products. The Designer Trends Inc. site shows the shape I would recommend: a clear company story, a fair stage for every brand, and one obvious route to a wholesale conversation. You can scroll the full pages, desktop and phone, on the Designer Trends Inc. portfolio page, and if you want something similar for your own brands, I design and build these from scratch.",
+  "project": {
+    "brand": "Designer Trends Inc.",
+    "name": "Designer Trends Inc. website",
+    "href": "/portfolio/designer-trends-inc-website/",
+    "site": "https://www.designertrendsinc.com/"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "slug": "leather-care-brand-website-case-study",
-  "title": "Case Study: A Brand Website for an Amazon Leather Care Seller",
+  "title": "How I Designed and Built the Leather Hero Brand Website",
   "category": "Case Study",
   "service": "custom-website",
   "image": "/images/blog/leather-care-brand-website-case-study.jpg",
@@ -172,12 +172,18 @@
     },
     {
       "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
-      "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream"
+      "title": "How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream"
     },
     {
       "slug": "how-to-hire-amazon-listing-designer",
       "title": "How to Hire an Amazon Listing Designer: Freelancer vs Agency vs In-House"
     }
   ],
-  "conclusion": "The Leather Hero website gives an Amazon-first brand something its listings cannot: a home it controls, a library of care guides that can be found in search, and a clear map of the whole range. Every page still points to Amazon, through a tracked button, so the website and the listings work together rather than competing. If you sell leather or shoe care on Amazon and want a site built the same way, the full screenshots are on the portfolio page and the live site is at leatherherorestorer.com."
+  "conclusion": "The Leather Hero website gives an Amazon-first brand something its listings cannot: a home it controls, a library of care guides that can be found in search, and a clear map of the whole range. Every page still points to Amazon, through a tracked button, so the website and the listings work together rather than competing. If you sell leather or shoe care on Amazon and want a site built the same way, the full screenshots are on the portfolio page and the live site is at leatherherorestorer.com.",
+  "project": {
+    "brand": "Leather Hero",
+    "name": "Leather Hero website",
+    "href": "/portfolio/leather-hero-website/",
+    "site": "https://www.leatherherorestorer.com/"
+  }
 }

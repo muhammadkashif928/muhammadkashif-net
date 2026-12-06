@@ -1,6 +1,6 @@
 {
   "slug": "saddle-soap-kit-carousel-case-study",
-  "title": "Saddle Soap Kit Carousel: A How-To Design for Eagle Shoe Care",
+  "title": "How I Created the Full Carousel for Eagle Shoe Care Saddle Soap Kit",
   "category": "Case Study",
   "service": "full-listing-design",
   "image": "/images/blog/saddle-soap-kit-carousel-case-study.jpg",
@@ -180,12 +180,18 @@
     },
     {
       "slug": "eagle-shoe-care-shoe-cream-listing-case-study",
-      "title": "Case Study: Designing a 10-Image Amazon Listing for Eagle Shoe Cream"
+      "title": "How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream"
     },
     {
       "slug": "amazon-listing-design-cost",
       "title": "How Much Does Amazon Listing Design Cost? Real Prices for 2027"
     }
   ],
-  "conclusion": "The Eagle saddle soap kit carousel works on a simple rule: three pieces, three steps, one boot. The cover shows the result and the whole kit, the middle slides give every tool a job, and the final slide shows the clean pair with the brush that did the work. If you sell a leather care or shoe care kit and want a carousel or Amazon image set planned the same way, the full set is on the portfolio page, and you can start a project from there."
+  "conclusion": "The Eagle saddle soap kit carousel works on a simple rule: three pieces, three steps, one boot. The cover shows the result and the whole kit, the middle slides give every tool a job, and the final slide shows the clean pair with the brush that did the work. If you sell a leather care or shoe care kit and want a carousel or Amazon image set planned the same way, the full set is on the portfolio page, and you can start a project from there.",
+  "project": {
+    "brand": "Eagle Shoe Care",
+    "name": "Eagle Saddle Soap Kit carousel",
+    "href": "/portfolio/eagle-saddle-soap-kit-carousel/",
+    "site": "https://www.eagleshoecare.com/"
+  }
 }
