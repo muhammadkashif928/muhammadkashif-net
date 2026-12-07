@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'fiamme-amazon-brand-store-suede-kit-case-study',
+    title: 'How I Created the Amazon Brand Store for Fiamme Suede and Nubuck Kit',
+    category: 'Case Study',
+    date: 'December 8, 2026',
+    publishedAt: '2026-12-08T07:14:56+08:00',
+    updatedAt: '2026-12-08T07:14:56+08:00',
+    image: '/images/blog/fiamme-amazon-brand-store-suede-kit-case-study.jpg',
+    imageAlt: 'The carded Fiamme Suede & Nubuck Kit, with a nylon brush, brass brush and suede eraser, on a wooden floor beside tan suede sneakers',
+    imageCaption: 'From the Fiamme Amazon Brand Store, shown with the client\'s permission.',
+    service: 'amazon-brand-store',
+    excerpt: 'How I planned and designed a seven-module Amazon Brand Store for Fiamme\'s three-piece suede and nubuck kit, module by module, and why the order matters.',
+    tags: ['Amazon Brand Store', 'Suede Care', 'Leather Care', 'Case Study'],
+    faqs: [
+      {
+        q: 'Does a brand with only one product need an Amazon Brand Store?',
+        a: 'It can still be worth it. A shopper who taps your brand name on a listing lands somewhere, and a planned store page gives that visit a clear story instead of a bare product grid. With one product, the store becomes a long-form page about that product and the brand behind it, which is what I built for Fiamme.',
+      },
+      {
+        q: 'What is the difference between a Brand Store and A+ Content?',
+        a: 'A+ Content sits on one product\'s detail page, below the bullets, and answers that product\'s last questions. A Brand Store is a separate set of pages about the brand, reached from the brand name link, ads or an external link. They can share imagery, but the store has more room to set the price tier and the tone of the whole brand.',
+      },
+      {
+        q: 'How many modules should an Amazon Brand Store page have?',
+        a: 'There is no right number. Each module should answer one question the shopper has at that point in the scroll. Fiamme\'s page needed seven: brand, product, contents, reasons, routine, range of uses and a closing product shot. If a module does not answer a question, cut it.',
+      },
+      {
+        q: 'Should a Brand Store be designed for mobile first?',
+        a: 'Yes. Most store visits happen on a phone, so every module has to read on its own at phone width, with headlines large enough to scan and no detail that only works on a wide desktop layout.',
+      },
+    ],
+  },
+  {
     slug: 'shoe-polish-cream-product-photography',
     title: 'How I Create Shoe Polish and Cream Product Images for Eagle Shoe Care',
     category: 'Product Photography',
