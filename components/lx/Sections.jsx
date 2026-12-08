@@ -92,6 +92,16 @@ export const PORTFOLIO_ONLY = [
     tags: ['Custom Website', 'Next.js', 'B2B Wholesale'],
   },
   {
+    slug: 'eagle-shoe-polish-carousel',
+    category: 'carousels',
+    href: '/portfolio/eagle-shoe-polish-carousel/',
+    img: '/images/lx/work/eagle-shoe-polish-carousel.webp',
+    meta: 'Shoe Care — Lifestyle carousel',
+    title: 'Eagle Shoe Care — Shoe Polish Carousel',
+    desc: 'A tin of black wax polish told as a five-slide vertical carousel on black leather boots — the before-and-after, three steps and the shine restored.',
+    tags: ['5-Slide Carousel', 'How-To Steps', 'Before / After'],
+  },
+  {
     slug: 'leather-hero-suede-protector-carousel',
     category: 'carousels',
     href: '/portfolio/leather-hero-suede-protector-carousel/',

@@ -110,6 +110,7 @@ Three packages, quoted after a short scoping conversation (https://muhammadkashi
 | AI Product Ad Videos | https://muhammadkashif.net/ai-ad-videos/ | Seven short AI-made product ad videos for Eagle Shoe Care, Leather Hero and Fiamme (boot care kit, mink oil, saddle soap, suede protector, suede and nubuck kit, purse care kit) |
 | Ventara ONE — Online Store | https://muhammadkashif.net/portfolio/ventara-one-website/ | Custom-coded online store for groceries and everyday essentials shipped from Chicago, with 13 departments, 165 products and Stripe checkout |
 | Designer Trends Inc. — Company Website | https://muhammadkashif.net/portfolio/designer-trends-inc-website/ | Fully custom Next.js company website for a footwear and leather-care brand group, built to bring in wholesale and distribution partners |
+| Eagle Shoe Care — Shoe Polish Carousel | https://muhammadkashif.net/portfolio/eagle-shoe-polish-carousel/ | Five-slide 9:16 lifestyle carousel for a black wax shoe polish, from the before-and-after through apply, dry and buff to the finished boots |
 | Leather Hero — Suede Protector Carousel | https://muhammadkashif.net/portfolio/leather-hero-suede-protector-carousel/ | Five-slide 9:16 TikTok carousel for a suede protector spray, from the protected-versus-unprotected comparison through two steps and a water test to winter wear |
 | Eagle Shoe Care — Boot Care Kit Carousel | https://muhammadkashif.net/portfolio/eagle-leather-care-kit-carousel/ | Six-slide 9:16 lifestyle carousel for a five-piece leather care kit, from the before-and-after through four steps to the restored pair |
 | Eagle Shoe Care — Saddle Soap Kit Carousel | https://muhammadkashif.net/portfolio/eagle-saddle-soap-kit-carousel/ | Five-slide 9:16 lifestyle carousel for a three-piece saddle soap kit, from the before-and-after through three steps to the clean pair |
@@ -170,6 +171,7 @@ Three packages, quoted after a short scoping conversation (https://muhammadkashi
 - Amazon Brand Story Module Guide: https://muhammadkashif.net/amazon-brand-story-module-guide/
 - How I Design Amazon Listings for Shoe Care Brands Like Eagle Shoe Care: https://muhammadkashif.net/amazon-listing-design-shoe-care-brands/
 - How I Created the Full Amazon Listing for Eagle Shoe Care Shoe Cream: https://muhammadkashif.net/eagle-shoe-care-shoe-cream-listing-case-study/
+- How I Created the Full Carousel for Eagle Shoe Care Shoe Polish: https://muhammadkashif.net/shoe-polish-carousel-case-study/
 - How I Created the Full TikTok Carousel for Leather Hero Suede Protector: https://muhammadkashif.net/suede-protector-tiktok-carousel-case-study/
 - How I Price Amazon Listing Design: Real Costs for 2027: https://muhammadkashif.net/amazon-listing-design-cost/
 - How I Design Amazon Shoe Size Chart Images That Help Reduce Returns: https://muhammadkashif.net/footwear-sizing-images-reduce-returns/

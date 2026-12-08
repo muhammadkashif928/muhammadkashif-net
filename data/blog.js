@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'shoe-polish-carousel-case-study',
+    title: 'How I Created the Full Carousel for Eagle Shoe Care Shoe Polish',
+    category: 'Case Study',
+    date: 'December 9, 2026',
+    publishedAt: '2026-12-09T00:31:58+08:00',
+    updatedAt: '2026-12-09T00:31:58+08:00',
+    image: '/images/blog/shoe-polish-carousel-case-study.jpg',
+    imageAlt: 'Hands tying the laces of a polished black leather boot on a wooden step stool, with a tin of Eagle Premium Wax Shoe Polish in black beside it',
+    imageCaption: 'From the Eagle Shoe Care shoe polish carousel, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed a five-slide vertical carousel for a black wax shoe polish: a before-and-after hook, three clear steps, and a shine that only shows up at the end.',
+    tags: ['Social Carousel', 'Shoe Care', 'Shoe Polish', 'Case Study'],
+    faqs: [
+      {
+        q: 'How do you show shoe polish working in a social media carousel?',
+        a: 'Show the leather at each stage, not just the tin. In this carousel the toe of the boot goes from scuffed, to matte while the polish sets, to shining after it is buffed. Keeping the counter, the light and the tin the same on the step slides makes that change easy to see.',
+      },
+      {
+        q: 'What should the first slide of a shoe polish carousel show?',
+        a: 'The result and the product together. I put a scuffed boot beside a polished one and had the tin held up to the camera, so a viewer who never swipes still knows what the product is and what it does.',
+      },
+      {
+        q: 'Does the drying step need its own slide?',
+        a: 'I think so. It is easy to skip in real life, and leaving it out makes the routine look like two steps when it is three. It also gives the carousel a matte stage, which makes the shine on the next slide stand out.',
+      },
+      {
+        q: 'Can a vertical shoe polish carousel be reused for an Amazon listing?',
+        a: 'The story can, but the layout needs rebuilding. Amazon secondary images are usually square, so the scenes have to be recomposed and the text resized. The order still works: the result first, then the steps, then the product in use.',
+      },
+    ],
+  },
+  {
     slug: 'fiamme-amazon-brand-store-suede-kit-case-study',
     title: 'How I Created the Amazon Brand Store for Fiamme Suede and Nubuck Kit',
     category: 'Case Study',

@@ -39,6 +39,16 @@ export const portfolioProjects = [
     software: ['HTML', 'CSS', 'JavaScript', 'Next.js', 'Tailwind CSS'],
   },
   {
+    slug: 'eagle-shoe-polish-carousel',
+    path: '/portfolio/eagle-shoe-polish-carousel/',
+    tag: 'LIFESTYLE CAROUSEL',
+    title: 'Eagle Shoe Care — Shoe Polish Carousel',
+    desc: 'A tin of black wax polish told as a five-slide 9:16 carousel — black leather boots, from scuffed to shining, in three steps.',
+    img: '/case-studies/eagle-shoe-polish-carousel/share.jpg',
+    date: 'Dec 9, 2026',
+    software: ['Claude', 'ChatGPT', 'Gemini', 'Photoshop', 'Lightroom'],
+  },
+  {
     slug: 'leather-hero-suede-protector-carousel',
     path: '/portfolio/leather-hero-suede-protector-carousel/',
     tag: 'TIKTOK CAROUSEL',

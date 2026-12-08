@@ -235,6 +235,36 @@
   "w": 468,
   "h": 1012
  },
+ "/case-studies/eagle-shoe-polish-carousel/01-cover-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-shoe-polish-carousel/01-cover-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-shoe-polish-carousel/02-step-apply-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-shoe-polish-carousel/02-step-apply-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-shoe-polish-carousel/03-step-dry-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-shoe-polish-carousel/03-step-dry-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-shoe-polish-carousel/04-step-buff-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-shoe-polish-carousel/04-step-buff-1280.webp",
+  "lw": 1080
+ },
+ "/case-studies/eagle-shoe-polish-carousel/05-result-720.webp": {
+  "w": 720,
+  "h": 1280,
+  "large": "/case-studies/eagle-shoe-polish-carousel/05-result-1280.webp",
+  "lw": 1080
+ },
  "/case-studies/fiamme-brand-store/02-hero-1200.webp": {
   "w": 1200,
   "h": 593
