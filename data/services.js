@@ -196,8 +196,44 @@ export const services = [
   },
 ]
 
+/**
+ * "Hire me for one month" — bought through the same checkout, but kept out of `services`
+ * because it has its own page (/hire-me/, copy in data/hire-month.js) instead of a
+ * /services/ page. One payment for one month: it is not a subscription.
+ */
+export const monthlyHire = {
+  slug: 'monthly-hire',
+  num: '09',
+  title: 'MONTHLY HIRE',
+  page: '/hire-me/',
+  priceUsd: 3500,
+  fromPrice: false,
+  unit: 'for one month',
+  desc: 'Hire Muhammad Kashif for one month of e-commerce design across Amazon listings, A+ Content, carousels, ad videos, Shopify and websites.',
+  turnaroundLabel: 'Duration',
+  turnaround: 'One month from the agreed start date',
+  deliverables: [
+    'One month of design work at a flat price',
+    'Any mix of listing images, A+ Content, carousels, ad videos, Shopify, websites and retouching',
+    'Priorities and start date agreed with you before the month begins',
+    'You work directly with me',
+    'One payment — it does not renew automatically',
+  ],
+  baseFields: [
+    { name: 'brand',     label: 'Brand or company name', type: 'text', required: true, placeholder: 'Your brand name' },
+    { name: 'links',     label: 'Links to your products, store or website', type: 'textarea', required: false, placeholder: 'Amazon listings, ASINs, Shopify store, website...' },
+    { name: 'startDate', label: 'Preferred start date', type: 'date', required: false, help: 'I will confirm the start date with you after you book.' },
+    { name: 'assetsUrl', label: 'Link to your photos / brand assets', type: 'text', required: false, placeholder: 'Google Drive, Dropbox or WeTransfer link' },
+    { name: 'notes',     label: 'Anything else I should know', type: 'textarea', required: false, placeholder: 'Launch dates, competitors, brand guidelines...' },
+  ],
+  fields: [
+    { name: 'mainWork', label: 'What do you need most?', type: 'select', required: true, options: ['Amazon listing images', 'A+ Content / Brand Store', 'Social carousels', 'AI product ad videos', 'Shopify / website', 'Retouching / composites', 'A mix of these'] },
+    { name: 'workList', label: 'What should we work on this month?', type: 'textarea', required: true, placeholder: 'List the products or projects, most important first. A rough list is fine.' },
+  ],
+}
+
 export function getService(slug) {
-  return services.find((s) => s.slug === slug) || null
+  return [...services, monthlyHire].find((s) => s.slug === slug) || null
 }
 
 /** Display helper — "$350" or "from $1,200", matching the published wording. */

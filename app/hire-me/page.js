@@ -24,7 +24,7 @@ const schema = {
   url: absoluteUrl(hireMonth.path),
   provider: { '@id': `${siteConfig.url}/#service` },
   areaServed: 'Worldwide',
-  offers: { '@type': 'Offer', name: 'One month', price: hireMonth.priceUsd, priceCurrency: 'USD', url: absoluteUrl(hireMonth.path) },
+  offers: { '@type': 'Offer', name: 'One month', price: hireMonth.priceUsd, priceCurrency: 'USD', url: absoluteUrl(hireMonth.order), availability: 'https://schema.org/InStock' },
 }
 
 export default function HireMePage() {
@@ -41,13 +41,14 @@ export default function HireMePage() {
           aside={<Facts items={[
             ['Price', `${hireMonth.price} USD`],
             ['Length', 'One month'],
-            ['Renewal', 'Only if you ask'],
+            ['Payment', 'Once, by card'],
+            ['Renewal', 'Never automatic'],
             ['You work with', 'Me, directly'],
           ]} />}
         >
           <div className="ctas rv" data-gate="" style={{ '--ry': '10px', '--rd': '700ms' }}>
-            <Pill variant="dark" arrow="up-right" data-go="contact" data-service={hireMonth.enquiry}>Hire me for a month</Pill>
-            <Pill variant="outline" arrow={null} href={hireMonth.whatsapp} external>Ask on WhatsApp</Pill>
+            <Pill variant="dark" arrow="up-right" href={hireMonth.order}>Book your month · {hireMonth.price}</Pill>
+            <Pill variant="outline" arrow={null} data-go="contact" data-service={hireMonth.enquiry}>Ask first</Pill>
           </div>
         </PageHero>
 
@@ -71,7 +72,7 @@ export default function HireMePage() {
 
         <section className="section">
           <div className="shell section__in section__in--tight">
-            <SecHead eyebrow="How it works" title="Agree the plan. Then start.">
+            <SecHead eyebrow="How it works" title="Book. Agree the plan. Start.">
               <div className="rv" style={{ '--ry': '12px', '--rd': '150ms' }}><Pill variant="outline" arrow="up-right" href="https://cal.com/kashifdesign/listing-teardown-call" external>Book a 10-min call</Pill></div>
             </SecHead>
             <Steps items={monthSteps} />

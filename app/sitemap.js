@@ -1,9 +1,9 @@
 import { blogPosts } from '@/data/blog'
-import { services } from '@/data/services'
+import { services, monthlyHire } from '@/data/services'
 import { FEATURED, PORTFOLIO_ONLY } from '@/components/lx/Sections'
 
 const baseUrl = 'https://muhammadkashif.net'
-const siteUpdated = '2026-12-09T01:30:00+08:00'
+const siteUpdated = '2026-12-09T02:30:00+08:00'
 
 function route(path, changeFrequency, priority, lastModified = siteUpdated) {
   return {
@@ -67,7 +67,7 @@ export default function sitemap() {
   )
 
   // One buyable page per catalog service.
-  const orderRoutes = services.map((s) => route(`/order/${s.slug}/`, 'monthly', 0.85))
+  const orderRoutes = [...services, monthlyHire].map((s) => route(`/order/${s.slug}/`, 'monthly', 0.85))
 
   const legalRoutes = [
     route('/privacy-policy/', 'yearly', 0.35),

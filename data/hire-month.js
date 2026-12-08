@@ -1,19 +1,17 @@
 /**
- * "Hire me for a month" — the flat monthly offer shown in the header, on the homepage,
- * on /services/ and in full on /hire-me/. Change the price here and it updates everywhere
- * except public/llms.txt.
- *
- * Like the Shopify packages this is an enquiry, not a Stripe checkout item: the start date
- * and the month's scope are agreed first, then invoiced.
+ * "Hire me for a month" — copy for the offer shown in the header, on the homepage,
+ * on /services/ and in full on /hire-me/. The price, scope and order form live in
+ * data/services.js (monthlyHire), which is what Stripe charges. public/llms.txt
+ * repeats the price and has to be edited by hand.
  */
-const priceUsd = 3500
+import { monthlyHire, priceAmount } from './services'
 
 export const hireMonth = {
-  path: '/hire-me/',
-  priceUsd,
-  price: `$${priceUsd.toLocaleString('en-US')}`,
-  enquiry: `Hire for one month ($${priceUsd.toLocaleString('en-US')} USD)`,
-  whatsapp: `https://wa.me/60179152084?text=${encodeURIComponent(`Hi Kashif, I'd like to hire you for one month ($${priceUsd.toLocaleString('en-US')} USD).`)}`,
+  path: monthlyHire.page,
+  order: `/order/${monthlyHire.slug}/`,
+  priceUsd: monthlyHire.priceUsd,
+  price: priceAmount(monthlyHire),
+  enquiry: `Hire for one month (${priceAmount(monthlyHire)} USD)`,
 }
 
 // [icon, title, description, link to examples]
@@ -27,16 +25,17 @@ export const monthWork = [
 ]
 
 export const monthSteps = [
-  ['Tell me what you need', 'Send your products, your goals and the design work that is waiting. A rough list is enough.'],
-  ['Agree the month', 'We put the work in priority order, agree what fits in one month and set a start date. You see the plan before you pay.'],
+  ['Book your month', 'Tell me what you need designed and pay securely by card. A rough list is enough. Prefer to talk first? Message me before you book.'],
+  ['Agree the month', 'We put the work in priority order, agree what fits in one month and set a start date. Your month begins on that date, not on the day you pay.'],
   ['Get it designed', 'I work through the list with you, starting with the most important piece. You give feedback to me directly.'],
 ]
 
 export const monthFaqs = [
   ['What does the monthly price include?', `My design work for one month at a flat ${hireMonth.price} USD, across the services listed on this page. We agree the list of work and the priorities before the month starts, so you know what to expect.`],
-  ['How much can we get done in a month?', 'It depends on the work. A full listing takes longer than a single main image, and a website takes longer than a carousel. Send me your list and I will tell you honestly what fits in one month.'],
-  ['Does it renew automatically?', 'No. You are hiring me for one month. If you want another one, we agree it together.'],
+  ['How much can we get done in a month?', 'It depends on the work. A full listing takes longer than a single main image, and a website takes longer than a carousel. Send me your list before you book and I will tell you honestly what fits in one month.'],
+  ['Does it renew automatically?', 'No. It is one payment for one month, not a subscription. If you want another month, you book it again.'],
   ['Should I hire you for a month or order one service?', 'If you need one defined piece, such as a main image or an A+ page, order that service at its listed price. A month makes more sense when you have several products or different kinds of design work waiting.'],
   ['Will I work directly with you?', 'Yes. You work directly with me on the brief, the design, the feedback and the final files.'],
-  ['How do I start?', 'Send a short message or a WhatsApp, or book a 10-minute call. I will confirm the scope and the start date before you pay anything.'],
+  ['What happens after I pay?', 'You get a confirmation by email, and I follow up within one business day to agree the priorities and the start date.'],
+  ['Can we talk before I pay?', 'Yes. Send a message or a WhatsApp, or book a 10-minute call, and we can go through the scope and the start date first.'],
 ]

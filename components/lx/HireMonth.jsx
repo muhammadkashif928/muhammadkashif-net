@@ -14,7 +14,7 @@ export default function HireMonth() {
             <p className="hirem__lead">One designer for your listings, store, social and ads. We agree the priorities, then I work through them with you.</p>
             <p className="hirem__price"><strong>{hireMonth.price}</strong><span>USD for the month<small>Flat price · no auto-renewal</small></span></p>
             <div className="hirem__ctas">
-              <Pill variant="light" arrow="up-right" data-go="contact" data-service={hireMonth.enquiry}>Hire me for a month</Pill>
+              <Pill variant="light" arrow="up-right" href={hireMonth.order}>Book your month</Pill>
               <Pill variant="outline" arrow={null} href={hireMonth.path} className="pill--on-dark">See how it works</Pill>
             </div>
           </div>

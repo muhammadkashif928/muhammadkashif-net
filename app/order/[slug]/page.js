@@ -6,11 +6,11 @@ import { serviceName } from '@/components/lx/Sections'
 import OrderForm from '@/components/OrderForm'
 import { servicePresentation } from '@/data/service-presentation'
 import JsonLd from '@/components/JsonLd'
-import { services, getService, priceLabel, onSale, regularLabel, savingsPercent } from '@/data/services'
+import { services, monthlyHire, getService, priceLabel, onSale, regularLabel, savingsPercent } from '@/data/services'
 import { createMetadata, getBreadcrumbJsonLd, absoluteUrl, siteConfig } from '@/lib/seo'
 
 export function generateStaticParams() {
-  return services.map((s) => ({ slug: s.slug }))
+  return [...services, monthlyHire].map((s) => ({ slug: s.slug }))
 }
 
 export async function generateMetadata({ params }) {
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }) {
   const title = `Order ${titleCase(service.title)} — ${priceLabel(service)}`
   return createMetadata({
     title,
-    description: `${service.desc} ${priceLabel(service)}, ${service.unit}. Typical turnaround ${service.turnaround}. Secure card checkout.`,
+    description: `${service.desc} ${priceLabel(service)}, ${service.unit}. ${service.turnaroundLabel || 'Typical turnaround'}: ${service.turnaround}. Secure card checkout.`,
     path: `/order/${service.slug}/`,
     keywords: [`buy ${service.title.toLowerCase()}`, `${service.title.toLowerCase()} price`, service.slug === 'custom-website' ? 'hire website designer and developer' : 'hire Amazon designer'],
   })
@@ -54,6 +54,7 @@ export default async function OrderPage({ params }) {
 
   const name = serviceName(service)
   const look = servicePresentation[service.slug]
+  const servicePage = service.page || `/services/${service.slug}/`
 
   return (
     <LxShell>
@@ -62,7 +63,7 @@ export default async function OrderPage({ params }) {
           offerJsonLd,
           getBreadcrumbJsonLd([
             { name: 'Home', path: '/' },
-            { name: 'Services', path: '/services/' },
+            service.page ? { name, path: service.page } : { name: 'Services', path: '/services/' },
             { name: titleCase(service.title), path: `/order/${service.slug}/` },
           ]),
         ]}
@@ -72,7 +73,7 @@ export default async function OrderPage({ params }) {
           <HeroWater />
           <div className="shell ahero__in">
             <nav className="phero__crumbs rv" data-gate="" style={{ '--ry': '10px', '--rd': '200ms' }} aria-label="Breadcrumb">
-              <a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><a href={`/services/${service.slug}/`}>{name}</a><span aria-hidden="true">/</span><span>Order</span>
+              <a href="/">Home</a><span aria-hidden="true">/</span>{!service.page && <><a href="/services/">Services</a><span aria-hidden="true">/</span></>}<a href={servicePage}>{name}</a><span aria-hidden="true">/</span><span>Order</span>
             </nav>
             <h1 className="ahero__h1 lines" data-gate="" data-delay="250" data-stagger="90" data-lines={`Order ${name}`}>Order {name}</h1>
             <p className="phero__lead rv" data-gate="" style={{ '--ry': '12px', '--rd': '500ms' }}>Review the scope, share your brief, then continue to secure payment.</p>
@@ -87,7 +88,7 @@ export default async function OrderPage({ params }) {
 
             <aside className="ogrid__side">
               <div className="osum">
-                <img src={look.image} alt={look.alt} width="640" height="400" />
+                <img src={look.image} alt={look.alt} width="640" height="400" style={look.imagePosition ? { objectPosition: look.imagePosition } : undefined} />
                 <div className="osum__body">
                   <p className="eyebrow">{service.num} — Your order</p>
                   <h2>{name}</h2>
@@ -97,7 +98,7 @@ export default async function OrderPage({ params }) {
                   <ul className="checks checks--one">
                     {service.deliverables.map((d) => <li key={d}><Icon name="check" />{d}</li>)}
                   </ul>
-                  <div className="osum__row"><span>Turnaround</span><strong>{service.turnaround}</strong></div>
+                  <div className="osum__row"><span>{service.turnaroundLabel || 'Turnaround'}</span><strong>{service.turnaround}</strong></div>
                 </div>
               </div>
               {service.fromPrice && (
