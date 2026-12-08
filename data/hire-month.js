@@ -24,9 +24,19 @@ export const monthWork = [
   ['grid', 'Retouching & composites', 'Clean product shots and lifestyle composites from the photos you have.', '/blackdsn-portfolio/jason-markk-lifestyle-composite/'],
 ]
 
+// Real projects shown as tiles in the offer panel: [title, image, alt, link]
+export const monthExamples = [
+  ['Amazon listing images', 'listing-images', 'Leather Hero Furniture Salve main image with an open tin and brush', '/portfolio/leather-hero-furniture-salve/'],
+  ['A+ Content & Brand Stores', 'brand-store', 'Fiamme Suede and Nubuck Kit in the Fiamme Amazon Brand Store', '/portfolio/fiamme-brand-store/'],
+  ['Social carousels', 'carousel', 'Before and after boots from the Eagle saddle soap carousel', '/portfolio/eagle-saddle-soap-kit-carousel/'],
+  ['AI product ad videos', 'ad-video', 'Still from the Leather Hero Suede Protector ad video', '/ai-ad-videos/'],
+  ['Shopify & websites', 'website', 'Eagle Shoe Care website on desktop and phone', '/portfolio/eagle-shoe-care-website/'],
+  ['Retouching & composites', 'composite', 'Jason Markk Repel spray beside a sneaker in a composite scene', '/blackdsn-portfolio/jason-markk-lifestyle-composite/'],
+]
+
 export const monthSteps = [
   ['Book your month', 'Tell me what you need designed and pay securely by card. A rough list is enough. Prefer to talk first? Message me before you book.'],
-  ['Agree the month', 'We put the work in priority order, agree what fits in one month and set a start date. Your month begins on that date, not on the day you pay.'],
+  ['Agree the plan', 'We put the work in priority order, agree what fits in one month and set a start date. Your month begins on that date, not on the day you pay.'],
   ['Get it designed', 'I work through the list with you, starting with the most important piece. You give feedback to me directly.'],
 ]
 
