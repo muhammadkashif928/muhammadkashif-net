@@ -1,6 +1,7 @@
 import LxShell from '@/components/lx/LxShell'
 import HeroWater from '@/components/lx/HeroWater'
 import { Pill } from '@/components/lx/Icons'
+import HireMonth from '@/components/lx/HireMonth'
 import { ServiceRows, ServiceDetail, Faq, Steps, PageHero, Facts, SecHead } from '@/components/lx/Sections'
 import { services } from '@/data/services'
 import { shopifyService, shopifyPackages } from '@/data/shopify'
@@ -53,6 +54,8 @@ export default function ServicesPage() {
             <ServiceRows hrefFor={s => `#${s.slug}`} />
           </div>
         </section>
+
+        <HireMonth />
 
         <section className="section">
           <div className="shell section__in section__in--tight">

@@ -9,6 +9,7 @@ import { Onest } from 'next/font/google'
 import { startLumora } from '@/lib/lumora/runtime'
 import { services } from '@/data/services'
 import { servicePresentation } from '@/data/service-presentation'
+import { hireMonth } from '@/data/hire-month'
 import { Sprite, Icon, Pill } from './Icons'
 import ContactFields from './ContactFields'
 import '@/styles/lumora.css'
@@ -73,6 +74,7 @@ export default function LxShell({ children }) {
             </ul>
           </nav>
           <div className="hdr__right">
+            <a className="hire-btn" href={hireMonth.path}>Hire me · {hireMonth.price}/month</a>
             <div className="chip clock" aria-label="Local time in Kuching">
               <span className="clock__lbl">Kuching</span>
               <span className="clock__time" data-clock-time="" suppressHydrationWarning>9:41am</span>
@@ -106,6 +108,7 @@ export default function LxShell({ children }) {
               <h4>Navigate</h4>
               <ul>
                 {NAV.map(item => <li key={item.href}><a className="alink" href={item.href}><span>{item.label}</span></a></li>)}
+                <li><a className="alink" href={hireMonth.path}><span>Hire me for a month</span></a></li>
                 <li><a className="alink" href="/ai-ad-videos/"><span>AI ad videos</span></a></li>
                 <li><a className="alink" href="/resume/"><span>Resume</span></a></li>
                 <li><a className="alink" href="/international-amazon-design-services/"><span>International clients</span></a></li>
@@ -158,6 +161,7 @@ export default function LxShell({ children }) {
         </nav>
         <div className="shell navm__bottom">
           <span data-nav-clock="" suppressHydrationWarning>Kuching time</span>
+          <a className="hire-chip" href={hireMonth.path}>Hire me for a month · {hireMonth.price}<Icon name="arrow-ur" /></a>
           <button type="button" data-go="contact">Start a project →</button>
         </div>
       </div>

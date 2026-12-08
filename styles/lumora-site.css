@@ -878,3 +878,52 @@ html:has(.lx) body.noise::before { display: none; }
 .lx .wresults__close { flex: none; border-radius: 9999px; padding: .625rem 1.1rem; font-size: .875rem; font-weight: 500; box-shadow: inset 0 0 0 1px #e6e5e2; }
 .lx .wresults__close:hover { box-shadow: inset 0 0 0 1px #111; }
 @media (min-width: 768px) { .lx .wresults__head h3 { font-size: 2.75rem; } }
+
+/* ---------- Hire me for one month: header button, hero chip, offer panel, /hire-me/ ---------- */
+.lx .hire-btn { display: none; align-items: center; gap: .5rem; border-radius: .875rem; padding: .625rem 1rem; font-size: .8125rem; font-weight: 600; white-space: nowrap; color: #fff; background: linear-gradient(to bottom right, #b15f2c, #8a4617); transition: filter .3s; }
+.lx .hire-btn:hover { filter: brightness(1.12); }
+@media (min-width: 640px) { .lx .hire-btn { display: inline-flex; } }
+.lx .hire-chip { display: inline-flex; align-items: center; gap: .625rem; border-radius: 9999px; padding: .375rem .375rem .375rem 1rem; font-size: .875rem; font-weight: 500; color: #fff; background: linear-gradient(to right, #b15f2c, #8a4617); transition: filter .3s; }
+.lx .hire-chip:hover { filter: brightness(1.12); }
+.lx .hire-chip .i { width: 1.625rem; height: 1.625rem; padding: .375rem; border-radius: 9999px; background: #fff; color: #8a4617; }
+.lx .hirem-wrap { padding-block: 3rem; }
+.lx .hirem { display: grid; gap: 2rem; overflow: hidden; border-radius: 2rem; padding: 2rem 1.5rem; color: #fff; background: radial-gradient(90% 120% at 100% 0%, rgba(207,128,71,.55), transparent 62%), #0a0a0a; --ry: 30px; }
+.lx .hirem__main { display: flex; flex-direction: column; align-items: flex-start; }
+.lx .hirem__h2 { margin-top: 1.25rem; max-width: 11ch; font-size: 2.75rem; font-weight: 600; line-height: 1; letter-spacing: -.03em; }
+.lx .hirem__lead { margin-top: 1.25rem; max-width: 30rem; font-size: 1rem; line-height: 1.55; color: rgba(255,255,255,.72); }
+.lx .hirem__price { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: 2rem; }
+.lx .hirem__price strong { font-size: 4rem; font-weight: 600; line-height: 1; letter-spacing: -.04em; color: #eba878; }
+.lx .hirem__price span { font-size: .9375rem; font-weight: 500; line-height: 1.4; }
+.lx .hirem__price small { display: block; font-size: .8125rem; font-weight: 400; color: rgba(255,255,255,.65); }
+.lx .hirem__ctas { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.lx .hirem__photo { position: relative; overflow: hidden; border-radius: 1.5rem; aspect-ratio: 1; }
+.lx .hirem__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 70%; }
+.lx .hirem__photo figcaption { position: absolute; left: 1rem; bottom: 1rem; display: inline-flex; align-items: center; gap: .5rem; border-radius: 9999px; padding: .5rem .875rem; font-size: .8125rem; font-weight: 500; color: #111; background: #fff; }
+.lx .hirem__photo figcaption::before { content: ""; width: .4375rem; height: .4375rem; border-radius: 9999px; background: #2f9e5b; box-shadow: 0 0 0 3px rgba(47,158,91,.18); }
+.lx .hirem__list { display: grid; gap: .875rem 1.5rem; border-top: 1px solid rgba(255,255,255,.16); padding-top: 1.5rem; }
+.lx .hirem__list li { display: flex; align-items: center; gap: .75rem; font-size: .9375rem; }
+.lx .hirem__list .i { width: 1.125rem; height: 1.125rem; color: #eba878; }
+@media (min-width: 640px) { .lx .hirem__list { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 768px) {
+  .lx .hirem-wrap { padding-block: 4rem; }
+  .lx .hirem { grid-template-columns: 1.35fr 1fr; gap: 2.5rem 3rem; padding: 3rem; }
+  .lx .hirem__main { justify-content: center; }
+  .lx .hirem__h2 { font-size: 4rem; }
+  .lx .hirem__price strong { font-size: 5.5rem; }
+  .lx .hirem__photo { aspect-ratio: 4 / 5; }
+  .lx .hirem__photo img { object-position: center; }
+  .lx .hirem__list { grid-column: 1 / -1; }
+}
+.lx .mwork { display: grid; gap: 1rem; }
+.lx .mwork > li { display: flex; }
+.lx .mwork__card { display: flex; flex-direction: column; width: 100%; border-radius: 1.5rem; padding: 1.75rem; background: #f1f0ee; transition: background .3s, color .3s; }
+.lx .mwork__ic { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 1rem; font-size: 1.25rem; color: #fff; background: linear-gradient(to bottom right, #cf8047, #97501f); }
+.lx .mwork__card h3 { margin-top: 2rem; font-size: 1.375rem; font-weight: 600; line-height: 1.15; letter-spacing: -.02em; }
+.lx .mwork__card p { flex: 1; margin-top: .625rem; font-size: .9375rem; line-height: 1.5; color: rgba(17,17,17,.68); transition: color .3s; }
+.lx .mwork__go { display: inline-flex; align-items: center; gap: .375rem; margin-top: 1.5rem; font-size: .875rem; font-weight: 500; }
+@media (hover: hover) { .lx .mwork__card:hover { background: #0a0a0a; color: #fff; } .lx .mwork__card:hover p { color: rgba(255,255,255,.7); } }
+@media (min-width: 640px) { .lx .mwork { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .lx .mwork { grid-template-columns: repeat(3, 1fr); } }
+.lx .navm__bottom .hire-chip { align-self: flex-start; text-transform: none; letter-spacing: 0; }
+.lx .hirem__h2 { text-wrap: balance; }
+@media (min-width: 768px) { .lx .hirem__photo img { transform: scale(1.3); transform-origin: 52% 78%; } }

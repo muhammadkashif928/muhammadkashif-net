@@ -3,7 +3,7 @@ import { services } from '@/data/services'
 import { FEATURED, PORTFOLIO_ONLY } from '@/components/lx/Sections'
 
 const baseUrl = 'https://muhammadkashif.net'
-const siteUpdated = '2026-12-09T00:30:00+08:00'
+const siteUpdated = '2026-12-09T01:30:00+08:00'
 
 function route(path, changeFrequency, priority, lastModified = siteUpdated) {
   return {
@@ -25,6 +25,7 @@ export default function sitemap() {
     route('/my-portfolio/', 'monthly', 0.9),
     route('/blog/', 'daily', 0.9, blogUpdated),
     route('/resume/', 'monthly', 0.75),
+    route('/hire-me/', 'monthly', 0.9),
     route('/contact-me/', 'yearly', 0.85),
   ]
 

@@ -2,6 +2,8 @@ import HeroWater from '@/components/lx/HeroWater'
 import LxShell from '@/components/lx/LxShell'
 import { Icon, Pill, Stars } from '@/components/lx/Icons'
 import { ServiceRows, FEATURED, PORTFOLIO_ONLY, WORK_CATEGORIES, VIDEO_CATEGORY } from '@/components/lx/Sections'
+import HireMonth from '@/components/lx/HireMonth'
+import { hireMonth } from '@/data/hire-month'
 import WorkCats from '@/components/lx/WorkCats'
 import { adVideos } from '@/data/ad-videos'
 import { SOFTWARE } from '@/components/lx/Case'
@@ -54,6 +56,9 @@ export default function Home() {
               <div className="ctas rv" data-gate="" style={{ '--ry': '10px', '--rd': '750ms' }}>
                 <Pill variant="dark" data-go="contact">Get a project quote</Pill>
                 <Pill variant="outline" arrow={null} data-go="work">See the work</Pill>
+              </div>
+              <div className="rv" data-gate="" style={{ '--ry': '10px', '--rd': '850ms' }}>
+                <a className="hire-chip" href={hireMonth.path}>Hire me for one month · {hireMonth.price}<Icon name="arrow-ur" /></a>
               </div>
             </div>
 
@@ -145,6 +150,8 @@ export default function Home() {
             <li className="rv" style={{ '--rd': '360ms' }}><div className="tile tile--ghost">Sold</div></li>
           </ul>
         </section>
+
+        <HireMonth />
 
         {/* Selected work */}
         <section className="works" id="work">
