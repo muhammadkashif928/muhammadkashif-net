@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'amazon-listing-designer-vs-agency',
+    title: 'How I Compare an Amazon Listing Designer vs Agency: An Honest Guide',
+    category: 'Hiring a Designer',
+    date: 'December 10, 2026',
+    publishedAt: '2026-12-10T05:39:12+08:00',
+    updatedAt: '2026-12-10T05:39:12+08:00',
+    image: '/images/blog/amazon-listing-designer-vs-agency.jpg',
+    imageAlt: 'A hand buffing a black leather lace-up boot with a white cloth on a wooden surface',
+    imageCaption: 'From the Eagle Shoe Care shoe cream listing set, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'When a freelance Amazon listing designer is the better choice, when an agency genuinely wins, and the questions that tell you which one your brand needs.',
+    tags: ['Hiring a Designer', 'Amazon Listing Design', 'Private Label'],
+    faqs: [
+      {
+        q: 'Is a freelance designer always cheaper than an agency?',
+        a: 'Usually for the same deliverable, because there is less overhead. But the right comparison is cost per useful outcome. An agency that also runs your advertising and keyword research may be better value if you need all of that, and a freelancer may be better value if you only need the creative.',
+      },
+      {
+        q: 'What if my freelancer becomes unavailable?',
+        a: 'It is a real risk. Reduce it by owning your layered source files, keeping a simple brand style guide, and agreeing response times up front. With those in place, another designer can pick up the work if needed.',
+      },
+      {
+        q: 'Can I use a freelancer for design and an agency for advertising?',
+        a: 'Yes, and many brands do. Make sure the two talk: the ad team should know which images and A+ modules are being tested, and the designer should see which search terms and audiences the ads target.',
+      },
+      {
+        q: 'How do I check whether a designer understands my category?',
+        a: 'Ask to see finished listings in your category or a close one, and ask them to explain why each image is in the order it is. Someone who understands the category will talk about buyer questions, not just style.',
+      },
+    ],
+  },
+  {
     slug: 'shoe-polish-carousel-case-study',
     title: 'How I Created the Full Carousel for Eagle Shoe Care Shoe Polish',
     category: 'Case Study',
