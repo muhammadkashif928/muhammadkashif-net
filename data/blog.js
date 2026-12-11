@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'leather-boot-care-kit-carousel-case-study',
+    title: 'How I Created the Full Carousel for Eagle Shoe Care Leather Care Kit',
+    category: 'Case Study',
+    date: 'December 11, 2026',
+    publishedAt: '2026-12-11T12:42:44+08:00',
+    updatedAt: '2026-12-11T12:42:44+08:00',
+    image: '/images/blog/leather-boot-care-kit-carousel-case-study.jpg',
+    imageAlt: 'Eagle Leather Care Kit box with an open tin of mink oil, a grey microfiber cloth and a horsehair brush on a wooden bench, a faded grey western boot and a deep black one behind',
+    imageCaption: 'From the Eagle Shoe Care leather care kit carousel, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I turned a five-piece leather boot care kit into a six-slide vertical carousel: one western boot, four numbered steps and a clear job for every piece.',
+    tags: ['Social Carousel', 'Leather Care', 'Boot Care Kit', 'Case Study'],
+    faqs: [
+      {
+        q: 'How do you design a carousel for a multi-piece leather care kit?',
+        a: 'Give every piece a job the buyer can see. Show the whole kit next to a before-and-after on the first slide, then one numbered step per action, using the same boot throughout. The buyer should finish the carousel knowing what each item in the box is for and in what order to use it.',
+      },
+      {
+        q: 'In what order should saddle soap and mink oil be shown?',
+        a: 'In the order the routine uses them. In this carousel the boot is brushed, cleaned with a saddle soap lather, wiped down, and only then treated with mink oil using the applicator pad. Showing the two tins at different points makes it clear they do different jobs rather than being two versions of the same thing.',
+      },
+      {
+        q: 'Why put the headline on the left in a vertical boot carousel?',
+        a: 'A tall western boot fills most of a 9:16 frame. Moving the headline and supporting copy to the left on the step slides lets the boot shaft run to the top of the frame without the text sitting on top of it.',
+      },
+      {
+        q: 'Can the same carousel be used as Amazon listing images?',
+        a: 'The story can, but the layouts usually need rebuilding, because Amazon secondary images are typically square. The structure of result first, then one step per tool, then the finished pair with the box, translates well into an Amazon image set.',
+      },
+    ],
+  },
+  {
     slug: 'amazon-listing-designer-vs-agency',
     title: 'How I Compare an Amazon Listing Designer vs Agency: An Honest Guide',
     category: 'Hiring a Designer',
