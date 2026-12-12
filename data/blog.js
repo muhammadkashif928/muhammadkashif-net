@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'leather-restoration-kit-amazon-listing-case-study',
+    title: 'How I Created the Full Infographic Set for Leather Hero Restoration Kit',
+    category: 'Case Study',
+    date: 'December 12, 2026',
+    publishedAt: '2026-12-12T19:57:40+08:00',
+    updatedAt: '2026-12-12T19:57:40+08:00',
+    image: '/images/blog/leather-restoration-kit-amazon-listing-case-study.jpg',
+    imageAlt: 'A black leather sofa split down the middle: cracked and faded leather on the left, restored deep black leather on the right',
+    imageCaption: 'From the Leather Hero restoration kit listing, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed an eleven-image Amazon listing for Leather Hero\'s six-piece black leather restoration kit: a countable main image, honest proof and a routine.',
+    tags: ['Amazon Listing Design', 'Leather Care', 'Leather Restoration', 'Case Study'],
+    faqs: [
+      {
+        q: 'How should a leather restoration kit main image be laid out?',
+        a: 'Lay the pieces out so a shopper can count them at thumbnail size. In a kit, the contents are the value. For Leather Hero I led with a spread layout where the cleaner, restorer, mink oil and tools each have space, and kept a tighter grouping as the A/B challenger.',
+      },
+      {
+        q: 'Are before and after images allowed on Amazon for leather care products?',
+        a: 'They are commonly used in secondary images, not the main image. Keep them honest: the same item, the same angle and the same light on both sides, so the only change is the result of the product. Avoid claims the image cannot support.',
+      },
+      {
+        q: 'How many images should a leather care kit listing have?',
+        a: 'Enough to show the contents, the proof, the routine and the uses, with one job per image. Leather Hero\'s restoration kit set uses eleven images, including two main image candidates, because a six-piece kit has more to explain than a single bottle.',
+      },
+      {
+        q: 'Should a furniture leather kit show bags and shoes too?',
+        a: 'Only if the product is meant for them. This kit is formulated for finished leather furniture, so the set includes a bag before and after for proof, then dedicates a full image to sofas, recliners, dining chairs and ottomans.',
+      },
+    ],
+  },
+  {
     slug: 'leather-boot-care-kit-carousel-case-study',
     title: 'How I Created the Full Carousel for Eagle Shoe Care Leather Care Kit',
     category: 'Case Study',
