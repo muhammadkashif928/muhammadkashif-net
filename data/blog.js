@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'shoe-care-shopify-store-case-study',
+    title: 'How I Built a Custom Shopify Store for Eagle Shoe Care',
+    category: 'Case Study',
+    date: 'December 14, 2026',
+    publishedAt: '2026-12-14T04:18:16+08:00',
+    updatedAt: '2026-12-14T04:18:16+08:00',
+    image: '/images/blog/shoe-care-shopify-store-case-study.jpg',
+    imageAlt: 'Eagle Shoe Care homepage hero: a Leather Care Kit box, a tin of mink oil, a brush and a black leather boot beaded with water on a dark surface',
+    imageCaption: 'From the Eagle Shoe Care Shopify store, shown with the client\'s permission.',
+    service: 'custom-website',
+    excerpt: 'How I designed and built a custom Shopify theme for Eagle Shoe Care that sells to shoppers through Amazon and signs up the shops that stock the range.',
+    tags: ['Shopify Design', 'Shoe Care', 'B2B Wholesale'],
+    faqs: [
+      {
+        q: 'Can a Shopify store send shoppers to Amazon instead of checking out?',
+        a: 'Yes. On the Eagle Shoe Care store, retail products link straight to their Amazon listing, so shoppers get Prime delivery and the brand keeps one place to fulfill retail orders. The same store still handles wholesale accounts directly.',
+      },
+      {
+        q: 'How do you add B2B wholesale to a Shopify store?',
+        a: 'For Eagle I built a wholesale application page with a resale certificate upload and the trade terms shown beside the form, using Shopify Forms. Approved retailers get a wholesale sign-in where they see their own pricing and place orders on the same site shoppers use.',
+      },
+      {
+        q: 'Why build a custom Shopify theme instead of buying one?',
+        a: 'A bought theme is built for an average store. Eagle needed a product finder, before-and-after sliders, collections grouped by job, and a wholesale path that is as visible as the retail one. Building the theme from scratch meant every section fit the brand and the range rather than being worked around.',
+      },
+      {
+        q: 'What should a shoe care brand\'s website include?',
+        a: 'A way to find the right product for the material and the job, visual proof of results, care guides that answer the questions buyers search for, and, if you sell to retailers, a clear route to a wholesale account. A phone layout designed in its own right matters just as much.',
+      },
+    ],
+  },
+  {
     slug: 'leather-restoration-kit-amazon-listing-case-study',
     title: 'How I Created the Full Infographic Set for Leather Hero Restoration Kit',
     category: 'Case Study',
