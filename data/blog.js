@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'leather-cleaner-conditioner-carousel-case-study',
+    title: 'How I Created the Leather Hero Cleaner and Conditioner Carousel',
+    category: 'Case Study',
+    date: 'December 15, 2026',
+    publishedAt: '2026-12-15T15:00:13+08:00',
+    updatedAt: '2026-12-15T15:00:13+08:00',
+    image: '/images/blog/leather-cleaner-conditioner-carousel-case-study.jpg',
+    imageAlt: 'Leather Hero Leather Cleaner spray bottle and Leather Conditioner bottle lying on a beige leather car seat beside a grey microfiber towel',
+    imageCaption: 'From the Leather Hero leather care kit carousel, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed a seven-slide vertical carousel for a two-step leather cleaner and conditioner kit, told on one car seat from dirty to clean.',
+    tags: ['Social Carousel', 'Leather Care', 'Leather Conditioner', 'Case Study'],
+    faqs: [
+      {
+        q: 'How do you show a two-step leather cleaner and conditioner in images?',
+        a: 'Show them as a routine rather than two bottles. Clean first, on a surface that is visibly dirty, and let the buyer see the clean result before the conditioner appears. Then show the conditioner on the clean surface. The order of the slides teaches the order of use.',
+      },
+      {
+        q: 'What is a good subject for a leather care carousel?',
+        a: 'One real item the buyer owns and worries about. For this kit I used a beige leather car seat, because light leather shows dirt clearly and car seats are named on the label. Using the same seat on every slide makes the final before-and-after read as the result of the steps.',
+      },
+      {
+        q: 'Should a leather care carousel include a what\'s-in-the-box slide?',
+        a: 'For a kit, yes. A slide that shows every item with a checklist tells the buyer nothing else needs to be bought. In this carousel it comes second, straight after the promise, so the buyer knows what they are getting before the routine starts.',
+      },
+      {
+        q: 'Where should text go on a vertical carousel slide?',
+        a: 'Wherever the subject is not. On the cover of this carousel the headline sits at the top above the bottles. On the step slides, where hands and the seat fill the upper part of the frame, the step badge, headline and instruction moved to the bottom.',
+      },
+    ],
+  },
+  {
     slug: 'shoe-care-shopify-store-case-study',
     title: 'How I Built a Custom Shopify Store for Eagle Shoe Care',
     category: 'Case Study',
