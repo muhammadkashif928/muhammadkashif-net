@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'purse-cleaner-conditioner-amazon-listing-case-study',
+    title: 'How I Created the Full Infographic Set for Leather Hero Purse Care Kit',
+    category: 'Case Study',
+    date: 'December 16, 2026',
+    publishedAt: '2026-12-16T22:49:31+08:00',
+    updatedAt: '2026-12-16T22:49:31+08:00',
+    image: '/images/blog/purse-cleaner-conditioner-amazon-listing-case-study.jpg',
+    imageAlt: 'A brown leather crossbody bag split down the middle: cracked and faded on the left, deep and supple on the right',
+    imageCaption: 'From the Leather Hero purse care kit listing, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed an eight-image Amazon listing for Leather Hero\'s purse cleaner and conditioner kit, from the main image decision to the before and after.',
+    tags: ['Amazon Listing Design', 'Leather Care', 'Handbag Care', 'Case Study'],
+    faqs: [
+      {
+        q: 'Can a purse cleaner main image show a handbag?',
+        a: 'The main image must be on pure white and should make clear what the buyer receives. A bag behind the products gives context, but it should not hide or crowd the kit. For Leather Hero the bag sits behind all four pieces, which still read at thumbnail size, and a product-only version was kept as the A/B challenger.',
+      },
+      {
+        q: 'What images should a leather purse care listing include?',
+        a: 'A main image that says purse care at a glance, one image each for cleaning and conditioning, an honest before and after, the included accessories, the formula, and the range of bags it suits. That is the eight-image set I designed for this kit.',
+      },
+      {
+        q: 'How do you make a before and after believable for leather bags?',
+        a: 'Use one bag, split down the middle, in one frame. Same light, same angle, same hardware. Here the metal clasp is the only thing that stays unchanged, which helps the viewer trust that the leather is what changed.',
+      },
+      {
+        q: 'Should included cloths and pads get their own listing image?',
+        a: 'Yes, if they are in the box. A dedicated image tells the buyer they will not need to buy applicators separately, and it makes the accessories part of the value instead of an afterthought.',
+      },
+    ],
+  },
+  {
     slug: 'leather-cleaner-conditioner-carousel-case-study',
     title: 'How I Created the Leather Hero Cleaner and Conditioner Carousel',
     category: 'Case Study',
