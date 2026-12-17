@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'leather-care-brand-website-case-study',
+    title: 'How I Designed and Built the Leather Hero Brand Website',
+    category: 'Case Study',
+    date: 'December 18, 2026',
+    publishedAt: '2026-12-18T00:54:10+08:00',
+    updatedAt: '2026-12-18T00:54:10+08:00',
+    image: '/images/blog/leather-care-brand-website-case-study.jpg',
+    imageAlt: 'Leather Hero homepage with a Premium Leather Care and Restoration Products headline above a suede protector spray bottle and a brown suede sneaker',
+    imageCaption: 'From the Leather Hero website, shown with the client\'s permission.',
+    service: 'custom-website',
+    excerpt: 'How I designed and built an 89-page website for Leather Hero, an Amazon leather care brand, where every product ends in one tracked Buy at Amazon button.',
+    tags: ['Website Design', 'Leather Care', 'Amazon Sellers'],
+    faqs: [
+      {
+        q: 'Does an Amazon seller need its own website?',
+        a: 'Not to sell, but it helps the brand. Leather Hero had strong Amazon listings and nowhere of its own to send customers from packaging, social posts or search, and nowhere to explain the full range. The website gives it that home while still sending every purchase to Amazon.',
+      },
+      {
+        q: 'How can a brand website send buyers to Amazon and track them?',
+        a: 'Each product\'s Buy at Amazon button on the Leather Hero site goes straight to the matching Amazon listing through an Amazon Attribution link. That lets the brand see which pages send buyers to Amazon, instead of the website being a dead end in its reporting.',
+      },
+      {
+        q: 'Should a leather care brand use Shopify or a custom build?',
+        a: 'It depends on where orders happen. Leather Hero does not check out on its own site, so it did not need a store platform. I built it in Next.js and hosted it on Vercel for speed and full design control. For Eagle Shoe Care, which takes wholesale orders on its site, I used a custom Shopify theme instead.',
+      },
+      {
+        q: 'What pages should a leather care brand website have?',
+        a: 'At minimum, product pages with clear how-to-use information, a shop with categories and search, care guides that answer the questions buyers search for, a brand story, and contact and wholesale forms. Leather Hero\'s site has all of these across 89 pages.',
+      },
+    ],
+  },
+  {
     slug: 'purse-cleaner-conditioner-amazon-listing-case-study',
     title: 'How I Created the Full Infographic Set for Leather Hero Purse Care Kit',
     category: 'Case Study',
