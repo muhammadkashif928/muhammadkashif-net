@@ -1,5 +1,41 @@
 export const blogPosts = [
   {
+    slug: 'leather-furniture-salve-amazon-listing-case-study',
+    title: 'How I Created the Full Infographic Set for Leather Hero Furniture Salve',
+    category: 'Case Study',
+    date: 'December 19, 2026',
+    publishedAt: '2026-12-19T03:14:13+08:00',
+    updatedAt: '2026-12-19T03:14:13+08:00',
+    image: '/images/blog/leather-furniture-salve-amazon-listing-case-study.jpg',
+    imageAlt: 'Leather Hero Furniture Salve being brushed onto a brown leather sofa cushion, with a magnified inset showing the salve soaking into the leather grain',
+    imageCaption: 'From the Leather Hero Furniture Salve listing, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I rebuilt a four-image leather and wood furniture salve listing into a ten-image Amazon set led by before-and-after proof and real furniture settings.',
+    tags: ['Leather Care', 'Amazon Listing Design', 'Before and After Images'],
+    faqs: [
+      {
+        q: 'What images should a leather furniture conditioner listing have on Amazon?',
+        a: 'A clean white main image, then images that answer the buyer\'s questions in order: what the product does, whether it really works, what is in the box, proof on real furniture, which surfaces it suits, what it is made of, and how hard it is to use. In this set each of those questions got its own slot.',
+      },
+      {
+        q: 'Are before-and-after images allowed on Amazon?',
+        a: 'Yes in secondary images, as long as they are honest. The safest way to make them believable is to keep everything identical on both sides — the same object, the same light, the same angle — so the finish is the only thing that changes. Keep them off the main image, which has to show the product on a white background.',
+      },
+      {
+        q: 'How do you show that a leather conditioner penetrates the leather?',
+        a: 'You cannot photograph it, so I drew it. A magnified cut-away inset, placed inside a real photo of the salve being brushed onto a sofa cushion, shows the product moving down into the grain. The wider frame keeps it grounded in actual use instead of looking like a diagram in a vacuum.',
+      },
+      {
+        q: 'Should a furniture care listing use all of its image slots?',
+        a: 'In most cases, yes. This listing originally ran four images, two of which repeated the same benefit list. Each empty or repeated slot is a buyer question left unanswered, so the redesign filled ten slots, each with a different job.',
+      },
+      {
+        q: 'Did the new images change sales for Leather Hero?',
+        a: 'Leather Hero reported traffic up 75% and sales up 50% in the 90 days after the new set went live. Those are the brand\'s own figures, and other factors such as price, reviews and advertising also affect a listing over that time.',
+      },
+    ],
+  },
+  {
     slug: 'leather-care-brand-website-case-study',
     title: 'How I Designed and Built the Leather Hero Brand Website',
     category: 'Case Study',
