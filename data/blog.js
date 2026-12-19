@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'disposable-foot-socks-amazon-listing-case-study',
+    title: 'How I Created the Full Infographic Set for Disposable Foot Socks',
+    category: 'Case Study',
+    date: 'December 20, 2026',
+    publishedAt: '2026-12-20T03:16:04+08:00',
+    updatedAt: '2026-12-20T03:16:04+08:00',
+    image: '/images/blog/disposable-foot-socks-amazon-listing-case-study.jpg',
+    imageAlt: 'A hand pulling a sheer beige try-on sock out of a red 144 count Foot Socks dispenser box, like a tissue',
+    imageCaption: 'From a private-label brand\'s disposable foot socks listing, shown with the client\'s permission.',
+    service: 'full-listing-design',
+    excerpt: 'How I designed a full Amazon listing set for a 144-count box of disposable try-on foot socks: three main image candidates and one buyer question per slot.',
+    tags: ['Footwear Accessories', 'Amazon Listing Design', 'Amazon Main Image'],
+    faqs: [
+      {
+        q: 'What should the main image show for disposable foot socks on Amazon?',
+        a: 'Only what ships. In this listing the main image is the dispenser box on pure white with a few socks spilling from the opening, so the pack, the count and the product are readable at thumbnail size. Feet and hands are not in the box, so I moved those shots to the next two slots.',
+      },
+      {
+        q: 'How do you make a commodity product like try-on socks stand out?',
+        a: 'Show the things buyers actually worry about instead of another flat photo of a beige sock: how it looks on, whether it stretches to fit, whether it is hygienic and breathable, what else it can be used for, and whether a large box is worth it. Each of those became its own image.',
+      },
+      {
+        q: 'Who buys disposable foot socks?',
+        a: 'Shoe stores, spas, nail salons and households buy them by the box. The listing speaks to all of them: one slot shows shoe try-ons, spa use, fruit protection and a hair net, and the knit version adds a slot aimed at clinics and spas.',
+      },
+      {
+        q: 'Can one listing design be reused for a product variation?',
+        a: 'Yes. For the knit version of the sock I rebuilt the same listing with the same slots in the same order, swapping in knit fabric, plus a closing slot for clinics and spas. Buyers comparing the two versions see a consistent set.',
+      },
+    ],
+  },
+  {
     slug: 'leather-furniture-salve-amazon-listing-case-study',
     title: 'How I Created the Full Infographic Set for Leather Hero Furniture Salve',
     category: 'Case Study',
