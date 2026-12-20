@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'footwear-company-website-case-study',
+    title: 'How I Built the Designer Trends Inc. Website for a Footwear Group',
+    category: 'Case Study',
+    date: 'December 21, 2026',
+    publishedAt: '2026-12-21T06:46:49+08:00',
+    updatedAt: '2026-12-21T06:46:49+08:00',
+    image: '/images/blog/footwear-company-website-case-study.jpg',
+    imageAlt: 'Designer Trends Inc. homepage hero: Preserving Quality, Defining Trends, over a glass office building with the company logo and a wholesale announcement bar',
+    imageCaption: 'From the Designer Trends Inc. website, shown with the client\'s permission.',
+    service: 'custom-website',
+    excerpt: 'How I designed and built a custom Next.js company website for the footwear and leather care group behind Eagle, Leather Hero, Fiammé and ToeArmor.',
+    tags: ['Website Design', 'Footwear', 'Leather Care', 'Next.js'],
+    faqs: [
+      {
+        q: 'Does a footwear or shoe care brand need its own website if it already sells on Amazon?',
+        a: 'Shoppers can buy on a marketplace, but retailers, distributors and press want to see the company behind the products. A company website gives them one place to learn who you are, see every brand you own and get in touch about wholesale. That is the audience the Designer Trends Inc. site was built for.',
+      },
+      {
+        q: 'Why build a company website in Next.js instead of using a template?',
+        a: 'A template decides your layout for you. With a custom Next.js build, every section is designed for your content, pages are fast, and you avoid a heavy plugin stack. For Designer Trends Inc. that meant a Brands page shaped around four specific brands and a contact form built around wholesale inquiries.',
+      },
+      {
+        q: 'How do you present several brands on one corporate website?',
+        a: 'Give each brand its own section with its own story, product range and store link, and keep the company frame around them consistent. On this site the Brands page and a homepage spotlight do that for Eagle, Leather Hero, Fiammé and ToeArmor.',
+      },
+      {
+        q: 'Can a company website include a blog for search?',
+        a: 'Yes. This site launched with a News and Insights section of 36 shoe care and leather care articles, each tied back to the brands, alongside a full sitemap and clean URLs.',
+      },
+    ],
+  },
+  {
     slug: 'disposable-foot-socks-amazon-listing-case-study',
     title: 'How I Created the Full Infographic Set for Disposable Foot Socks',
     category: 'Case Study',
