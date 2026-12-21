@@ -2,7 +2,9 @@ import ButtonWater from '@/components/lx/ButtonWater'
 import HeroWater from '@/components/lx/HeroWater'
 import LxShell from '@/components/lx/LxShell'
 import { Icon, Pill, Stars } from '@/components/lx/Icons'
-import { ServiceRows, FEATURED, PORTFOLIO_ONLY, WORK_CATEGORIES, VIDEO_CATEGORY } from '@/components/lx/Sections'
+import { SecHead, ServiceRows, FEATURED, PORTFOLIO_ONLY, WORK_CATEGORIES, VIDEO_CATEGORY } from '@/components/lx/Sections'
+import Wallpapers from '@/components/lx/Wallpapers'
+import { wallpapers } from '@/data/wallpapers'
 import HireMonth from '@/components/lx/HireMonth'
 import { hireMonth } from '@/data/hire-month'
 import WorkCats from '@/components/lx/WorkCats'
@@ -150,6 +152,14 @@ export default function Home() {
             <li className="rv" style={{ '--rd': '240ms' }}><div className="tile tile--dark" aria-label="then"><Icon name="arrow" /></div></li>
             <li className="rv" style={{ '--rd': '360ms' }}><div className="tile tile--ghost">Sold</div></li>
           </ul>
+        </section>
+
+        {/* Product wallpapers */}
+        <section className="section walls" id="wallpapers">
+          <div className="shell">
+            <SecHead eyebrow="Product wallpapers" title="Made to fill the screen." lead="Product scenes I created for Eagle Shoe Care, from the full range on one bench to a single boot being polished." />
+            <div className="rv" style={{ '--ry': '20px' }}><Wallpapers items={wallpapers} /></div>
+          </div>
         </section>
 
         <HireMonth />

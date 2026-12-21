@@ -110,7 +110,7 @@ Hire Muhammad for one month at a flat $3,500 USD (https://muhammadkashif.net/hir
 
 | Project | URL | Description |
 |---------|-----|-------------|
-| AI Product Ad Videos | https://muhammadkashif.net/ai-ad-videos/ | Seven short AI-made product ad videos for Eagle Shoe Care, Leather Hero and Fiamme (boot care kit, mink oil, saddle soap, suede protector, suede and nubuck kit, purse care kit) |
+| AI Product Ad Videos | https://muhammadkashif.net/ai-ad-videos/ | Eight short AI-made product ad videos for Eagle Shoe Care, Leather Hero and Fiamme (blue coastal mahjong mat, boot care kit, mink oil, saddle soap, suede protector, suede and nubuck kit, purse care kit) |
 | Ventara ONE — Online Store | https://muhammadkashif.net/portfolio/ventara-one-website/ | Custom-coded online store for groceries and everyday essentials shipped from Chicago, with 13 departments, 165 products and Stripe checkout |
 | Designer Trends Inc. — Company Website | https://muhammadkashif.net/portfolio/designer-trends-inc-website/ | Fully custom Next.js company website for a footwear and leather-care brand group, built to bring in wholesale and distribution partners |
 | Eagle Shoe Care — Shoe Polish Carousel | https://muhammadkashif.net/portfolio/eagle-shoe-polish-carousel/ | Five-slide 9:16 lifestyle carousel for a black wax shoe polish, from the before-and-after through apply, dry and buff to the finished boots |

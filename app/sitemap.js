@@ -30,7 +30,7 @@ export default function sitemap() {
   ]
 
   const portfolioRoutes = [
-    route('/ai-ad-videos/', 'monthly', 0.9, '2026-11-24'),
+    route('/ai-ad-videos/', 'monthly', 0.9, '2026-12-22'),
     route('/portfolio/ventara-one-website/', 'monthly', 0.9, '2026-11-24'),
     route('/portfolio/designer-trends-inc-website/', 'monthly', 0.9, '2026-11-24'),
     route('/portfolio/eagle-shoe-polish-carousel/', 'monthly', 0.9, '2026-12-09'),

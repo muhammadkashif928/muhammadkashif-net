@@ -2,6 +2,14 @@
 // as <slug>.mp4 (1080p web encode) and <slug>.jpg (poster frame).
 export const adVideos = [
   {
+    slug: 'fiamme-blue-coastal-mahjong-mat',
+    brand: 'Fiamme',
+    title: 'Blue Coastal Mahjong Mat',
+    text: 'The mat unrolls to show its flamingos, flowers and sailboats, then the reasons to buy: quiet tiles, a cushioned base, a wipe-clean surface and a storage bag.',
+    seconds: 40,
+    uploaded: '2026-12-22T09:00:00+08:00',
+  },
+  {
     slug: 'eagle-leather-boot-care-kit',
     brand: 'Eagle Shoe Care',
     title: 'Leather Boot Care Kit',

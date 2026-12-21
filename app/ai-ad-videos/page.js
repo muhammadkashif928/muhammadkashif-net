@@ -37,7 +37,7 @@ const listJsonLd = {
         description: v.text,
         thumbnailUrl: absoluteUrl(`/videos/ads/${v.slug}.jpg`),
         contentUrl: absoluteUrl(`/videos/ads/${v.slug}.mp4`),
-        uploadDate: '2026-11-24T09:00:00+08:00',
+        uploadDate: v.uploaded || '2026-11-24T09:00:00+08:00',
         duration: `PT${v.seconds}S`,
       },
     })),
@@ -54,7 +54,7 @@ export default function AiAdVideos() {
           crumb={[{ label: 'Portfolio', href: '/my-portfolio/' }, { label: 'AI ad videos' }]}
           path="/ai-ad-videos/"
           lines={['AI ad videos.', 'Product first.']}
-          lead="Short product ads made with AI video tools for leather and shoe-care brands. Each one follows the same order a shopper thinks in: the problem, the product, how to use it, and the result."
+          lead="Short product ads made with AI video tools for leather care, shoe care and home brands. Each one follows the same order a shopper thinks in: the problem, the product, how to use it, and the result."
           aside={<Facts items={[
             ['Videos', `${all.length} ads`],
             ['Brands', 'Eagle · Leather Hero · Fiamme'],
