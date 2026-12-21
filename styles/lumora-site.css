@@ -9,7 +9,7 @@
 
 /* Onest comes from next/font (LxShell sets --font-onest). overflow-x: clip, not
    hidden, so position: sticky inside the page keeps working. */
-.lx { font-family: var(--font-onest), 'Onest', sans-serif; overflow-x: clip; }
+.lx { font-family: var(--font-onest-arrows), var(--font-onest), 'Onest', sans-serif; overflow-x: clip; }
 
 /* The design gives the loader, menu and modal display:flex, which would beat the
    browser's own [hidden] rule; hidden must always win. */

@@ -5,7 +5,7 @@
 import HeroWater from '@/components/lx/HeroWater'
 import { useEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
-import { Onest } from 'next/font/google'
+import localFont from 'next/font/local'
 import { startLumora } from '@/lib/lumora/runtime'
 import { services } from '@/data/services'
 import { servicePresentation } from '@/data/service-presentation'
@@ -15,7 +15,10 @@ import ContactFields from './ContactFields'
 import '@/styles/lumora.css'
 import '@/styles/lumora-site.css'
 
-const onest = Onest({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-onest', display: 'swap' })
+// Onest (variable, latin) is stored in the repo so builds never depend on Google Fonts being reachable.
+const onest = localFont({ src: '../../app/fonts/onest-latin.woff2', weight: '400 700', variable: '--font-onest', display: 'swap' })
+// Arrows live in a separate Onest file; the unicode-range keeps it to those characters.
+const onestArrows = localFont({ src: '../../app/fonts/onest-symbols.woff2', weight: '400 700', variable: '--font-onest-arrows', display: 'swap', preload: false, adjustFontFallback: false, declarations: [{ prop: 'unicode-range', value: 'U+2190, U+2192, U+2194-2199' }] })
 
 export const NAV = [
   { label: 'Home', href: '/' },
@@ -45,7 +48,7 @@ export default function LxShell({ children }) {
   useEffect(() => startLumora(root.current), [pathname])
 
   return (
-    <div ref={root} className={`lx ${onest.variable}`}>
+    <div ref={root} className={`lx ${onest.variable} ${onestArrows.variable}`}>
       <Sprite />
 
       {/* Intro loader (once per visit) */}
