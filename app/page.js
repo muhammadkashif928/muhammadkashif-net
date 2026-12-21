@@ -19,10 +19,11 @@ export const metadata = createMetadata({
   imageAlt: 'Muhammad Kashif — E-commerce Creative Designer for Amazon and Shopify brands, in Kuching, Malaysia',
 })
 
+// [caption, title, portfolio thumbnail in public/images/lx/highlights/]
 const HIGHLIGHTS = [
-  ['Main images', 'Crafted to convert.', 'frame'],
-  ['Infographics', 'Benefits, made clear.', 'chart'],
-  ['A+ & Brand Stores', 'Designed to last.', 'store'],
+  ['Main images', 'Crafted to convert.', 'main-image'],
+  ['Infographics', 'Benefits, made clear.', 'infographic'],
+  ['A+ & Brand Stores', 'Designed to last.', 'brand-store'],
 ]
 const ALL_WORK = [...FEATURED, ...PORTFOLIO_ONLY]
 const WORK_CATS = [
@@ -69,7 +70,7 @@ export default function Home() {
                 <div className="hcard">
                   <div className="hcard__row" data-action="card-next" role="button" tabIndex={0} aria-label="Next highlight">
                     <div className="hcard__tile" aria-hidden="true">
-                      {HIGHLIGHTS.map(([cap, , icon], i) => <Icon key={cap} name={icon} className={`i hcard__ic${i === 0 ? ' is-active' : ''}`} />)}
+                      {HIGHLIGHTS.map(([cap, , img], i) => <img key={cap} src={`/images/lx/highlights/${img}.webp`} alt="" width="320" height="320" decoding="async" className={`hcard__ic${i === 0 ? ' is-active' : ''}`} />)}
                     </div>
                     <div className="hcard__panel">
                       <div className="hcard__slot" aria-live="polite">
@@ -153,14 +154,6 @@ export default function Home() {
           </ul>
         </section>
 
-        {/* Product wallpapers */}
-        <section className="section walls" id="wallpapers">
-          <div className="shell">
-            <SecHead eyebrow="Product wallpapers" title="Made to fill the screen." lead="Product scenes I created for Eagle Shoe Care, from the full range on one bench to a single boot being polished." />
-            <div className="rv" style={{ '--ry': '20px' }}><Wallpapers items={wallpapers} /></div>
-          </div>
-        </section>
-
         <HireMonth />
 
         {/* Selected work */}
@@ -187,6 +180,14 @@ export default function Home() {
             <div className="services__more rv">
               <Pill variant="outline" href="/services/">Scope, turnaround &amp; FAQ</Pill>
             </div>
+          </div>
+        </section>
+
+        {/* Product wallpapers */}
+        <section className="section walls" id="wallpapers">
+          <div className="shell">
+            <SecHead eyebrow="Product wallpapers" title="Made to fill the screen." lead="Product scenes I created for Eagle Shoe Care, from the full range on one bench to a single boot being polished." />
+            <div className="rv" style={{ '--ry': '20px' }}><Wallpapers items={wallpapers} /></div>
           </div>
         </section>
 
