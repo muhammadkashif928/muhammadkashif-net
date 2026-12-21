@@ -19,7 +19,7 @@ export default function HireMonth() {
             </ol>
           </div>
           <figure className="hirem__card hirem__photo rv" style={{ '--rd': '90ms' }}>
-            <img src="/images/profile-2026-800.webp" alt="Muhammad Kashif in a beige cap, round glasses and an olive shirt" width="800" height="999" loading="lazy" decoding="async" />
+            <img src="/images/hire-portrait-650.webp" alt="Muhammad Kashif in a beige cap, glasses and a white polo shirt with a black crossbody bag, on a lit bridge at night" width="650" height="1056" loading="lazy" decoding="async" />
             <figcaption>Available for new projects</figcaption>
           </figure>
           <div className="hirem__card hirem__offer rv" style={{ '--rd': '180ms' }}>
