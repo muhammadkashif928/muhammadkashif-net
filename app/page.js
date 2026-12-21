@@ -1,4 +1,3 @@
-import ButtonWater from '@/components/lx/ButtonWater'
 import HeroWater from '@/components/lx/HeroWater'
 import LxShell from '@/components/lx/LxShell'
 import { Icon, Pill, Stars } from '@/components/lx/Icons'
@@ -57,11 +56,11 @@ export default function Home() {
                 <span className="rating__txt">200+ products designed</span>
               </div>
               <div className="ctas rv" data-gate="" style={{ '--ry': '10px', '--rd': '750ms' }}>
-                <Pill variant="dark" className="has-water" data-go="contact"><ButtonWater />Get a project quote</Pill>
-                <Pill variant="outline" className="has-water" arrow={null} data-go="work"><ButtonWater />See the work</Pill>
+                <Pill variant="dark" data-go="contact">Get a project quote</Pill>
+                <Pill variant="outline" arrow={null} data-go="work">See the work</Pill>
               </div>
               <div className="rv" data-gate="" style={{ '--ry': '10px', '--rd': '850ms' }}>
-                <a className="hire-chip has-water" href={hireMonth.path}><ButtonWater />Hire me for one month · {hireMonth.price}<Icon name="arrow-ur" /></a>
+                <a className="hire-chip" href={hireMonth.path}>Hire me for one month · {hireMonth.price}<Icon name="arrow-ur" /></a>
               </div>
             </div>
 

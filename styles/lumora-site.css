@@ -942,31 +942,6 @@ html:has(.lx) body.noise::before { display: none; }
 @media (min-width: 1024px) { .lx .mwork { grid-template-columns: repeat(3, 1fr); } }
 .lx .navm__bottom .hire-chip { align-self: flex-start; text-transform: none; letter-spacing: 0; }
 
-/* Water sealed inside the hero buttons (components/lx/ButtonWater.jsx).
-   Reduced motion: the global .lx rule stops the animation and leaves still water. */
-.lx .pill.has-water .pill__in, .lx .hire-chip.has-water { position: relative; isolation: isolate; }
-.lx .has-water { --water: rgba(112,178,212,.34); --water-back: rgba(112,178,212,.2); --bub: rgba(214,240,252,.6); }
-.lx .pill--outline.has-water { --water: rgba(255,255,255,.4); --water-back: rgba(255,255,255,.28); --bub: rgba(30,70,90,.4); }
-.lx .hire-chip.has-water { --water: rgba(62,24,2,.4); --water-back: rgba(62,24,2,.28); --bub: rgba(255,222,196,.6); }
-.lx .bwater { position: absolute; inset: 0; z-index: -1; overflow: hidden; border-radius: inherit; pointer-events: none; }
-.lx .bwater__tilt { position: absolute; inset: 0 -10%; animation: bw-tilt 7s ease-in-out infinite; }
-.lx .bwater__wave { position: absolute; left: 0; top: 38%; width: 200%; height: 130%; max-width: none; fill: var(--water); animation: bw-flow 6s linear infinite; }
-.lx .bwater__wave--back { top: 28%; fill: var(--water-back); animation: bw-flow 9s linear infinite reverse; }
-.lx .bwater__drift { position: absolute; inset: 0; animation: bw-drift 13s ease-in-out infinite alternate; }
-.lx .bwater__bub { position: absolute; left: 14%; top: 56%; width: .5rem; height: .5rem; border: 1px solid var(--bub); border-radius: 9999px; background: radial-gradient(circle at 32% 30%, var(--bub) 0 18%, transparent 42%); animation: bw-bob 3.4s ease-in-out infinite alternate; }
-.lx .bwater__drift:nth-of-type(2) { animation-duration: 17s; animation-delay: -6s; }
-.lx .bwater__drift:nth-of-type(2) .bwater__bub { left: 34%; top: 70%; width: .3125rem; height: .3125rem; animation-duration: 2.6s; animation-delay: -1s; }
-.lx .bwater__drift:nth-of-type(3) { animation-duration: 15s; animation-delay: -11s; animation-direction: alternate-reverse; }
-.lx .bwater__drift:nth-of-type(3) .bwater__bub { left: 52%; top: 50%; width: .4375rem; height: .4375rem; animation-duration: 4.1s; animation-delay: -2s; }
-.lx .bwater__drift:nth-of-type(4) { animation-duration: 19s; animation-delay: -3s; }
-.lx .bwater__drift:nth-of-type(4) .bwater__bub { left: 68%; top: 72%; width: .25rem; height: .25rem; animation-duration: 3s; }
-.lx .bwater__drift:nth-of-type(5) { animation-duration: 14s; animation-delay: -9s; animation-direction: alternate-reverse; }
-.lx .bwater__drift:nth-of-type(5) .bwater__bub { left: 80%; top: 60%; width: .375rem; height: .375rem; animation-duration: 3.7s; animation-delay: -1.5s; }
-@keyframes bw-tilt { 0%, 100% { transform: rotate(-2.2deg) translateY(1px); } 50% { transform: rotate(2.2deg) translateY(-2px); } }
-@keyframes bw-flow { to { transform: translateX(-50%); } }
-@keyframes bw-drift { from { transform: translateX(-9%); } to { transform: translateX(11%); } }
-@keyframes bw-bob { from { transform: translateY(-3px); } to { transform: translateY(4px); } }
-
 /* Homepage wallpaper gallery (components/lx/Wallpapers.jsx) */
 .lx .walls { padding-block: 4rem 2rem; }
 .lx .wall { margin-top: 2.25rem; }
