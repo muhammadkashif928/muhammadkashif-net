@@ -1,9 +1,9 @@
 // The "hire me for one month" offer panel (homepage and /services/).
 // Price and copy come from data/hire-month.js; the full page is /hire-me/.
 import { Icon, Pill } from './Icons'
-import { hireMonth, monthExamples, monthSteps } from '@/data/hire-month'
+import { hireMonth, monthSteps } from '@/data/hire-month'
 
-const TERMS = ['One payment, no auto-renewal', 'You work directly with me', 'Any mix of the work below', 'Starts on the date we agree']
+const TERMS = ['One payment, no auto-renewal', 'You work directly with me', 'Any mix of my design services', 'Starts on the date we agree']
 
 export default function HireMonth() {
   return (
@@ -33,16 +33,6 @@ export default function HireMonth() {
             </div>
           </div>
         </div>
-        <ul className="hirem__work" aria-label="What the month can cover">
-          {monthExamples.map(([title, img, alt, href], i) => (
-            <li key={title} className="rv" style={{ '--rd': `${i * 60}ms` }}>
-              <a href={href}>
-                <span className="hirem__thumb"><img src={`/images/lx/hire/${img}.webp`} alt={alt} width="600" height="750" loading="lazy" decoding="async" /></span>
-                <span className="hirem__label">{title}<Icon name="arrow-ur" /></span>
-              </a>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   )
