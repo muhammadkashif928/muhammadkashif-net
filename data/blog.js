@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'custom-grocery-ecommerce-website-stripe-case-study',
+    title: 'How I Built Ventara ONE, a Grocery Store Website With Stripe Checkout',
+    category: 'Case Study',
+    date: 'December 22, 2026',
+    publishedAt: '2026-12-22T10:22:47+08:00',
+    updatedAt: '2026-12-22T10:22:47+08:00',
+    image: '/images/blog/custom-grocery-ecommerce-website-stripe-case-study.jpg',
+    imageAlt: 'Ventara Mart homepage hero: Your pantry, stocked and delivered, over spoons of spices, beside deals and gifting tiles and a Stripe secure checkout badge',
+    imageCaption: 'From the Ventara ONE website, shown with the client\'s permission.',
+    service: 'custom-website',
+    excerpt: 'How I designed and coded a custom online store for groceries and everyday essentials shipped from Chicago: 13 departments, 165 products and Stripe checkout.',
+    tags: ['Website Design', 'Ecommerce', 'Stripe Checkout', 'Online Store'],
+    faqs: [
+      {
+        q: 'Can a grocery store website be custom-coded instead of built on Shopify?',
+        a: 'Yes. Ventara Mart is designed and coded from scratch, with no marketplace theme or page builder, and takes payments through Stripe. A custom build lets every page be shaped around your catalog and your delivery rules rather than a theme\'s defaults.',
+      },
+      {
+        q: 'Which payment methods can a Stripe checkout accept?',
+        a: 'On this store, Stripe checkout takes Visa, Mastercard and American Express cards, plus Apple Pay and Google Pay. Product pages also carry a Buy it now shortcut next to Add to cart.',
+      },
+      {
+        q: 'How should an online store show shipping fees for bulky items?',
+        a: 'Show them on the product page, before the cart. On Ventara Mart a bulky item displays its per-unit delivery fee directly under the price, and the free-shipping threshold runs in the top bar on every page, so nothing appears for the first time at checkout.',
+      },
+      {
+        q: 'How do you organize a store with many unrelated product categories?',
+        a: 'Give every department a fixed place in the navigation and its own landing page. Here, a category bar, an all-categories menu and a search box sit on every page, and each department page has its own photo header, product count and sort menu.',
+      },
+    ],
+  },
+  {
     slug: 'footwear-company-website-case-study',
     title: 'How I Built the Designer Trends Inc. Website for a Footwear Group',
     category: 'Case Study',
