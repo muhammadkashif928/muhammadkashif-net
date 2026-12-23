@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'saas-website-design-case-study-tiktok-shop-analytics',
+    title: 'How I Built the Margilla Website for TikTok Shop Analytics',
+    category: 'Case Study',
+    date: 'December 23, 2026',
+    publishedAt: '2026-12-23T10:52:55+08:00',
+    updatedAt: '2026-12-23T10:52:55+08:00',
+    image: '/images/blog/saas-website-design-case-study-tiktok-shop-analytics.jpg',
+    imageAlt: 'Margilla homepage hero: Know what you actually keep, beside a screenshot of the profit dashboard and an orange starting-price tag',
+    imageCaption: 'From the Margilla website, shown with the client\'s permission.',
+    service: 'custom-website',
+    excerpt: 'How I designed and built the website for Margilla, a TikTok Shop profit tool: real dashboard screens, the price up front, a live demo and a free calculator.',
+    tags: ['Website Design', 'SaaS', 'TikTok Shop', 'React'],
+    faqs: [
+      {
+        q: 'Should a SaaS website show real product screenshots or mockups?',
+        a: 'Show the real product whenever you can. For a numbers product, buyers want to see the screens they will actually use. The Margilla homepage uses real dashboard screens in tabs, including profit tiles, a chart, a P&L, products and cost of goods, and a sales-by-state map.',
+      },
+      {
+        q: 'Should a SaaS startup put its price on the homepage?',
+        a: 'For a self-serve tool sold to small sellers, it usually helps to be upfront. Margilla shows its starting monthly price on the hero itself, and the pricing page lays out four plans with monthly or yearly billing, so nobody has to sign up to find out what it costs.',
+      },
+      {
+        q: 'What pages does a SaaS marketing website need?',
+        a: 'At minimum a homepage, pricing, a way to try or see the product, and sign-in and sign-up. Margilla\'s site has eleven public pages, including pricing, a live demo, news and guides, a free profit calculator and a tools comparison page.',
+      },
+      {
+        q: 'What is a good tech stack for a SaaS marketing website?',
+        a: 'One that your product team can maintain alongside the app. Margilla\'s site is a custom React web app built with TanStack and Tailwind CSS and runs on Cloudflare.',
+      },
+    ],
+  },
+  {
     slug: 'custom-grocery-ecommerce-website-stripe-case-study',
     title: 'How I Built Ventara ONE, a Grocery Store Website With Stripe Checkout',
     category: 'Case Study',
