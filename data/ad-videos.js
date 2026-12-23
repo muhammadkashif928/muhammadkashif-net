@@ -2,6 +2,14 @@
 // as <slug>.mp4 (1080p web encode) and <slug>.jpg (poster frame).
 export const adVideos = [
   {
+    slug: 'eagle-shoe-cream-kit',
+    brand: 'Eagle Shoe Care',
+    title: 'Shoe Cream Kit',
+    text: 'Dull, dry leather, then the cream, brush and cloth in three steps — load the brush, work it in, buff to a shine — the before and after, and the boots, bags and belts it also works on.',
+    seconds: 55,
+    uploaded: '2026-12-23T09:00:00+08:00',
+  },
+  {
     slug: 'fiamme-blue-coastal-mahjong-mat',
     brand: 'Fiamme',
     title: 'Blue Coastal Mahjong Mat',

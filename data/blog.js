@@ -64,6 +64,38 @@ export const blogPosts = [
     ],
   },
   {
+    slug: 'eagle-shoe-cream-ai-ad-video',
+    title: 'How I Made an AI Product Ad Video for the Eagle Shoe Care Shoe Cream Kit',
+    category: 'Case Study',
+    date: 'December 23, 2026',
+    publishedAt: '2026-12-23T14:55:00+08:00',
+    updatedAt: '2026-12-23T14:55:00+08:00',
+    image: '/images/blog/eagle-shoe-cream-ai-ad-video.jpg',
+    imageAlt: 'End card of the Eagle Shoe Cream Kit ad: the Eagle logo and Preserve What Matters beside the kit box, an open jar of black cream, a horsehair brush, a buffing cloth and a pair of shined cap-toe oxfords',
+    imageCaption: 'From the Eagle Shoe Care Shoe Cream Kit ad, shown with the client\'s permission.',
+    service: 'monthly-hire',
+    excerpt: 'How I planned and made a 55-second AI product ad video for the Eagle Shoe Care Shoe Cream Kit: dull leather, the kit, three steps, the before and after, and an end card.',
+    tags: ['AI Product Ad Video', 'Shoe Care', 'Eagle Shoe Care', 'Amazon Product Video'],
+    faqs: [
+      {
+        q: 'Can an AI product video keep the real packaging and label accurate?',
+        a: 'It can, but it takes checking every shot. Labels are where AI video most often goes wrong: letters warp, logos drift and colors shift between scenes. In the Eagle ad the jar lid, the box and the Shoe Cream wordmark had to read correctly in every shot, and only clips where they did made the final edit.',
+      },
+      {
+        q: 'How should a shoe care ad video be structured?',
+        a: 'In the order a shopper thinks: the problem, what is in the box, how to use it, the result, and what else it works on. The Eagle ad opens on dull, dry leather, shows the cream, brush and cloth, walks through three steps, then a before and after, and closes on boots, bags and belts.',
+      },
+      {
+        q: 'Do product ad videos need sound?',
+        a: 'They need to work without it. Most people watch shopping and social videos muted, so every step in this ad has a short on-screen caption, such as Load the Brush, Work It In and Buff to a Shine, and the story still makes sense with the sound off.',
+      },
+      {
+        q: 'Can the same video be used on Amazon and on social media?',
+        a: 'Usually, with small changes. Amazon listing videos cannot include prices, outside links or promotions, so the end card here is the brand and the kit only. For Meta or TikTok the same footage can be re-cut to a vertical frame, a shorter length and a call to action.',
+      },
+    ],
+  },
+  {
     slug: 'footwear-company-website-case-study',
     title: 'How I Built the Designer Trends Inc. Website for a Footwear Group',
     category: 'Case Study',
