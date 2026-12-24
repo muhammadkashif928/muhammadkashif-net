@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'internet-provider-website-design-case-study',
+    title: 'How I Built a Bilingual Website for Pak Tele Net Internet',
+    category: 'Case Study',
+    date: 'December 24, 2026',
+    publishedAt: '2026-12-24T19:55:04+08:00',
+    updatedAt: '2026-12-24T19:55:04+08:00',
+    image: '/images/blog/internet-provider-website-design-case-study.jpg',
+    imageAlt: 'Pak Tele Net homepage hero: Fast. Reliable. Unlimited. in English with an Urdu line below, over glowing orange fiber-optic strands',
+    imageCaption: 'From the Pak Tele Net website, shown with the client\'s permission.',
+    service: 'custom-website',
+    excerpt: 'How I designed and built a bilingual, phone-first website for a local fiber internet provider: speed packages, a coverage map, WhatsApp contact and bill pay.',
+    tags: ['Website Design', 'Local Business', 'Bilingual Website', 'React'],
+    faqs: [
+      {
+        q: 'What should an internet service provider\'s website include?',
+        a: 'The pages a prospective customer needs to decide and act: speed packages, a clear coverage area, how installation works, how to pay a bill, answers to common questions and a fast way to make contact. The Pak Tele Net homepage fits all of that on one scrolling page, with a separate Pay Bill page behind it.',
+      },
+      {
+        q: 'How do you design a bilingual website without cluttering it?',
+        a: 'Pick the lines that carry the decision, such as headlines and calls to action, and set the second language directly beneath them in its own type style. On this site each key headline has an Urdu line in Nastaliq script under the English, so the page reads naturally in either language.',
+      },
+      {
+        q: 'Should a local service business use WhatsApp or text messaging as its main contact method?',
+        a: 'Use whatever channel your customers already use to ask questions. For Pak Tele Net that is WhatsApp, so the site has a floating WhatsApp button and a Start step 1 on WhatsApp call to action. For a US business, the same idea might mean text messaging or a tap-to-call button.',
+      },
+      {
+        q: 'How do you show a service area on a website?',
+        a: 'A map with the service radius drawn on it answers the question faster than a list of town names. This site shows a map with a 20 km circle around Burewala, so people can see whether their village is covered before they ask.',
+      },
+    ],
+  },
+  {
     slug: 'saas-website-design-case-study-tiktok-shop-analytics',
     title: 'How I Built the Margilla Website for TikTok Shop Analytics',
     category: 'Case Study',
