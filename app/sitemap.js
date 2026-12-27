@@ -3,7 +3,7 @@ import { services, monthlyHire } from '@/data/services'
 import { FEATURED, PORTFOLIO_ONLY } from '@/components/lx/Sections'
 
 const baseUrl = 'https://muhammadkashif.net'
-const siteUpdated = '2026-12-23T14:55:00+08:00'
+const siteUpdated = '2026-12-28T02:55:00+08:00'
 
 function route(path, changeFrequency, priority, lastModified = siteUpdated) {
   return {

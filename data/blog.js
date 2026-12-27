@@ -1,5 +1,37 @@
 export const blogPosts = [
   {
+    slug: 'eagle-shoe-cream-colours-ai-ad-video',
+    title: 'How I Made an AI Ad Video for Eagle Shoe Care Shoe Cream in Five Colours',
+    category: 'Case Study',
+    date: 'December 28, 2026',
+    publishedAt: '2026-12-28T02:55:00+08:00',
+    updatedAt: '2026-12-28T02:55:00+08:00',
+    image: '/images/blog/eagle-shoe-cream-colours-ai-ad-video.jpg',
+    imageAlt: 'A hand holding a jar of Eagle Premium Shoe Cream in Dark Brown, with the horsehair brush beside it on a pale background',
+    imageCaption: 'From the Eagle Shoe Care Shoe Cream Kit colours ad, shown with the client\'s permission.',
+    service: 'monthly-hire',
+    excerpt: 'How I made a 57-second AI ad video for Eagle Shoe Cream that shows all five colours, restores a faded brown Chelsea boot in three steps and ends on belts, bags and loafers.',
+    tags: ['AI Product Ad Video', 'Shoe Care', 'Eagle Shoe Care', 'Shoe Cream Colours'],
+    faqs: [
+      {
+        q: 'How do you show several colours of one product in a short ad video?',
+        a: 'Keep everything else the same. In the Eagle ad the hand, the brush, the background and the camera angle stay fixed while the jar changes from Dark Brown to Black, Neutral, Navy Blue and Brown, with the colour name written beside it. The eye only has to notice one thing changing, so five colours fit in about five seconds.',
+      },
+      {
+        q: 'Why show the shoe cream on a brown boot instead of a black shoe?',
+        a: 'Faded brown leather shows the problem and the result more clearly. The pale, patchy toe of the Chelsea boot turns an even, rich brown as the cream goes on, which a black shoe cannot show as plainly.',
+      },
+      {
+        q: 'What should the end card of a product range ad show?',
+        a: 'The brand and the whole range. This ad closes on the Eagle logo, the line Protect, Restore, Condition and all five kits in a row, so a buyer who liked the brown sees that their colour exists too.',
+      },
+      {
+        q: 'Can one shoe care ad be used on Amazon and on social media?',
+        a: 'Usually, yes. This ad has no prices, links or offers, so it fits the rules for Amazon listing videos. For Meta or TikTok, the same footage can be re-cut to a vertical frame and a shorter length with a call to action.',
+      },
+    ],
+  },
+  {
     slug: 'internet-provider-website-design-case-study',
     title: 'How I Built a Bilingual Website for Pak Tele Net Internet',
     category: 'Case Study',
