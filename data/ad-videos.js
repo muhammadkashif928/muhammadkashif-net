@@ -2,9 +2,17 @@
 // as <slug>.mp4 (1080p web encode) and <slug>.jpg (poster frame).
 export const adVideos = [
   {
+    slug: 'eagle-shoe-cream-kit-colours',
+    brand: 'Eagle Shoe Care',
+    title: 'Shoe Cream Kit — Colours',
+    text: 'A faded brown Chelsea boot, the cream in each colour, then work it in, wipe away the extra and buff to a shine — like new again — before the same brush goes to belts, bags and loafers.',
+    seconds: 57,
+    uploaded: '2026-12-28T09:00:00+08:00',
+  },
+  {
     slug: 'eagle-shoe-cream-kit',
     brand: 'Eagle Shoe Care',
-    title: 'Shoe Cream Kit',
+    title: 'Shoe Cream Kit — Black',
     text: 'Dull, dry leather, then the cream, brush and cloth in three steps — load the brush, work it in, buff to a shine — the before and after, and the boots, bags and belts it also works on.',
     seconds: 55,
     uploaded: '2026-12-23T09:00:00+08:00',
